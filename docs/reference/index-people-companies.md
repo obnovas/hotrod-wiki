@@ -322,7 +322,7 @@
 | FCR Performance | Omaha racing-engine business founded by Terry Fritsch, 1978 | [Nebraska strips](../drag-racing/nebraska-flightland-grand-island-kearney.md) |
 | Felsen, Henry Gregor | Iowa novelist (*Hot Rod*, *Street Rod*); dedication to the Iowa Timing Association | [*Street Rod* serial](../media/street-rod-newspaper-serial.md) |
 | Fernald Field Dragway | Winterport, Maine, strip under Crystal Lancaster's lease, opened June 8, 2025 | [Winterport](../drag-racing/winterport-fernald-field-maine.md) |
-| Ferrell, Tom | Owned Shuffletown until the city closed it, and Greer Dragway until 2015, by a racer's account; died 2018 | [Shuffletown](../drag-racing/shuffletown-dragway-charlotte.md), [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
+| Ferrell, Tom | Owned Shuffletown until the city closed it; Greer Dragway until 2015 by a racer's account, against the track's 2010 date for Mike Greer ⚠; died 2018 | [Shuffletown](../drag-racing/shuffletown-dragway-charlotte.md), [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Fibiger, Fred | Co-founder of the Syracuse Nationals, 2000 (also spelled Fiebiger) | [Syracuse Nationals](../street-rodding/syracuse-nationals-oconnor.md) |
 | Finders, Chuck | CF Engineering (Willys chassis and bodies), Ohio; Dark Horse/Traveler | [Ohio Gassers](../places/ohio-gassers.md), [Red Baron](../cars/hill-bros-red-baron.md) |
 | Finley, Dennis | South Denver cruiser; Speed Specialist Racing Team fuel dragster | [Denver's cruise](../places/denver-16th-street-colfax-scotchman.md) |

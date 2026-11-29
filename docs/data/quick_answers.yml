@@ -1847,11 +1847,11 @@ themes:
         q: Why is the Rat Fink Reunion held in Manti, Utah?
         a: >-
           Because Ed Roth spent his last years there, a convert who wanted a quiet town near a temple, and died there
-          in 2001. His widow, Ilene, brought the reunion, begun in California in 1977, to Manti in 2003; when he moved
-          there is disputed ⚠ (see Open questions).
+          in 2001. His widow, Ilene, brought the reunion, begun by one account as a 1977 California party ◐ (see Open questions),
+          to Manti in 2003; when he moved there is disputed ⚠ (see Open questions).
         link: customs/rat-fink-reunion-manti-utah.md
         also: [media/trend-books-kits-roth.md]
-        flag: customs/rat-fink-reunion-manti-utah.md#q-1
+        flag: [customs/rat-fink-reunion-manti-utah.md#q-2, customs/rat-fink-reunion-manti-utah.md#q-1]
   - id: media-and-shows
     title: Media and shows
     questions:

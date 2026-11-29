@@ -715,7 +715,7 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Images | No Round 53 images. |
 
 ### Round 54 additions
-- A track's own history and a funeral home's obituary: Greer Dragway's General Information page and Norman Peace's obituary from The Wood Mortuary in Greer (2025), with *Drag Illustrated*'s 2023 and 2025 reports and Frank Spittle's H.A.M.B. post (2018) → [Built for Needy Children](../drag-racing/greer-dragway-jaycees-south-carolina.md).
+- A track's own history and a funeral home's obituary: Greer Dragway's General Information page and Norman Peace's obituary from The Wood Mortuary in Greer (2025), with *Drag Illustrated*'s 2023 and 2025 reports and Frank Spittle's H.A.M.B. post (2018) → [Built for Needy Children, by the Track's Account](../drag-racing/greer-dragway-jaycees-south-carolina.md).
 - A family track's year-by-year history and hometown papers: Maple Grove Raceway's history and Walk of Fame pages, the Hazleton *Standard-Speaker* (2012), and the *Reading Eagle*'s 2019 editorial and George Weiler's 2017 obituary → [Concrete for the Motorcycles](../drag-racing/maple-grove-raceway-stauffer-mohnton.md).
 - A hometown daily's neighbor profiles and ride-alongs: *The Flint Journal* (MLive, 2010–2019), with the event's own history (2024) → [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md).
 - A county weekly and a county travel council: the *Sanpete Messenger* (2022) and the Sanpete County Travel and Heritage Council's 2005 release, with the *Deseret News* (2001–2012) → [The Neighbor Guy](../customs/rat-fink-reunion-manti-utah.md).

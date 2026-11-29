@@ -1,5 +1,5 @@
 ---
-title: 'Built for Needy Children: Greer Dragway and the Jaycees (Greer, S.C., 1958– )'
+title: 'Built for Needy Children, by the Track''s Account: Greer Dragway and the Jaycees (Greer, S.C., 1958– )'
 summary: 'By the track''s own account, the Greer Jaycees and their neighbors built Greer Dragway by hand to raise money for needy children. A young upholstery-shop worker won its first race in October 1958, and in 2011 the same strip ran the first race of a period-correct gasser series.'
 department: drag-racing
 era: 1950s
@@ -67,7 +67,7 @@ location: '1792 Dragway Road, near Greer, S.C., between Greenville and Spartanbu
 peak: 'The 1990s, when one season five IHRA world champions were Greer regulars, and the gasser revival from 2011[^di25][^sega23]'
 status: 'Running in 2025 as an eighth-mile WDRA track, rebuilt in concrete in 2010; owned by Mike Greer (since 2010 by the track''s account, q-1)[^gdw][^di25]'
 ---
-# Built for Needy Children: Greer Dragway and the Jaycees (Greer, S.C., 1958– )
+# Built for Needy Children, by the Track's Account: Greer Dragway and the Jaycees (Greer, S.C., 1958– )
 
 *A strip a civic club and its neighbors built by hand, fireworks for the children on holiday weekends, a trim-shop man in D Gas who won the first race, a Turkey Trot that left Thanksgiving, and seven gassers that started a series*
 
@@ -81,7 +81,7 @@ status: 'Running in 2025 as an eighth-mile WDRA track, rebuilt in concrete in 20
 
 ## A community project
 
-Greer Dragway was built by a civic club for the town's children, and it has stayed in local hands ever since. The track's own history says the Greer Jaycees opened it in the 1950s as "really a community project." All the labor that got it built and running came from the Jaycees, their neighbors and several groups of concerned citizens, and the purpose was to raise money for needy children in the Greer area.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see the bottom of the page">◐</a></sup> Besides the races, on holiday weekends the Jaycees put on fireworks and other entertainment for those children.[^gdw]
+The track's own history says a civic club built Greer Dragway to raise money for the town's needy children.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see the bottom of the page">◐</a></sup>[^gdw] The strip has stayed in local hands ever since. That history says the Greer Jaycees opened it in the 1950s as "really a community project." All the labor that got it built and running came from the Jaycees, their neighbors and several groups of concerned citizens. Besides the races, on holiday weekends the Jaycees put on fireworks and other entertainment for those children.[^gdw]
 
 The strip sits near Greer, between Greenville and Spartanburg in the foothills of the Blue Ridge.[^gdw] It held its opening-day event in October 1958.[^di25] A drag strip historian later told a Carolina racer that Bob Osiecki's International Timing Association sanctioned that opening; that story, and the upstate strips around it, are told in [Chester Drag Strip](chester-drag-strip-south-carolina.md).
 

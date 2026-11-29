@@ -71,7 +71,7 @@ Within a year it was a winner. At the 1966 World Finals in Tulsa he beat Nichols
 
 In 1967 came Air Lift sponsorship, with "Famous Amos" Satterlee as crew chief. He claimed the first seven-second run in a stock-bodied car at **Detroit Dragway** in April, though he "doesn't put a lot of stock" in such firsts.[^nhra]
 
-That season also produced his claim to an accidental rear spoiler, from Maple Grove in 1967: angle iron bolted to the trunk. "It went straight and picked up 5 mph. We'd invented the [rear-deck] spoiler and didn't even know it."[^nhra]<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see Open questions">◐</a></sup>
+That season also produced his claim to an accidental rear spoiler, from [Maple Grove Dragway](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) in 1967: angle iron bolted to the trunk. "It went straight and picked up 5 mph. We'd invented the [rear-deck] spoiler and didn't even know it."[^nhra]<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see Open questions">◐</a></sup>
 
 In Pro Stock, the 1972 Gatornationals tech crew disqualified his Maverick because it had Mercury Comet taillights. He quit match racing in 1975 over rainouts ("The rainout money was like $150") and went into car dealerships and NAPA stores. He was inducted into IDRHOF in 2012.[^nhra]
 
