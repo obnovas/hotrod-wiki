@@ -60,6 +60,7 @@ related:
 - drag-racing/north-carolina-drag-strip-debate-1956.md
 - people/gene-cromer-moonlighter.md
 - places/regional-scenes.md
+- drag-racing/greer-dragway-jaycees-south-carolina.md
 canonical_for: []
 location: 'Beside Long Creek off Rozzelles Ferry Road in Shuffletown, now north Charlotte, N.C.; now Shuffletown Park, 9530 Bellhaven Blvd.[^c5][^meck]'
 peak: 'Rivalry races that drew 2,000 to 3,000 people, and the door-slammer shootouts of the 1980s and early 1990s[^c5][^bs17][^hamb]'

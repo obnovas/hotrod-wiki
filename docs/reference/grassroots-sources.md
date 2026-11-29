@@ -714,5 +714,23 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | No Round 53 images. |
 
+### Round 54 additions
+- A track's own history and a funeral home's obituary: Greer Dragway's General Information page and Norman Peace's obituary from The Wood Mortuary in Greer (2025), with *Drag Illustrated*'s 2023 and 2025 reports and Frank Spittle's H.A.M.B. post (2018) → [Built for Needy Children](../drag-racing/greer-dragway-jaycees-south-carolina.md).
+- A family track's year-by-year history and hometown papers: Maple Grove Raceway's history and Walk of Fame pages, the Hazleton *Standard-Speaker* (2012), and the *Reading Eagle*'s 2019 editorial and George Weiler's 2017 obituary → [Concrete for the Motorcycles](../drag-racing/maple-grove-raceway-stauffer-mohnton.md).
+- A hometown daily's neighbor profiles and ride-alongs: *The Flint Journal* (MLive, 2010–2019), with the event's own history (2024) → [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md).
+- A county weekly and a county travel council: the *Sanpete Messenger* (2022) and the Sanpete County Travel and Heritage Council's 2005 release, with the *Deseret News* (2001–2012) → [The Neighbor Guy](../customs/rat-fink-reunion-manti-utah.md).
+- A federal measured-drawing record: HAER TN-53 (2017) on the *Bullitt* Mustang, with the family's own words in *Hagerty* and CBS (2018). The page rests mainly on national press, so it carries no Grassroots badge → ["It Was Just Our Car"](../media/bullitt-mustang-kiernan-hendersonville.md).
+
+### Round 54 status
+| Archive | Round 54 status |
+|---|---|
+| *Greenville News* and *Greer Citizen*, 1958 | Not read; the 1958 opening rests on the track's history, *Drag Illustrated* and an obituary. *The Greer Citizen* site returned HTTP 403. |
+| *Reading Eagle*, 1941–62 (Brecknock Speedway, the 1962 opening) | Not read directly; the old oval's closing year and the ECCA request year are flagged. |
+| *The Flint Journal*, 1950s (Saginaw Street cruising) | Not read; the 1950s route rests on 2010–2014 memory pieces. |
+| *GO with MOON! 1950–2010* (Bagnard) | Not read; the California reunions are flagged single-source through Kustomrama. |
+| Reuters and AP on the 2020 *Bullitt* sale | HTTP 401 and timeout; *Antique Trader* used instead. |
+| Patents | None this round. |
+| Images | One public-domain image: HAER TN-53, sheet 2 (Library of Congress). |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

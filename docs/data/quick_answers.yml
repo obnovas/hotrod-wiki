@@ -1176,6 +1176,25 @@ themes:
         link: drag-racing/shuffletown-dragway-charlotte.md
         also: [drag-racing/farmington-dragway-becky-white.md]
         flag: [drag-racing/shuffletown-dragway-charlotte.md#q-6, drag-racing/shuffletown-dragway-charlotte.md#q-3]
+      - id: greer-first-winner
+        q: Who won the first race at Greer Dragway?
+        a: >-
+          Norman Peace, on October 25, 1958, in Top Eliminator, running D Gas. He worked at an upholstery shop then
+          and later opened his own auto trim shop. The track says the Greer Jaycees and their neighbors built the strip
+          to raise money for needy children ◐ (see Open questions).
+        link: drag-racing/greer-dragway-jaycees-south-carolina.md
+        also: [drag-racing/chester-drag-strip-south-carolina.md]
+        flag: drag-racing/greer-dragway-jaycees-south-carolina.md#q-2
+      - id: maple-grove-concrete-start
+        q: How did a motorcycle club start Maple Grove Raceway?
+        a: >-
+          In 1957 Alfred Stauffer let the Friendship Motorcycle Club run eighth-mile drags inside his old oval and
+          paved the starting line with concrete to keep the rocks down; the track calls that a racing first ◐ (see Open
+          questions). Racers from the Eastern Custom Car Association then asked for a full strip, and Maple Grove
+          Drag-O-Way opened in August 1962.
+        link: drag-racing/maple-grove-raceway-stauffer-mohnton.md
+        also: [drag-racing/cecil-county-drag-o-way-rising-sun.md]
+        flag: drag-racing/maple-grove-raceway-stauffer-mohnton.md#q-3
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1328,6 +1347,14 @@ themes:
         link: customs/undertakers-el-paso-texas-lowrider-clubs.md
         also: [places/westheimer-houston.md, places/intruders-phoenix-lowriders-cruising.md]
         flag: [customs/undertakers-el-paso-texas-lowrider-clubs.md#q-2, customs/undertakers-el-paso-texas-lowrider-clubs.md#q-1]
+      - id: back-to-the-bricks-woodward
+        q: Why does Back to the Bricks run on the same weekend as the Woodward Dream Cruise?
+        a: >-
+          Because Al Hatch and John Chapin decided it should, though people told them it would never fly. Hatch had
+          cruised Flint's Saginaw Street as a teenager, and the first free cruise on its red bricks, in August 2005,
+          had a car count of about 600.
+        link: places/back-to-the-bricks-flint-saginaw-street.md
+        also: [places/woodward.md]
   - id: companies-and-parts
     title: Companies and the parts business
     questions:
@@ -1816,6 +1843,15 @@ themes:
         link: customs/x-sonic-ron-aguirre-rialto.md
         also: [people/bill-hines-leadslinger-hydraulics.md, people/larry-watson-bellflower-paint.md]
         flag: [customs/x-sonic-ron-aguirre-rialto.md#q-6, customs/x-sonic-ron-aguirre-rialto.md#q-1]
+      - id: rat-fink-reunion-manti
+        q: Why is the Rat Fink Reunion held in Manti, Utah?
+        a: >-
+          Because Ed Roth spent his last years there, a convert who wanted a quiet town near a temple, and died there
+          in 2001. His widow, Ilene, brought the reunion, begun in California in 1977, to Manti in 2003; when he moved
+          there is disputed ⚠ (see Open questions).
+        link: customs/rat-fink-reunion-manti-utah.md
+        also: [media/trend-books-kits-roth.md]
+        flag: customs/rat-fink-reunion-manti-utah.md#q-1
   - id: media-and-shows
     title: Media and shows
     questions:
@@ -2068,6 +2104,15 @@ themes:
         link: street-rodding/syracuse-nationals-oconnor.md
         also: [street-rodding/nsra-early-nationals.md]
         flag: street-rodding/syracuse-nationals-oconnor.md#q-1
+      - id: bullitt-mustang-kiernans
+        q: Where was the Bullitt Mustang all those years?
+        a: >-
+          With the Kiernan family, who bought it from a 1974 Road & Track ad for $6,000. Robbie Kiernan drove it to her
+          teaching job, the family turned down Steve McQueen in 1977, and the car sat in their garages from 1980 until it
+          was shown in Detroit in 2018. When the detective before them bought it is disputed ⚠ (see Open questions).
+        link: media/bullitt-mustang-kiernan-hendersonville.md
+        also: [media/eleanor-halicki-gone-in-60-seconds.md]
+        flag: media/bullitt-mustang-kiernan-hendersonville.md#q-1
   - id: how-we-know
     title: Sources and how we know
     questions:

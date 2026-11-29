@@ -14,6 +14,7 @@ Customizing is its own tradition inside hot rodding. A hot rod asks how fast; a 
 - ["Scraping the Sky": Slamfest and Scrapin' the Coast (Tampa and Biloxi)](slamfest-scrapin-the-coast-gulf-trucks.md): a mini-truck club's 1991 show in an outlet-mall parking lot and a Biloxi weekend from 2002 or 2003 that took in lifted trucks and ran into a squat-truck law (⚠ Scrapin's first year).
 - ["Hi, Lester": Ron Aguirre's X-Sonic (Rialto, Calif.)](x-sonic-ron-aguirre-rialto.md): by his own account, a teenager tired of low-car tickets puts a body man's hydraulic ram under his Corvette (⚠ a 1956 by Kustomrama and Hemmings, or bought new in 1957), beats the ticket book at a drive-in, and later blows his own bubble top (⚠ who was first; ◐ the drive-in stop).
 - ["Let's Call Ourselves The Undertakers": Texas Lowrider Clubs (El Paso to Corpus Christi)](undertakers-el-paso-texas-lowrider-clubs.md): an El Paso club from a body shop, named, by Santillan's account, after police mistook its cruise for a funeral; Odessa's Taste of Latin, a letter from Del Rio, and clubs town to town (⚠ the first club in Texas; ◐ the escort).
+- [The Neighbor Guy: Ed Roth and the Rat Fink Reunion (Manti, Utah)](rat-fink-reunion-manti-utah.md): a 1977 party for Roth's old shop hands moves, after his death in the temple town where he lived, to his widow's backyard, with about 70 artists striping anything at hand and banana splits every night (⚠ 1987 or 1989; ◐ the California reunions).
 
 **Elsewhere in the archive**
 

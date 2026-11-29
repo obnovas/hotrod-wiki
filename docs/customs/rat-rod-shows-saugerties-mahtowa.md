@@ -93,7 +93,7 @@ On Labor Day 2012, ten rat rods left downtown Mahtowa for Las Vegas, with Rentol
 
 In 2023 the Rendezvous held its 15th annual show, still at TJ's, now the TJ's Country Corner Store and Meat Market, where Renee and Glenn Gaffney had T-shirts for the rat rods and a 1950 Buick for a fountain out front. Saturday was for the shiny cars, and Sunday for the rusty ones. "If your hand can't slide off the paint job you know it sticks to it, then you got good patina," said Rentola, a co-founder.[^nnn] The man with a Jack-and-Coke truck had wanted to know if he would be shunned. He was not, because this was a rat rod show.
 
-*See also:* [The Race of Gentlemen](../drag-racing/race-of-gentlemen-oilers-jersey-shore.md), another show built by a man tired of parking-lot car shows; [The KKOA and the lead sled revival](kkoa-lead-sled-revival.md), a low-buck revival in the middle of the country; [The Ozark Drifters](ozark-drifters-ceola-scrapbook-arkansas.md); [Back to the 50's](../street-rodding/back-to-the-50s-msra-st-paul-1974.md), Minnesota's big street rod show.
+*See also:* [The Race of Gentlemen](../drag-racing/race-of-gentlemen-oilers-jersey-shore.md), another show built by a man tired of parking-lot car shows; [The KKOA and the lead sled revival](kkoa-lead-sled-revival.md), a low-buck revival in the middle of the country; [The Ozark Drifters](ozark-drifters-ceola-scrapbook-arkansas.md); [Back to the 50's](../street-rodding/back-to-the-50s-msra-st-paul-1974.md), Minnesota's big street rod show; [the Rat Fink Reunion](rat-fink-reunion-manti-utah.md), a small-town pinstriping weekend in Utah.
 
 ## Open questions & disputed details
 

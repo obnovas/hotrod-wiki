@@ -2,6 +2,7 @@
 
 | Name | Role | Where |
 |---|---|---|
+| Abernethy, Van | *Drag Illustrated* writer; first came to Greer Dragway in 1992 with photographer Bryan Epps | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Accelerators, The | Cameron, Tex., teenage hot rod club at Krenek's garage, 1956–63 | [Cameron Accelerators](../drag-racing/cameron-accelerators.md) |
 | Ackerman, DeAlda (DeAlda Steward) | Cedar Falls, Iowa; college business office and Shell station bookkeeper who owned and operated NEITA Raceway (◐ years); died 2001 | [NEITA Raceway](../drag-racing/neita-raceway-cedar-falls.md) |
 | Adams, Charlie | Custom Automotive, Dallas speed shop; one of the men Nye thanked, 1968 | [T-Bones & Cheater Slicks](../voices/dallas-folksay-custom-automotive.md) |
@@ -51,6 +52,7 @@
 | Automobile Timing Association of America (ATAA) | Cash-purse sanctioning body, 1953–57 | [Bob Bartel](../people/bob-bartel.md) |
 | Avenger Rod and Custom Car club | Twin Falls, Idaho, club formed 1964 to seek a drag strip | [Twin Falls](../places/twin-falls-main-avenue.md) |
 | Baca, Dave | Pueblo mechanic who saw the first Rocky Mountain Street Rod Nationals and built a '39 Chevy coupe for it; safety inspector | [Rocky Mountain Nationals](../street-rodding/rocky-mountain-street-rod-nationals-pueblo.md) |
+| Back to the Bricks | Flint, Mich., free cruise and show on Saginaw Street's red bricks since 2005, on Woodward's weekend | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | Baggett, Jesse S. | Prince Georges County commissioner who called a proposed strip "another typical nuisance," 1963 (a Mayor Jesse Baggett backed the 1953 safety association ◐) | [Washington suburbs](../drag-racing/washington-suburbs-drag-strip-debate.md) |
 | Bailey, Capt. Clifford | Minneapolis Northside police precinct; brought the clubs together as GSTA, 1954 | [Minnesota Dragways](../drag-racing/minnesota-dragways-coon-rapids-gsta.md) |
 | Bailey, Woody | Coast hotel family; in the first Cruisin' the Coast talks; ran it after 2008 | [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md) |
@@ -58,7 +60,7 @@
 | Baird and Trivette Racing | Norcross, Ga., race shop that prepped the *Smokey and the Bandit* stunt cars, 1976 | [Smokey and the Bandit](../media/smokey-and-the-bandit-jonesboro-mcdonough.md) |
 | Baker, David | Hope, Ark., telephone operator; 1972 letter asking for the airport drags back | [Hope](../drag-racing/hope-airport-drag-strip.md) |
 | Baker, Tom | Stielow's high-school friend; One Lap crew, 1993 | [Pro-Touring](../eras/1990s-pro-touring-garage-engineers.md) |
-| Balchowsky, Max | Old Yeller builder; kept the *Vanishing Point* Challengers running, 1970 | [*Vanishing Point*](../media/vanishing-point-cisco-goldfield-1970.md) |
+| Balchowsky, Max | Old Yeller builder; kept the *Vanishing Point* Challengers running, 1970 | [*Vanishing Point*](../media/vanishing-point-cisco-goldfield-1970.md), [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Bandimere, John Sr. | Denver auto parts dealer; Pikes Peak racer; built the Safety Proving Grounds of America (Bandimere Speedway), 1957–58 ⚠ | [Denver & Bandimere](../drag-racing/denver-timing-association-bandimere.md) |
 | Bandit Run | Yearly Trans Am drive started in 2007 by Dave Hall and David Hershey; Jonesboro, 2017 | [Smokey and the Bandit](../media/smokey-and-the-bandit-jonesboro-mcdonough.md) |
 | Bannister, Fran | Wilmington, Mass., hot rodder; Sanford airport drags; 127.11 at Bonneville, 1950 | [Sanford & the Hurri-Cain](../drag-racing/sanford-cain-bannister.md) |
@@ -92,6 +94,7 @@
 | Berta, Dr. Louis | Chardon, Ohio, optometrist; adviser to the Road Ravens Hot Rod Club from 1955 | [Chardon & Thompson](../drag-racing/chardon-road-ravens-thompson-drag-strip.md) |
 | Beyer, Norman | Outagamie County supervisor; proposed an airport drag strip, 1964 | [KK Sports Arena](../drag-racing/kk-sports-arena-kaukauna.md) |
 | Big House Customs | Dayton, Tenn., Mustang shop; a '70 fastback interior with Don's Trim Shop | [Trim shops](../people/don-angland-jay-peterson-trim-shops.md) |
+| Bigelow, Alfred | Manti, Utah, mayor; the Rat Fink Reunion "puts Manti on the map," 2022 | [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | Bikini Studios | Bob Keeney's paint shop, Acton, Ind.; van work with Harry Sering, the Wizard, in the '70s | [Keeney & Gaydos](../people/bikini-keeney-gator-gaydos-midwest-pinstripers.md) |
 | Bill Hines Kustom Auto | Bill Hines's Lynwood, Calif., shop, started at night in 1960; hydraulic lifts | [Bill Hines](../people/bill-hines-leadslinger-hydraulics.md) |
 | Biloxi Dragway | Gulf Coast strip near Woolmarket, Miss., 1957–67; opened as the Gulf Coast Drag Strip | [Biloxi Dragway](../drag-racing/biloxi-dragway-gulf-coast.md) |
@@ -114,7 +117,9 @@
 | Bottcher, Bill | Sedalia Drag-Ons president, 1962 | [Sedalia Drag-Ons](../drag-racing/sedalia-drag-ons.md) |
 | Boulware, Gene | Raced his mother's new '56 Pontiac at Chester, S.C., at 14 | [Chester](../drag-racing/chester-drag-strip-south-carolina.md) |
 | Bousquet, Maurice | Partner in Milton's B&M Motors; co-founder of Milton Speedway, Vt., 1963 | [Milton, Vt.](../drag-racing/milton-speedway-vermont.md) |
+| Bowling, Brad | Magazine writer who kept the *Bullitt* Mustang owner's name secret from 1989 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Brainerd Optimist Club | Chattanooga service club that built the Middle Valley strip, 1957 | [Brainerd Optimist strip](../drag-racing/brainerd-optimist-strip-middle-valley-chattanooga.md) |
+| Brazell, Jim | Albuquerque; gave the Rat Fink Museum a T-shirt Roth airbrushed for him in the 1960s (planned, 2022) | [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | Brazil, O. D. & Charles | Arkansas Timing Association founders; O. D. raced purple cars with Paul Brower | [Carlisle](../drag-racing/carlisle-drag-strip-arkansas.md) |
 | Brisbin, Tony | Past president, Kam Krackers Hot Rod Club, San Antonio; answered the *Evening Star*'s 1956 editorial | [Washington suburbs](../drag-racing/washington-suburbs-drag-strip-debate.md) |
 | Britt, Earl | Earl's Pizza Palace, Sioux Falls; "Pizza Man" six-cylinder Corvette | [Sioux Falls & S.D. clubs](../drag-racing/sioux-falls-south-dakota-clubs.md) |
@@ -129,6 +134,7 @@
 | Brown, Herman | Forest Park Hy-Winders member who took the strip plan to the Clayton County commissioners, 1957 | [Georgia clubs](../drag-racing/georgia-clubs-hy-winders-ridge-runners.md) |
 | Browning, Norman | Semi-Modified winner, 1959 NHRA Southern Regional at Napier Field, Dothan | [Alabama](../drag-racing/alabama-black-widows-lassiter-helena.md) |
 | Bruce, Marilyn | Gas-Ketts secretary, Appleton | [Road Deacons & Gas-Ketts](../drag-racing/fox-valley-road-deacons-gas-ketts.md) |
+| Bruckner, Jim | Ran Movie World Cars of the Stars; lent the warehouse for the first Rat Fink Reunion, 1977 ◐ | [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | Brumby, Frank | Julius Hughes's racing partner; co-owner of the Covington strip by one account ⚠ | [Atlanta Speed Shop Dragway](../drag-racing/atlanta-speed-shop-dragway.md) |
 | Bryan, Bud | R&C editor; Peoria 1970 | [Peoria 1970](../voices/peoria-1970.md) |
 | Budoff, Harvey | Bellflower; Larry Watson's first paying stripe job, a '50 Ford | [Larry Watson](../people/larry-watson-bellflower-paint.md) |
@@ -138,6 +144,7 @@
 | Burlington, David R. | Blaney fan from 1969; memoir on GeorgiaDragRacing.com | [Blaney & the Midlands](../drag-racing/blaney-drag-strip-elgin-south-carolina.md) |
 | Butterfield, Tom | Founder of a boys' ranch near Marshall, Mo.; got the Drag-Ons' rebuilt truck (1964) | [Sedalia Drag-Ons](../drag-racing/sedalia-drag-ons.md) |
 | California Kid, The | Pete Chapouris's '34 Ford coupe; 1974 ABC TV movie; with the Slovers in Missouri since 1986 ⚠, now Peculiar | [California Kid](../media/california-kid-pete-and-jakes-peculiar.md) |
+| Cannon, Scotty | Won an IHRA world title in a Mauney Pro Mod; match race at Greer | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Carter, Bob | Tulsa Truckers; with his wife, "made all four Nationals" by 1976; the Hiway Star van | [National Truck-In](../media/national-truck-in-vans-beech-bend.md) |
 | Carter, Tom "Hollywood" | Grand Rapids racer, 1969 Cougar; his drag team started the High School Drags at Martin, 1972 | [Martin Dragway](../drag-racing/martin-dragway-us-131-grivins.md) |
 | Caslasky, Milo | Lincoln neighborhood tinkerer; sold Bill Smith his first Model T | [Speedway Motors](../companies/speedway-motors-lincoln.md) |
@@ -166,6 +173,7 @@
 | Century Toppers | Modesto's first hot rod club | [Century Toppers](../drag-racing/modesto-century-toppers.md) |
 | Ceola, Dick | Springdale, Ark., member who kept the Ozark Drifters' scrapbook | [Ozark Drifters](../customs/ozark-drifters-ceola-scrapbook-arkansas.md) |
 | Chaparral Roadster Club | Dallas; Caddo Mills | [Texas](../places/texas.md) |
+| Chapin, John | Flint car man; with Al Hatch, picked Woodward's weekend for Back to the Bricks | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | Chapouris, Pete | Built the California Kid; co-founded Pete & Jake's, Temple City, 1974; died 2017 | [California Kid](../media/california-kid-pete-and-jakes-peculiar.md) |
 | Charlestown Dragway | Drags on a runway of the Navy's Charlestown, R.I., auxiliary field, 1956–64 | [Charlestown](../drag-racing/charlestown-dragway-rhode-island.md) |
 | Checkosky, John | Onondaga County deputy who found 400 cars on the State Fair lot, April 1959 | [ESTA Safety Park](../drag-racing/esta-safety-park-cicero-new-york.md) |
@@ -199,6 +207,7 @@
 | Cooper, Greg "Coop" | Vanner and historian of the National Truck-In; president of Vans on the Run, 2017 | [National Truck-In](../media/national-truck-in-vans-beech-bend.md) |
 | Corsello, Chuck | Event director of the Lodi rod runs, 1975–77, on a club member's son's list | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Coterel, David | Local businessman who bought Kil-Kare, 2011 | [Kil-Kare](../drag-racing/kil-kare-dragway-xenia.md) |
+| Cotton, Kelly | Robert Kiernan's daughter; rode along when the *Bullitt* Mustang sold, 2020 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Cox, Gary | Manager of Kingdon in its last years as a drag strip | [Kingdon](../drag-racing/kingdon-drag-strip-lodi.md) |
 | Cress, Bob | Event director of the Lodi rod run, 1979, on that same list; no director is named for 1978 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Costa, John | Rod Knockers member, Johnston, R.I., 1956 | [Charlestown](../drag-racing/charlestown-dragway-rhode-island.md) |
@@ -276,6 +285,7 @@
 | Dublick, Chuck | Strato Rods E/Gas '56 Chevy, coffee-can cool can and café-curtain grille | [Atco & Strato Rods](../drag-racing/atco-strato-rods-south-jersey.md) |
 | DuBrul, Jack | Burlington, Vt., driver; helped open Milton Speedway, 1963 | [Milton, Vt.](../drag-racing/milton-speedway-vermont.md) |
 | Dukes (car club) | South LA | [Ruelas & the Dukes](../voices/ruelas-dukes.md) |
+| Dumler, Don | GM experimental electrician ("we wired up the first of every car"); 1933 Ford coupe "Old School" | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | Dunn, Tom | Rhode Island dragster racer at Charlestown, 1956–61 | [Charlestown](../drag-racing/charlestown-dragway-rhode-island.md) |
 | Durham, Malcolm | Strip Blazer; East Coast match racer | [Malcolm Durham](../people/malcolm-durham.md), [Quaker City](../drag-racing/quaker-city-salem.md) |
 | Dust Devils Auto Club | Ridgecrest club that ran the Inyokern strip | [Inyokern](../drag-racing/inyokern-dust-devils.md) |
@@ -285,6 +295,7 @@
 | Eagle Electric | Dave Heerensperger's Spokane business; sponsored Frank Rupert's Top Fuel car, 1965 | [Deer Park](../drag-racing/deer-park-spokane-nitrous.md) |
 | East Tennessee Hardtop Racing Association | Knoxville drivers' group, 1952; pit money bought injury insurance | [Broadway Speedway](../drag-racing/broadway-speedway-knoxville-eddie-harvey.md) |
 | Eastern Auto Club Council | Southwest Virginia umbrella group of clubs, around the Roanoke strip ◐ | [Roanoke](../drag-racing/roanoke-drag-strip-southwest-virginia.md) |
+| Eastern Custom Car Association | Pennsylvania car club; its racers asked Alfred Stauffer for a strip (1960 or 1961 ⚠); Walk of Fame 2012 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Eccentrics of Lincoln | Lincoln, Neb., club; Oct 1956 drag races west on O Street | [Go Out to Scribner](../drag-racing/nebraska-go-out-to-scribner.md) |
 | Eddie's Auto Parts | Eddie Harvey's Knoxville parts store, 67 years | [Broadway Speedway](../drag-racing/broadway-speedway-knoxville-eddie-harvey.md) |
 | Edelbrock, Vic Sr. & Jr. | Edelbrock Equipment Co. | [Edelbrock](../companies/edelbrock-slingshot.md), [Patents](patents.md), [Power Tour & Goodland](../media/power-tour-goodland-kansas-1995.md) |
@@ -302,6 +313,7 @@
 | Espy, Robert J. | Named only in an encyclopedia biography as Card's son-in-law, 1948 partner and the man who ran the shop until 1990; not used in the story until a non-Wikipedia source is read | [Honest Charley](../companies/honest-charley-speed-shop.md) |
 | Estes, Herb "Tootle" | Broadway Speedway stock car star; worked for Eddie Harvey | [Broadway Speedway](../drag-racing/broadway-speedway-knoxville-eddie-harvey.md) |
 | Evans, Michael "Cory" | Local historian of Biloxi Dragway (site since 2006) | [Biloxi Dragway](../drag-racing/biloxi-dragway-gulf-coast.md) |
+| Eveland, Bob | ECCA racer who asked for Maple Grove; leased it and took it NHRA, 1964 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Evenson, Cory | Co-owner of Magic City International Dragway, Minot; collector of Struksnes's cars | [North Dakota](../drag-racing/north-dakota-minot-borrowed-strips.md) |
 | Everitt, Rich | Stroudsburg class winner at the Pocono Drag Lodge (Aug 1968) | [Pocono strips](../drag-racing/pocono-strips.md) |
 | Fabian, Ed | West Rutland historian; told the airport drag racing story | [Pico Raceway](../drag-racing/pico-raceway-rutland-airport.md) |
@@ -310,7 +322,7 @@
 | FCR Performance | Omaha racing-engine business founded by Terry Fritsch, 1978 | [Nebraska strips](../drag-racing/nebraska-flightland-grand-island-kearney.md) |
 | Felsen, Henry Gregor | Iowa novelist (*Hot Rod*, *Street Rod*); dedication to the Iowa Timing Association | [*Street Rod* serial](../media/street-rod-newspaper-serial.md) |
 | Fernald Field Dragway | Winterport, Maine, strip under Crystal Lancaster's lease, opened June 8, 2025 | [Winterport](../drag-racing/winterport-fernald-field-maine.md) |
-| Ferrell, Tom | Owned Shuffletown until the city closed it, and Greer Dragway until 2015, by a racer's account; died 2018 | [Shuffletown](../drag-racing/shuffletown-dragway-charlotte.md) |
+| Ferrell, Tom | Owned Shuffletown until the city closed it, and Greer Dragway until 2015, by a racer's account; died 2018 | [Shuffletown](../drag-racing/shuffletown-dragway-charlotte.md), [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Fibiger, Fred | Co-founder of the Syracuse Nationals, 2000 (also spelled Fiebiger) | [Syracuse Nationals](../street-rodding/syracuse-nationals-oconnor.md) |
 | Finders, Chuck | CF Engineering (Willys chassis and bodies), Ohio; Dark Horse/Traveler | [Ohio Gassers](../places/ohio-gassers.md), [Red Baron](../cars/hill-bros-red-baron.md) |
 | Finley, Dennis | South Denver cruiser; Speed Specialist Racing Team fuel dragster | [Denver's cruise](../places/denver-16th-street-colfax-scotchman.md) |
@@ -339,6 +351,7 @@
 | Freeland, Robert | Paralyzed racer who won D-Stock seven weeks running at Chester with hand controls, 1957 | [Chester](../drag-racing/chester-drag-strip-south-carolina.md) |
 | French, Andy | Stock eliminator winner at Malden (Dodge), 1962–63 | [SEMO Malden](../drag-racing/semo-malden-drag-strip.md) |
 | Frey, Bob | McGuire airman; announced at Strato Rods, then Atco 1966–84; later IHRA and NHRA TV | [Atco & Strato Rods](../drag-racing/atco-strato-rods-south-jersey.md) |
+| Friendship Motorcycle Club | Ran eighth-mile drags inside the old Brecknock oval, 1957 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Fritsch, Terry | Omaha dragster racer; first quarter-mile run at Flightland, 1961; founded FCR Performance | [Nebraska strips](../drag-racing/nebraska-flightland-grand-island-kearney.md) |
 | Fritz, Dan | Precision Automotive, Salina; his '57 Chevy "Sylvester" | [Salina](../drag-racing/salina-raceway-old-runway-kansas.md) |
 | Fuller, Kent | Tube frame for Tony Nancy's Buick-powered '29; had his shop in Nancy's building | [Tony Nancy](../people/tony-nancy-sherman-oaks-trimmer.md) |
@@ -361,6 +374,7 @@
 | Gibbs, Alan | Stunt driver who wrecked a Trans Am on McDonough's square curb, 1976 | [Smokey and the Bandit](../media/smokey-and-the-bandit-jonesboro-mcdonough.md) |
 | Gibbs, Burt, Cecilia & Fred | North A Street junkyard, Las Vegas; Fred killed in a 1961 car accident | [Las Vegas & Henderson](../drag-racing/las-vegas-henderson-drag-strips.md) |
 | Gibbs, Steve | NHRA; on Peggy Hart | [The Harts](../voices/harts-santa-ana.md) |
+| Giesert, Jeff | Economy Print, Flint; volunteered to print Back to the Bricks' first flyers | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | Gillespie, Gene | Lompoc racer; Golden State Raceway Bracket 2 title, 1974 | [Santa Maria](../drag-racing/santa-maria-golden-state-raceway.md) |
 | Gilmore, Tom | Pueblo councilman and racer; hall of fame, 1984 | [Mountain View & Colorado](../drag-racing/mountain-view-erie-colorado-strips.md) |
 | Ginsburg, Arnie "Woo Woo" | WMEX "Night Train" disc jockey; the Ginsburger; New England Hot Rod Hall of Fame ◐ | [Arnie Ginsburg](../people/arnie-ginsburg.md), [Route 1, Saugus](../places/route-1-saugus-adventure-car-hop.md) |
@@ -379,6 +393,8 @@
 | Gotanda, Tats | Owner of the Buddah Buggy, the 1959 Impala Bill Hines put lifts on (1961 or 1962 ⚠) | [Bill Hines](../people/bill-hines-leadslinger-hydraulics.md) |
 | Great Lakes Dragaway | Club-built strip at Paris (Union Grove), Wis., 1955; the "oldest" claim ⚠ | [Great Lakes Dragaway](../drag-racing/great-lakes-dragaway-union-grove.md) |
 | Green Valley Raceway | Smithfield/North Richland Hills, Tex., on the McClure dairy farm, 1960–86; AHRA nationals | [Green Valley](../drag-racing/green-valley-raceway-smithfield.md) |
+| Greer Dragway | Greer, S.C., Jaycees' strip opened in October 1958; Turkey Trot; Southeast Gassers' first race, 2011 | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
+| Greer, Mike | Greer Dragway racer from the 1970s, manager from 1988 and owner (2010 ⚠) | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Greeves, Joe | St. Augustine truck-magazine writer since 1974; Slamfest is his home show | [Slamfest & Scrapin'](../customs/slamfest-scrapin-the-coast-gulf-trucks.md) |
 | Greth, Red | Tucson racer and Speed Sport roadster partner; helped run Tucson Dragway | [Red Greth](../people/red-greth.md), [Tucson](../drag-racing/tucson-davis-monthan-speed-sport.md) |
 | Grivins, John (Ivars) | Latvian-born builder of Martin Dragway (U.S. 131 Dragway), 1962; ran it until 2000 | [Martin Dragway](../drag-racing/martin-dragway-us-131-grivins.md) |
@@ -387,6 +403,7 @@
 | Grove, Tommy | Circuit racer whose bare car got a name painted on for $35 at Cecil County | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
 | Groves, Lester ("Sandy") | Rialto motorcycle officer in Ron Aguirre's ticket story ◐ | [X-Sonic](../customs/x-sonic-ron-aguirre-rialto.md) |
 | Gully, James | Pascagoula Timing Association reporter; thanked the principal in print, 1961 | [Pascagoula Timing Association](../drag-racing/pascagoula-timing-association.md) |
+| Hatch, Al | Retired Rockwell Automation salesman who founded Back to the Bricks, Flint, 2005; chairman for 15 years | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | H&H Body Shop | Henry Holman's Norcross, Ga., body shop that rebuilt the Georgia General Lees, 1978 | [Georgia General Lees](../media/dukes-of-hazzard-h-and-h-body-shop-covington.md) |
 | Hagedorn, Clint | John Deere supervisor killed in the *Corruptor* at NEITA, July 4, 1967, the strip's first fatality | [NEITA Raceway](../drag-racing/neita-raceway-cedar-falls.md) |
 | Hagy, Roy | Metal-finish bodyman | [Roy Hagy](../people/roy-hagy.md) |
@@ -528,10 +545,12 @@
 | Kendrick, Eric | Founder of Scrapin' the Coast, Biloxi | [Slamfest & Scrapin'](../customs/slamfest-scrapin-the-coast-gulf-trucks.md) |
 | Kennedy, Bob | *Red Bluff Daily News* sports editor; covered Bakersfield, 1969 | [Red Bluff & Redding](../drag-racing/red-bluff-schafer-oil-special.md) |
 | Kepner, Bret | Drag racing historian; remembered Pocatello's "Intermountain Dragway" | [Pocatello](../drag-racing/pocatello-mcdougall-field-drag-strip.md) |
-| Kepner, Bret | Drag strip historian; Greer Dragway's I.T.A. opening and first winner | [Chester](../drag-racing/chester-drag-strip-south-carolina.md) |
+| Kepner, Bret | Drag strip historian; Greer Dragway's I.T.A. opening and first winner | [Chester](../drag-racing/chester-drag-strip-south-carolina.md), [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Kerr, Robert "Bobby" | U.S. 30 night watchman and groundskeeper for more than 35 years; lived in a trailer in the lot | [U.S. 30 Dragstrip](../drag-racing/us-30-dragstrip-hobart-indiana.md) |
 | Keyes, Jerry | Raced a '58 Edsel at Cedar Creek and a Corvette at Richmond Dragway, Ky., 1960s | [Cedar Creek](../drag-racing/cedar-creek-bullitt-dragway-kentucky.md) |
 | Kidder, Gene | Lincoln racer; engraved his own trophies; A Roadster at the 1957 Midwest Regionals | [Nebraska strips](../drag-racing/nebraska-flightland-grand-island-kearney.md) |
+| Kiernan, Robert & Robbie | Madison, N.J., insurance man and third-grade teacher; bought the *Bullitt* Mustang for $6,000 in 1974 and turned down McQueen | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
+| Kiernan, Sean | Put the *Bullitt* Mustang back on the road in 2016; sold it at Mecum, 2020 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Kil-Kare Dragway | Xenia, Ohio, strip from 1959 beside a stock car oval; IHRA-owned from 2025; auctioned, 2026 | [Kil-Kare](../drag-racing/kil-kare-dragway-xenia.md) |
 | Kingfish (blown Barracuda) | Larry Reyes; Lakeland record, Malden 1966 | [SEMO Malden](../drag-racing/semo-malden-drag-strip.md), [Memphis](../places/memphis.md) |
 | Kinnan, Rob | *Hot Rod* staffer; wrote "The Goodness of Goodland," 1995 | [Power Tour & Goodland](../media/power-tour-goodland-kansas-1995.md) |
@@ -592,6 +611,7 @@
 | Lohnes, Brian | BangShift writer; 2013 feature on the abandoned Charlestown strip | [Charlestown](../drag-racing/charlestown-dragway-rhode-island.md) |
 | Lomastro, Joe | New Jersey racer ("Rampage" Dodge), interviewed 2020 | [Linden & NJ strips](../drag-racing/linden-njta-new-jersey-short-strips.md), [Island Dragway](../drag-racing/island-dragway-great-meadows.md) |
 | Lomax, John Nova | Houston Press writer; Westheimer cruiser recollection | [Westheimer](../places/westheimer-houston.md) |
+| Lombardo, Larry | Local racer; won the NHRA WCS Pro Stock title, 1974 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Lonestar Round Up | Austin show for American cars 1963 or older, from 2002; the Kontinentals' show | [Lonestar Round Up](../media/lonestar-round-up-kontinentals-austin.md) |
 | Lopez, Gabe | Phoenix lowrider who bought his first Impala with his father's dog-race winnings | [The Intruders](../places/intruders-phoenix-lowriders-cruising.md) |
 | Los Bajitos | New Mexico car club; helped finish Dave's Dream | [Dave's Dream](../customs/daves-dream-chimayo-lowrider.md) |
@@ -606,14 +626,21 @@
 | Madonia, Joe | First Nationals at 16, Beech Bend, 1975; 42 straight by 2017; Museum of Vanning, Hudson, Fla. | [National Truck-In](../media/national-truck-in-vans-beech-bend.md) |
 | Madrid, Sonny | Co-founder of *Lowrider*; born Yuma, 1945; died 2015 | [King and Story](../places/king-and-story-san-jose-lowrider-magazine.md) |
 | Magoo, Dick | Built the chassis of Gary Meadors' '32 Tudor, 1985 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
+| Maple Grove Raceway | Mohnton, Pa.; motorcycle drags 1957, Drag-O-Way August 1962, NHRA national 1985; sold to the Koretsky family, 2022 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
+| Marranca, Frank | Police detective who owned the *Bullitt* Mustang before the Kiernans (when bought ⚠) | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
+| Marti, Kevin | Mustang expert who came to Atlanta to confirm the *Bullitt* Mustang, 2016 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Martin Dragway (U.S. 131 Dragway) | Martin, Mich., strip built on a parcel left by U.S. 131, 1962 ⚠; now U.S. 131 Motorsports Park | [Martin Dragway](../drag-racing/martin-dragway-us-131-grivins.md) |
 | Martin, Sue (Yu-Lan Haiso Martin) | Founder of ASM Auto Upholstery, Dallas; the trimmer on *Fast N' Loud*; died 2026 | [Sue Martin & Kim Kemp-Mason](../people/sue-martin-kim-kemp-mason-trimmers.md) |
 | Martinez, Dennis | Cousin; helped restore Dave's Dream with Los Bajitos | [Dave's Dream](../customs/daves-dream-chimayo-lowrider.md) |
 | Martinez, Jesus "Chuy" | Founder of the Brown Impressions, Laredo, 1979 | [Texas lowrider clubs](../customs/undertakers-el-paso-texas-lowrider-clubs.md) |
 | Martinez, Richard | Bought the Ford LTD new in 1969; Jaramillo's cousin | [Dave's Dream](../customs/daves-dream-chimayo-lowrider.md) |
 | Matile, Roger | Oswego newspaper editor and local historian of the drag raceway | [Oswego](../drag-racing/oswego-drag-raceway-illinois.md) |
+| Mauney, Tommy | TM Race Cars, Spartanburg, S.C.; cut doors into Funny Car bodies for three Pro Mods | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
+| McAbee, Roland | Greer Dragway manager from 1979; died Oct. 25, 1988, thirty years to the day after the first race | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
+| McElrath, Carl | Grand Blanc die maker and Back to the Bricks committee member; seven cars, "down to four" | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | McLaughlin, Dick | Founder of the Vagabonds Car Club of Lancaster (1958); worked the York strip | [Lancaster Drag-O-Way](../drag-racing/lancaster-drag-o-way-kohr-v-weber-chinchillas.md), [York U.S. 30](../drag-racing/york-us-30-dragway-thomasville.md) |
 | McNeal, Ron | Cecil County Drag-O-Way worker, 1968–77, whose memories frame the strip's history | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
+| McQueen, Steve | Actor; asked the Kiernans for the *Bullitt* Mustang back, letter of Dec. 14, 1977 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Meadors, Gary | Founded Nor-Cal Early Iron and Goodguys; directed the 1973 Lodi Mini-Nats; died 2015 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Meadors, Marc | Goodguys president; in the 2023 Goodguys feature, estimates the logo Deuce at least 200,000 miles | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Meadors, Marilyn | Hand-recorded the 1973 Lodi entries; co-founded Goodguys | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
@@ -753,6 +780,7 @@
 | Partridge, Bernie | Dust Devils president; managed Inyokern 1954–62; later NHRA announcer and director | [Inyokern](../drag-racing/inyokern-dust-devils.md) |
 | Pascagoula Timing Association | Mississippi drag racing club, 1961–63; sponsor at the Dauphin Island Dragway | [Pascagoula Timing Association](../drag-racing/pascagoula-timing-association.md) |
 | Pastime Dragsters, Inc. | St. Petersburg, Fla., group that co-ran Brooksville's first meets, 1956 | [Brooksville](../drag-racing/brooksville-jaycees-drag-strip.md) |
+| Peace, Norman | Won Greer Dragway's first race in D Gas, 1958; upholstery worker, then Norman Peace Auto Trim Shop; died 2025 | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Pearson, Robert | Pocatello airfield historian; dates the strip's end to FMC's purchase ⚠ | [Pocatello](../drag-racing/pocatello-mcdougall-field-drag-strip.md) |
 | Peckerhead Rat Rod Club | Mahtowa, Minn.; the Rat Rod Rendezvous from 2009 (⚠) and the 2012 Rat Rod Tour | [Rat rod shows](../customs/rat-rod-shows-saugerties-mahtowa.md) |
 | Pel State Dragway | Opelousas, La., airport strip, May 4, 1958–1968 ◐ | [Pel State](../drag-racing/pel-state-dragway-opelousas.md) |
@@ -803,6 +831,7 @@
 | Ram Rods | Central Catholic High School car club, Portland, Ore.; Safe-Teen campaign | [High school clubs](../drag-racing/high-school-hot-rod-clubs.md) |
 | Rapid Shifters | Rapid City, S.D., club formed 1952; charter NHRA club, 1957; Vintage Dirt Drags, 2024 | [Sioux Falls & S.D. clubs](../drag-racing/sioux-falls-south-dakota-clubs.md) |
 | Rapp, Glen | Marion, S.D., Chevy dealer who mapped tracks across the country and opened Thunder Valley, 1967 (also spelled Glenn) | [Sioux Falls & S.D. clubs](../drag-racing/sioux-falls-south-dakota-clubs.md) |
+| Rat Fink Reunion | Began as a 1977 party for Roth's shop hands ◐; in Manti, Utah, since 2003 | [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | Ray, George | Built and ran the Wildcat Hot Rod Drag Strip, Paragould, Ark., 1961–2009 | [George Ray's Wildcat strip](../drag-racing/george-rays-wildcat-drag-strip-paragould.md) |
 | Redwood Empire Timing Association (RETA) | Operator of the Cotati strip, 1956 | [Marin & Cotati](../drag-racing/marin-cotati-strips.md) |
 | Renegades Drag Club (Winslow) | Airport taxiway strip, 1958–85 | [Winslow](../drag-racing/winslow-renegades-airport.md) |
@@ -840,7 +869,9 @@
 | Romano, Al | Raced the Rutland airport runways, then Pico's "Bumblebee" #303 ◐ | [Pico Raceway](../drag-racing/pico-raceway-rutland-airport.md) |
 | Romano, Pasquale "Patsy" | Romano Brothers Transportation; co-founded Pico Raceway, 1951 | [Pico Raceway](../drag-racing/pico-raceway-rutland-airport.md) |
 | Rose, Chuck | Reno realtor; chaired the 1986 '50s dance | [Hot August Nights](../media/hot-august-nights-reno-1986.md) |
-| Roth, Ed "Big Daddy" | Revell kits | [Kits & Roth](../media/trend-books-kits-roth.md) |
+| Ross, Robert | Warner Bros. employee; first owner of the *Bullitt* hero Mustang after filming | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
+| Roth, Ed "Big Daddy" | Revell kits; moved to Manti, Utah, and died there, 2001; the Rat Fink Reunion | [Kits & Roth](../media/trend-books-kits-roth.md), [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
+| Roth, Ilene "Trixie" | Ed Roth's widow; built the Rat Fink Museum and brought the reunion to Manti | [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | Royal Coachmen Car Club | Ronan, Mont., club, 1961–62 | [Montana clubs](../drag-racing/montana-hoodoos-road-runners-royal-coachmen.md) |
 | Royal Pontiac | Royal Oak dealer; Royal Bobcat packages | [Woodward](../places/woodward.md) |
 | Ruelas, Fernando, Julio, Oscar & Ernie | The Dukes | [Ruelas & the Dukes](../voices/ruelas-dukes.md) |
@@ -940,6 +971,8 @@
 | Stahl, Jere / Stahl-Moroso | Racing business set up at York | [York U.S. 30](../drag-racing/york-us-30-dragway-thomasville.md) |
 | Star Kustom Shop | Darryl Starbird's shop in a former chicken coop, 734 E. Mt. Vernon, Wichita, 1954–63; name revived in San Dimas, 2008 | [Darryl Starbird](../people/darryl-starbird-wichita-show-man.md) |
 | Starbird, Darryl | Wichita customizer; the Predicta (⚠ year); car shows from 1957 (⚠ count); Hall of Fame museum, Afton, Okla. | [Darryl Starbird](../people/darryl-starbird-wichita-show-man.md) |
+| Stauffer, Alfred & Edna | Berks County logging family; Maple Grove Park, 1928; paved the motorcycle start, 1957; Alfred died 1965 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
+| Stauffer, John & Roy | Carved Maple Grove Drag-O-Way out of the family land, 1962 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Stein, Arnold | D.C. Dragons president and pre-dental student, 1954 | [D.C. Dragons](../drag-racing/dc-dragons-jo-ann-johnson.md) |
 | Steinmetz, Kathy | Pocatello timing-tower clerk, 1967; D/Stock Winternationals winner, 1976 ◐; dates the strip's closing to 1999 ⚠ | [Pocatello](../drag-racing/pocatello-mcdougall-field-drag-strip.md) |
 | Steward, Raymond | Named with Red Droste on NEITA Raceway, Cedar Falls (Grout Museum); died 1984 | [NEITA Raceway](../drag-racing/neita-raceway-cedar-falls.md) |
@@ -949,6 +982,7 @@
 | Stoltz, Earl | Road Ravens president, Chardon, Ohio, 1956 | [Chardon & Thompson](../drag-racing/chardon-road-ravens-thompson-drag-strip.md) |
 | Stolz, Reid | Van Nuys cruiser (Car Craft 2009) | [Van Nuys](../places/van-nuys.md) |
 | Stortroen, Don | Driver of the Thrifty Auto dragster; Famoso track records, 185.58 mph and (on another pass) 8.28, 1961 | [Deer Park](../drag-racing/deer-park-spokane-nitrous.md) |
+| Stott, Quain | Pro Mod world champion; started the Southeast Gassers Association, first race at Greer, 2011 | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | Strato Rods | Racing on a McGuire AFB runway, N.J.; trophies only; years ⚠ | [Atco & Strato Rods](../drag-racing/atco-strato-rods-south-jersey.md) |
 | Strippers (Denver Hot Rod Club) | Denver club, 1950s | [March 1957](../drag-racing/march-1957-drag-strip-survey.md) |
 | Strokers Club | North St. Louis club (1954–55) | [Gear Jammers](../drag-racing/belleville-gear-jammers.md) |
@@ -1008,6 +1042,8 @@
 | Volo Auto Museum | Volo, Ill.; owns Lee 6, the unused Georgia General Lee ⚠ | [Georgia General Lees](../media/dukes-of-hazzard-h-and-h-body-shop-covington.md) |
 | Waddell, Breezy | Broadway Speedway stock car driver; '36 Ford "Mr. X" | [Broadway Speedway](../drag-racing/broadway-speedway-knoxville-eddie-harvey.md) |
 | Waggoner, Doug | Won the added Top Comp bracket at the 1979 AHRA Winternationals, Tucson | [Tucson](../drag-racing/tucson-davis-monthan-speed-sport.md) |
+| Wallace, Casey | LKQ boss who heard Sean Kiernan say "I have it," December 2015 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
+| Walli, Arne & Frances | Founded Walli's in Flint as a root beer stand, 1950; drive-in, 1958 | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
 | Walton, Russell | Pennsauken Township police chief, 1958 | [Pennsauken 1958](../drag-racing/pennsauken-central-airport-1958.md) |
 | Wandel, Dave | Grandview, Ind., racer at Owensboro, Bowling Green and Sturgis, Ky., late 1950s–1960s | [Cedar Creek](../drag-racing/cedar-creek-bullitt-dragway-kentucky.md) |
 | Wangers, Jim | Pontiac promotions; Woodward | [Woodward](../places/woodward.md) |
@@ -1020,6 +1056,7 @@
 | Weber, Henry S., Jr. | Owner of the Garden Spot airport and Lancaster Drag-O-Way's land | [Lancaster Drag-O-Way](../drag-racing/lancaster-drag-o-way-kohr-v-weber-chinchillas.md) |
 | Webster, Jim | Easter Seals event coordinator; Hot August Nights co-founder | [Hot August Nights](../media/hot-august-nights-reno-1986.md) |
 | Weckerly, Shane | Holley; recalled LS Fest's 2009 start in a conference room | [LS Fest](../media/ls-fest-beech-bend-bowling-green.md) |
+| Weiler, George | Birdsboro, Pa., ECCA racer credited with the Maple Grove idea; *Smarty Pants* B/Dragster; died 2017 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Wells, Dick | First *National Dragster* editor; NSRA's "first active president" | [Dick Wells](../people/dick-wells.md), [Go Out to Scribner](../drag-racing/nebraska-go-out-to-scribner.md) |
 | Wertheimer, Steve | Continental Club owner from 1987; co-founded the Lonestar Round Up, 2002 | [Lonestar Round Up](../media/lonestar-round-up-kontinentals-austin.md) |
 | Wescott, Dee | Wescott's; MHRC | [Suppliers](../street-rodding/fiberglass-suppliers.md), [Pacific NW](../places/pacific-northwest.md) |
@@ -1030,6 +1067,7 @@
 | Whitehead, John | Union County, Fla., sheriff, 1959 | [Lake Butler](../drag-racing/lake-butler-mid-state-timing-association.md) |
 | Wicks, Sen. Arthur H. | Backed the Kingston Igniters (1955) | [Kingston Igniters](../drag-racing/kingston-igniters.md) |
 | Williams, Marguerite | Richmond, Calif., oral history (1985): kids "dragging the main" | [Dragging Main](../places/dragging-main.md) |
+| Williams, Robert & Suzanne | Former Roth shop hands who threw the first Rat Fink Reunion, 1977 ◐ | [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | Wilmington Automotive Activities | Wilmington, Del., club for "all local automobile fans" (1957) | [Recreation debate](../drag-racing/recreation-1957-pro-and-con.md) |
 | Wilson, Ace | Royal Pontiac, Royal Oak | [Woodward](../places/woodward.md) |
 | Winfield, Ed | Cams, carburetors; mentor | [Ed Winfield](../people/ed-winfield.md), [Patents](patents.md) |

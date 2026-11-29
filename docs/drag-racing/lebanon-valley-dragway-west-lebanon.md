@@ -80,7 +80,7 @@ When Dover rained out, Dover's racers called up Lebanon to see if it was running
 
 Commander kept both tracks. He became the speedway's general manager in the spring of 1970 and took over from his uncle, still prepping the dirt each week.[^empa][^lvc] He had a degree in business and education from what was then Albany State and had taught at Philip Schuyler High School in Albany.[^dg14] In 2014 he had been the speedway's promoter for 44 years.[^dg14] Van Abernethy counted 47 drag strips that had once run in New York and found only five still operating when he visited Lebanon Valley in September 2022.[^di23] He went for the Dover Drag Strip Nostalgia Drags, the reunion Lawrence holds there every September.[^di23] Steve Clukey ran the Plymouth Duster he had bought new in 1970.[^di23] By Howard Commander's account, the family built the strip so nobody else would. It is where Dover's racers still come back to race.
 
-*See also:* [Dover Drag Strip](dover-drag-strip-wingdale-new-york.md), whose racers made Lebanon Valley their home; [Connecticut's clubs and strips](connecticut-clubs-nutmeg-state-timing-association.md); [Don Prudhomme](../people/don-prudhomme.md); [the Pocono strips](pocono-strips.md).
+*See also:* [Dover Drag Strip](dover-drag-strip-wingdale-new-york.md), whose racers made Lebanon Valley their home; [Connecticut's clubs and strips](connecticut-clubs-nutmeg-state-timing-association.md); [Don Prudhomme](../people/don-prudhomme.md); [the Pocono strips](pocono-strips.md); [Maple Grove](maple-grove-raceway-stauffer-mohnton.md), another family strip carved out of its own land.
 
 ## Open questions & disputed details
 

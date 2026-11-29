@@ -98,7 +98,7 @@ He flamed and pinstriped hundreds of pedal cars and mailboxes, and toilet seats,
 
 He died on February 2, 2013. His ashes, the obituary said, were to go in an urn customized with flames and pinstriping by his family and friends.[^nh] He had said he would pinstripe anything that didn't move, and in the end his family and friends striped one more thing for him.
 
-*See also:* [Larry Watson](larry-watson-bellflower-paint.md) and [Joe Bailon](joe-bailon-candy-apple.md), for the California side of custom paint; [Von Dutch](../voices/von-dutch.md), in his own words; [Woodward Avenue](../places/woodward.md), for Detroit's street scene.
+*See also:* [Larry Watson](larry-watson-bellflower-paint.md) and [Joe Bailon](joe-bailon-candy-apple.md), for the California side of custom paint; [Von Dutch](../voices/von-dutch.md), in his own words; [Woodward Avenue](../places/woodward.md), for Detroit's street scene; [the Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md), where about 70 artists paint in Roth's style.
 
 ## Open questions & disputed details
 

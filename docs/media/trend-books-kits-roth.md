@@ -29,6 +29,7 @@ related:
 - cars/techniques-and-styles.md
 - customs/hirohata-mercury.md
 - customs/kkoa-lead-sled-revival.md
+- customs/rat-fink-reunion-manti-utah.md
 canonical_for: []
 ---
 # Customs on Paper and in Plastic

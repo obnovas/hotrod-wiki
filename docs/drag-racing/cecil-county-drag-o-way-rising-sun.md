@@ -67,6 +67,7 @@ related:
 - drag-racing/york-us-30-dragway-thomasville.md
 - drag-racing/pennsauken-central-airport-1958.md
 - people/malcolm-durham.md
+- drag-racing/maple-grove-raceway-stauffer-mohnton.md
 canonical_for: []
 location: Theodore Road, near Rising Sun, Cecil County, Md.[^cw16][^cctrack]
 peak: 3,000 spectators and 135 cars on opening day, April 14, 1963[^cw16]
@@ -105,7 +106,7 @@ The circuit drivers were the draw, the *Whig* wrote, but the local drivers fille
 
 In the mid-1970s the four owners of Atco bought the strip and renamed it Cecil County Dragway. Under them, the *Whig* wrote, it ran down.[^cw16] Jim Halsey bought it in 1999.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see Open questions">◐</a></sup>[^rj15] By 2015 a street-car series sponsored by Strange Engineering ran there on the first Saturday of the month and drew 250 to 350 cars an event. "We still had 250+ entries," Halsey said of a July 4 race under a threat of storms; when the storms came in the second round, they split the purse and set off the fireworks.[^rj15] The track still runs a quarter mile with concrete for the first eighth, on Theodore Road outside Rising Sun.[^cctrack] Under the 2016 history a reader wrote, "My husband first started going in the summer of 1963. He is a spectator still."[^cw16] It was the grip that brought the big names to Cecil County. It was the locals, wanting to see what their fast cars would do, who filled the pits.
 
-*See also:* [Atco & Strato Rods](atco-strato-rods-south-jersey.md), the South Jersey strip whose owners bought Cecil County in the 1970s; [the capital suburbs' strip debate](washington-suburbs-drag-strip-debate.md), for Maryland's other strips; [York U.S. 30 Drag-O-Way](york-us-30-dragway-thomasville.md), another strip of the same years across the Pennsylvania line.
+*See also:* [Atco & Strato Rods](atco-strato-rods-south-jersey.md), the South Jersey strip whose owners bought Cecil County in the 1970s; [the capital suburbs' strip debate](washington-suburbs-drag-strip-debate.md), for Maryland's other strips; [York U.S. 30 Drag-O-Way](york-us-30-dragway-thomasville.md), another strip of the same years across the Pennsylvania line; [Maple Grove](maple-grove-raceway-stauffer-mohnton.md), the Pennsylvania family strip whose owners drove down to look for ideas in 1963.
 
 ## Open questions & disputed details
 

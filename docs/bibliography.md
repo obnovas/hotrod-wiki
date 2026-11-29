@@ -1292,3 +1292,22 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [mag] *Hot Rod*: Drew Hardin's March 1995 editorial; "More Hot Rod Hot Rods on Tour" (September 1995); "Power Tour News: The Goodness of Goodland" (October 1995); "Power Tour '96 Photo Album" (October 1996); "Power Tour West 1998" (September 1998); Cole Quinnell's 2014 and Tori Tellem's 2019 look backs. https://www.hotrod.com/features/the-goodness-of-goodland-october-1995-982-1569-19-1
 - [web] "Day 5 of the Hot Rod Power Tour 1997—Goodland, Kansas," participant's diary, Selectric Typewriter Museum. https://www.selectric.org/powertour97/day05/index.html
 - [ref] "History," Fort Hays Tech | Northwest. https://www.fhnw.edu/about/history
+
+## Round 54 additions (Greer Dragway, Maple Grove Raceway, Back to the Bricks, the Rat Fink Reunion in Manti, the *Bullitt* Mustang)
+- [web] "General Information," Greer Dragway (the track's own history). https://greerdragway.com/general-information
+- [mag] Van Abernethy, "On The Road: Greer Dragway's Rich History," *Drag Illustrated*, September 3, 2025; and "Quain Stott's Southeast Gassers Association Thrills Racers, Fans While Protecting the Sport's History," *Drag Illustrated*, October 19, 2023. https://dragillustrated.com/on-the-road-greer-dragways-rich-history/
+- [local] "Norman Peace Obituary," The Wood Mortuary, Inc., Greer, S.C. (Legacy.com), March 5, 2025. https://www.legacy.com/us/obituaries/name/norman-peace-obituary?id=57745836
+- [web] "About Maple Grove Raceway," "The History of Maple Grove Raceway" and the Walk of Fame, Maple Grove Raceway; "George Weiler's 'Smarty Pants'," Maple Grove Raceway. https://www.maplegroveraceway.com/walk-of-fame/
+- [local] Dino Oberto, "Maple Grove gearing up for 50th Anniversary Spectacular," *Standard-Speaker* (Hazleton, Pa.), June 20, 2012. https://www.standardspeaker.com/2012/06/20/maple-grove-gearing-up-for-50th-anniversary-spectacular/
+- [local] "Editorial: Preservation of track crucial to community's fortunes," *Reading Eagle*, June 8, 2019; "George Weiler Obituary," *Reading Eagle*, April 2017. https://www.readingeagle.com/2019/06/08/editorial-preservation-of-track-crucial-to-communitys-fortunes/
+- [ref] "Eastern Custom Car Association," Kustomrama. https://www.kustomrama.com/wiki/Eastern_Custom_Car_Association
+- [local] *The Flint Journal* (MLive): "Meet your neighbor: Al Hatch," January 1, 2010; Scott Atkinson, July 17, 2012 and August 15, 2013; Malaya Elgarico, August 16, 2019; Roberto Acosta on Walli's founder, May 12, 2014. https://www.mlive.com/entertainment/flint/2013/08/back_to_the_bricks_rolling_cru_1.html
+- [web] "History of Back to the Bricks," Back to the Bricks, 2024. https://backtothebricks.org/historyofbttb/
+- [local] *Deseret News*: AP, "Car designer Ed Roth dies in Manti," April 6, 2001; "Obituary: Edward Roth," April 7, 2001; David Hinckley, May 13, 2005; Ladd Brubaker, June 2, 2012. https://www.deseret.com/2005/5/13/19892083/artwork-of-60s-icon-lives-on-in-his-widow-s-manti-home/
+- [local] Sanpete County Travel and Heritage Council, Rat Fink Reunion press release, April 26, 2005 (Mormon Pioneer National Heritage Area). https://www.mormonpioneerheritage.org/annual-ed-big-daddy-roths-rat-fink-reunion-may-12-14-press-release-4262005/
+- [local] Shoshanah Deschine, "Rat Finks to gather for 20th anniversary," *Sanpete Messenger*, May 25, 2022. https://sanpetemessenger.com/rat-finks-to-gather-for-20th-anniversary/
+- [ref] "Rat Fink Reunion," Kustomrama. https://kustomrama.com/wiki/Rat_Fink_Reunion
+- [ref] Historic American Engineering Record, "1968 Ford Mustang Fastback, Hendersonville, Sumner County, TN," HAER TN-53, 2017, Library of Congress. https://www.loc.gov/pictures/item/tn0501/
+- [mag] Larry Webster, "Found: The real Bullitt Mustang that Steve McQueen tried (and failed) to buy," *Hagerty*, January 14, 2018. https://www.hagerty.com/media/news/mustang-bullitt-found-real-mcqueen/
+- [web] Mark Strassmann, "The return of Steve McQueen's 'Bullitt' Mustang," CBS News *Sunday Morning*, April 22, 2018. https://www.cbsnews.com/news/the-return-of-steve-mcqueen-bullitt-mustang/
+- [mag] Brad Bowling, "Wheels of Fortune: McQueen's Bullitt car sells for $3.4 million," *Antique Trader*, January 21, 2020. https://www.antiquetrader.com/auctions/mcqueens-bullitt-car-sells-for-millions

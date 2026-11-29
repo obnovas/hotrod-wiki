@@ -46,6 +46,7 @@ related:
 - places/woodward-ordinances.md
 - places/central-avenue-albuquerque.md
 - places/cruising-overview.md
+- places/back-to-the-bricks-flint-saginaw-street.md
 canonical_for: []
 location: "Woodward Ave (M-1), north of Eight Mile Road, through Ferndale, Royal Oak, Birmingham and Bloomfield Hills, to Pontiac."
 peak: "mid-1950s to about 1970."

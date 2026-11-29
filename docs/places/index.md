@@ -23,6 +23,7 @@ Hot rodding wasn't only a SoCal export, and it didn't happen only on strips. Thi
 
 - [Cruising overview: the map and the policing scorecard](cruising-overview.md)
 - [Woodward Avenue](woodward.md) and [Woodward's Ordinances](woodward-ordinances.md)
+- [Back to the Bricks, Flint, Mich.](back-to-the-bricks-flint-saginaw-street.md): teenagers of the 1950s cruised Saginaw Street from Colonel's to Walli's to the A&W; in 2005 one of them put a free cruise back on its red bricks, on Woodward's weekend (2005– ).
 - [Van Nuys Boulevard](van-nuys.md), [Bob's Big Boy & the River Road](bobs-big-boy-river-road.md), [Harvey's Broiler](harveys-broiler-downey.md), [Whittier Boulevard](whittier-blvd.md) and [Modesto](modesto.md)
 - [Summer Avenue, Memphis](summer-avenue-memphis.md), [Lake Street & University Ave](lake-street-university.md), [Westheimer, Houston](westheimer-houston.md) and [Central Ave, Albuquerque](central-avenue-albuquerque.md)
 - [Ron's Drive-In, Spokane Valley, Wash.](rons-drive-in-sprague-avenue-spokane-valley.md): a produce vendor who had never fried a burger builds a drive-in on the family farm in 1958 or 1957, and the hot rods keep parking there (⚠ opening year).

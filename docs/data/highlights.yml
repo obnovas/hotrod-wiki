@@ -2476,3 +2476,59 @@ highlights:
     added: '2026-11-28'
     eras: [1950s, 1960s, 1970s, 1980s]
     regions: ['Charlotte, N.C.']
+
+  - id: greer-first-winner-upholstery
+    headline: The first race at Greer Dragway in 1958 went to a young upholstery-shop man running D Gas
+    teaser: Norman Peace won it on October 25, 1958. Decades later a historian dug up his name, and the track made
+      him guest of honor at a gasser race and interviewed him on the starting line.
+    link: drag-racing/greer-dragway-jaycees-south-carolina.md#a-community-project
+    evidence: Norman Peace won it, in Top Eliminator, running D Gas.
+    source_type: Obituary
+    confidence: High
+    flag: none
+    grassroots: true
+    added: '2026-11-29'
+    eras: [1950s, 2010s]
+    regions: ['Greer, S.C.']
+
+  - id: bricks-old-school-1933
+    headline: At Back to the Bricks, a GM electrician drove the 1933 Ford he bought with $650 in graduation money
+    teaser: 'Don Dumler said his job at GM was simple: "we wired up the first of every car." He had owned the coupe
+      for 52 years, and its doors say "Old School."'
+    link: places/back-to-the-bricks-flint-saginaw-street.md#the-people-who-built-the-cars
+    evidence: we wired up the first of every car
+    source_type: Local news
+    confidence: High
+    flag: none
+    grassroots: true
+    added: '2026-11-29'
+    eras: [2010s]
+    regions: ['Flint, Mich.']
+
+  - id: rat-fink-reunion-toilet-seats
+    headline: At Manti's Rat Fink Reunion, about 70 artists paint in Ed Roth's style, on everything up to toilet seats
+    teaser: Ed Roth's widow brought his reunion to the small Utah temple town where he spent his last years. The 2022
+      program had the cars cruising Main Street and banana splits at the end of each night.
+    link: customs/rat-fink-reunion-manti-utah.md#anything-conceivable
+    evidence: skateboards to guitar cases to toilet seats
+    source_type: Local news
+    confidence: High
+    flag: none
+    grassroots: true
+    added: '2026-11-29'
+    eras: [2000s, 2020s]
+    regions: ['Manti, Utah']
+
+  - id: bullitt-teacher-daily-driver
+    headline: The Bullitt hero Mustang was a third-grade teacher's daily driver, and the nuns knew it by its sound
+    teaser: Robert Kiernan bought the car from a 1974 Road & Track ad for $6,000. Robbie Kiernan drove it to the
+      parish school where she taught, and the family turned down Steve McQueen in 1977.
+    link: media/bullitt-mustang-kiernan-hendersonville.md#a-third-grade-teachers-car
+    evidence: Well, there's Robbie!
+    source_type: Archive
+    confidence: High
+    flag: none
+    grassroots: false
+    added: '2026-11-29'
+    eras: [1970s]
+    regions: ['Madison, N.J.']

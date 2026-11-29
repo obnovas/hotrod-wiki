@@ -96,7 +96,7 @@ The 2006 show was the tenth anniversary, and it went on with bridges unfinished 
 
 By 2023, twelve car clubs, ten from Mississippi, one from Mobile and one from Slidell, Louisiana, were supplying 600 of the show's 1,200 volunteers, Bailey said, with three full-time staff.[^s98] In 2025, 10,334 vehicles registered, from 42 states and four other countries, a record. Bailey still calls it their "little car show."[^oswr26] The 30th, in October 2026, had gasser racing at Gulfport Dragway on the schedule.[^oswr26] It began as a way to fill hotel rooms. The year it could not happen, the cruisers came to help, and the next year everybody wore 2005's shirts.
 
-*See also:* [Hot August Nights](hot-august-nights-reno-1986.md), the Reno show it was patterned after; [Biloxi Dragway](../drag-racing/biloxi-dragway-gulf-coast.md), the coast's strip of 1957–67; ["Scraping the Sky"](../customs/slamfest-scrapin-the-coast-gulf-trucks.md), Biloxi's truck show, and a man who has shown at both; ["A Show of Our Own"](../street-rodding/daytona-turkey-run-sarjeant.md), Daytona's Thanksgiving show.
+*See also:* [Hot August Nights](hot-august-nights-reno-1986.md), the Reno show it was patterned after; [Biloxi Dragway](../drag-racing/biloxi-dragway-gulf-coast.md), the coast's strip of 1957–67; ["Scraping the Sky"](../customs/slamfest-scrapin-the-coast-gulf-trucks.md), Biloxi's truck show, and a man who has shown at both; ["A Show of Our Own"](../street-rodding/daytona-turkey-run-sarjeant.md), Daytona's Thanksgiving show; [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md), Flint's free cruise on Woodward's weekend.
 
 ## Open questions & disputed details
 
