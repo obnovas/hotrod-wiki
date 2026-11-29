@@ -1,6 +1,6 @@
 ---
-title: 'The Neighbor Guy: Ed Roth and the Rat Fink Reunion in Manti, Utah (1977–2022)'
-summary: 'The Rat Fink Reunion began in 1977 as a party for the people who had worked in Ed Roth''s California shop. Roth spent his last years in Manti, a small Utah temple town, and after he died there in 2001 his widow made it a yearly reunion where about 70 artists pinstripe anything at hand and the proceeds go to the town.'
+title: 'The Neighbor Guy: Ed Roth and the Rat Fink Reunion in Manti, Utah (2003–2022)'
+summary: 'The Rat Fink Reunion began, by one account, as a 1977 party for the people who had worked in Ed Roth''s California shop. Roth spent his last years in Manti, a Utah temple town, and after he died there in 2001 his widow made it a yearly reunion where about 70 artists pinstripe anything at hand and the proceeds go to the town.'
 department: customs
 era: 2000s
 eras:
@@ -64,7 +64,7 @@ location: 'The Rat Fink Museum at 404 East 300 North, Manti, Utah, about 120 mil
 peak: 'About 70 artists expected for the 20th reunion in June 2022, and 350 vehicles at the 2021 car show[^sm22]'
 status: 'Held each spring in Manti since 2003, organized by Ilene Roth[^kr][^sm22]'
 ---
-# The Neighbor Guy: Ed Roth and the Rat Fink Reunion in Manti, Utah (1977–2022)
+# The Neighbor Guy: Ed Roth and the Rat Fink Reunion in Manti, Utah (2003–2022)
 
 *A Christmas party for Roth's old shop hands, a barbecue made from a Datsun pickup bed, a convert who wanted a quiet town with a temple, pinstripers who will stripe toilet seats, and banana splits every night*
 
