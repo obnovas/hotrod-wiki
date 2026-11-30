@@ -1,6 +1,6 @@
 ---
-title: 'Every Sunday Since 1955: Yello Belly Drag Strip and the Sisters Who Kept It (Grand Prairie, Texas, 1955– )'
-summary: 'A Dallas landowner paved a drag strip for the racers on his Trinity River land in 1955 and, by the track''s account, named it to tease them about their nerve. Since 1968 one family of sisters has run it as a Sunday street racers'' track outside the NHRA.'
+title: 'Every Sunday Since 1955, by the Family''s Count: Yello Belly Drag Strip and the Sisters Who Kept It (Grand Prairie, Texas, 1950s– )'
+summary: 'A Dallas landowner paved a drag strip for the racers on his Trinity River land in 1955, by the track''s account, and named it, by that account, to tease them about their nerve. Since 1968 one family of sisters has run it as a Sunday street racers'' track outside the NHRA.'
 department: drag-racing
 era: 1950s
 eras:
@@ -54,7 +54,7 @@ location: '4702 East Main Street, Grand Prairie, Texas, on Highway 180, near the
 peak: 'Sunday afternoons since 1955, by the family''s count; by 2016 also Thursday nights, with racers from Oak Cliff, Duncanville and towns around Dallas and Fort Worth[^nbc11][^do16]'
 status: 'Running in 2024 as a family-run business; an eighth-mile track outside NHRA sanction in 2016[^ybh][^do16]'
 ---
-# Every Sunday Since 1955: Yello Belly Drag Strip and the Sisters Who Kept It (Grand Prairie, Texas, 1955– )
+# Every Sunday Since 1955, by the Family's Count: Yello Belly Drag Strip and the Sisters Who Kept It (Grand Prairie, Texas, 1950s– )
 
 *A millionaire's riverbed, a name meant as a tease, steel sheds built to be warehouses, a young woman who bought the place in 1968, and a sister who promised to keep it going*
 
@@ -68,13 +68,13 @@ status: 'Running in 2024 as a family-run business; an eighth-mile track outside 
 
 ## A riverbed and a millionaire
 
-Yello Belly is a drag strip a landowner paved for the racers already on his land, and named, by the track's account, to tease them. It has stayed at the same address on East Main Street in Grand Prairie since 1955, and one family of sisters has run it since 1968.[^ybh] That is what sets it apart: a street racers' Sunday track that stayed in one family's hands for most of seventy years.
+Yello Belly is a drag strip a landowner paved for the racers already on his land, and named, by the track's account, to tease them. It has stayed at the same address on East Main Street in Grand Prairie since 1955, by the track's count<sup class="hr-q" id="qr-2"><a href="#q-2" title="Sources disagree: see the bottom of the page">⚠</a></sup>, and one family of sisters has run it since 1968.[^ybh] That is what sets it apart: a street racers' Sunday track that stayed in one family's hands for most of seventy years.
 
 The track's own history starts in the early 1950s, with young car enthusiasts racing in the sandy river bottom of the Trinity River near Grand Prairie, just outside Dallas. The police often shut them down. The man who owned the land, O.L. Nelms, was a frequent spectator, and the racers talked him into building them a proper strip.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^ybh][^yba]
 
 Nelms was a Dallas real estate man. A Forest Hills neighborhood history says he sold hominy door to door at 8, left school in the third grade, and built a tobacco and candy wholesale business before he went into motels, apartments and shopping centers. After a sale he handed out a cigar whose band said, "Help O.L. Nelms Make a Million Dollars." Later his billboards thanked everyone "for helping O.L. Nelms make another million." He also built the Longhorn Ballroom, and he died in 1972.[^fh]
 
-In 1955 Nelms built an asphalt strip, run by volunteers.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^ybh] The track says he named it Yello Belly Drag Strip as a playful jab at the racers' nerve, and the name stuck.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^ybh] A fence went up, and racers and spectators paid 50 cents each. The gates opened at noon every Sunday and closed at dusk, and the races were flagged off and flagged at the finish, the way they had been on the street.[^ybh]
+In 1955, by the track's count, Nelms built an asphalt strip, run by volunteers.<sup class="hr-q"><a href="#q-2" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^ybh] The track says he named it Yello Belly Drag Strip as a playful jab at the racers' nerve, and the name stuck.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^ybh] A fence went up, and racers and spectators paid 50 cents each. The gates opened at noon every Sunday and closed at dusk, and the races were flagged off and flagged at the finish, the way they had been on the street.[^ybh]
 
 In the 1960s Nelms put up steel structures along both sides of the track, with metal roofs and dock-high foundations, so they could easily become warehouses if the track ever had to close. It never did. The track says it is the only drag strip it knows of where you can park your car under a roof at trackside and watch.[^ybh]
 

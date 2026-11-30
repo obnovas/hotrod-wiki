@@ -1199,11 +1199,12 @@ themes:
         q: Who built Yello Belly Drag Strip, and where did the name come from?
         a: >-
           O.L. Nelms, a Dallas real estate man, built an asphalt strip on his land by the Trinity River at Grand
-          Prairie, Texas, in 1955; the track says he named it as a jab at the racers' nerve ◐ (see Open questions).
-          Charlcie Townson bought it in 1968, and her family has run it every Sunday since.
+          Prairie, Texas, in 1955, by the track's account ⚠ (see Open questions). The track says he named it as a jab
+          at the racers' nerve ◐ (see Open questions). Charlcie Townson bought it in 1968, and her family has run it
+          every Sunday since.
         link: drag-racing/yello-belly-drag-strip-grand-prairie.md
         also: [drag-racing/houston-freeway-dragstrip.md]
-        flag: drag-racing/yello-belly-drag-strip-grand-prairie.md#q-3
+        flag: [drag-racing/yello-belly-drag-strip-grand-prairie.md#q-2, drag-racing/yello-belly-drag-strip-grand-prairie.md#q-3]
       - id: tulsa-first-world-finals
         q: Where did NHRA crown its first season champions?
         a: >-
