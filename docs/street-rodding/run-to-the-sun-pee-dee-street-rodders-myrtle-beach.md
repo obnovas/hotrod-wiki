@@ -1,5 +1,5 @@
 ---
-title: 'Next Year''s T-Shirt: The Pee Dee Street Rodders and Run to the Sun (Myrtle Beach, S.C., 1988– )'
+title: 'Next Year''s T-Shirt: The Pee Dee Street Rodders and Run to the Sun (Myrtle Beach, S.C., 1980s– )'
 summary: 'A Florence club of about thirty families put on a spring show in a Myrtle Beach mall parking lot with 84 cars, in 1988 by most accounts, and gave the money to charity. By 2014 it drew more than 3,100 cars and trucks, and the best car and truck still go on the next year''s T-shirt instead of class trophies.'
 department: street-rodding
 era: 1980s
@@ -52,7 +52,7 @@ location: 'The old Myrtle Square Mall site, 2501 North Kings Highway, Myrtle Bea
 peak: 'More than 3,100 cars and trucks in 2014 and 3,323 registered in 2019, from 27 states and Canada[^sch15][^ch19]'
 status: 'Held each spring by the Pee Dee Street Rodders; the 35th show was in March 2024[^wmbf24]'
 ---
-# Next Year's T-Shirt: The Pee Dee Street Rodders and Run to the Sun (Myrtle Beach, S.C., 1988– )
+# Next Year's T-Shirt: The Pee Dee Street Rodders and Run to the Sun (Myrtle Beach, S.C., 1980s– )
 
 *Thirty families from Florence, 84 cars at the beach, $500 for a child's wish, a pottery-mall parking lot, ladies' plaques instead of class trophies, and a winning car on the next year's shirt*
 
