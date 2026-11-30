@@ -97,7 +97,7 @@ The show kept growing. In 2013, at 69, O'Connor expected nearly 7,800 cars, the 
 
 The 26th show, in July 2026, moved to a Thursday-to-Saturday schedule, added a lowrider hydraulics throwdown on opening night and ended with a burnout afterparty at ESTA's drag strip north of Syracuse.<sup class="hr-q" id="qr-4"><a href="#q-4" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^cny26] Its charities took in a record $107,877, and the 2027 dates were already set.[^sn26] The NSRA came to Syracuse once. Two hot rodders from the class of 1962 gave the town a Nationals of its own, and it stayed.
 
-*See also:* [The early NSRA Nationals](nsra-early-nationals.md), and the meet that went to Louisville; [the Rocky Mountain Street Rod Nationals](rocky-mountain-street-rod-nationals-pueblo.md), an NSRA meet a steel town adopted; [Back to the 50's](back-to-the-50s-msra-st-paul-1974.md), a club's tune-up for hosting the Nats; [Hot August Nights](../media/hot-august-nights-reno-1986.md), another city's show that outgrew its first guess.
+*See also:* [The early NSRA Nationals](nsra-early-nationals.md), and the meet that went to Louisville; [the Rocky Mountain Street Rod Nationals](rocky-mountain-street-rod-nationals-pueblo.md), an NSRA meet a steel town adopted; [Back to the 50's](back-to-the-50s-msra-st-paul-1974.md), a club's tune-up for hosting the Nats; [Hot August Nights](../media/hot-august-nights-reno-1986.md), another city's show that outgrew its first guess; [Run to the Sun](run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md), a club charity show in Myrtle Beach.
 
 ## Open questions & disputed details
 

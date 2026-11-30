@@ -117,7 +117,7 @@ On January 14, 2018, the Kiernans' Mustang was shown at the North American Inter
 
 The family toured with it for two years. On January 10, 2020, at Mecum's auction in Kissimmee, Florida, Sean drove it in front of a standing crowd of 25,000 with his sister, Kelly Cotton, in the passenger seat, and it sold for $3.4 million plus a 10 percent buyer's premium.[^at20] "It's not just a '68 Fastback; it is my dad's car," Sean had said.[^cbs18] McQueen had asked for it unrestored, and that is how the Kiernans kept it.
 
-*See also:* [*Vanishing Point*](vanishing-point-cisco-goldfield-1970.md), Balchowsky's next chase cars; [*Eleanor* and *Gone in 60 Seconds*](eleanor-halicki-gone-in-60-seconds.md), another movie Mustang; [*Smokey and the Bandit*](smokey-and-the-bandit-jonesboro-mcdonough.md); [the Hirohata Merc](../customs/hirohata-mercury.md), a custom the same federal record documented in 2017.
+*See also:* [*Vanishing Point*](vanishing-point-cisco-goldfield-1970.md), Balchowsky's next chase cars; [*Eleanor* and *Gone in 60 Seconds*](eleanor-halicki-gone-in-60-seconds.md), another movie Mustang; [*Smokey and the Bandit*](smokey-and-the-bandit-jonesboro-mcdonough.md); [the Hirohata Merc](../customs/hirohata-mercury.md), a custom the same federal record documented in 2017; [*Two-Lane Blacktop*'s camera car](two-lane-blacktop-interior-car-walt-bailey.md), another movie car a fan kept.
 
 ## Open questions & disputed details
 

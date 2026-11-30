@@ -42,6 +42,7 @@ tags:
 - family-business
 - grassroots-sources
 related:
+- street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md
 - eras/1970s-street-rod-nationals.md
 - street-rodding/nsra-early-nationals.md
 - media/hot-august-nights-reno-1986.md
@@ -81,7 +82,7 @@ Rick Finzer was its longtime event director. "For more than 50 years, he lived a
 
 The 53rd fall show was set for November 25 through 29, 2026.[^htn26] On November 20 the organizers canceled it. Historic rainfall and flooding had made the grounds unsafe. Vendors' spaces moved to November 2027, and the raffle drawing was set for a livestream on November 28.[^trhome] Sarjeant's son, the boy who cried at the parade, is still part of the Turkey Run.[^htn26] It started as a show of their own, for a hot rod that wasn't allowed in.
 
-*See also:* [Peoria, and the Boss Who Never Said Yes](../eras/1970s-street-rod-nationals.md) and [the early Street Rod Nationals](nsra-early-nationals.md), the same street rod years; [Hot August Nights](../media/hot-august-nights-reno-1986.md), Reno's show from 1986; ["The 2005 Shirts"](../media/cruisin-the-coast-mississippi-gulf.md), the Mississippi Gulf Coast's October cruise.
+*See also:* [Peoria, and the Boss Who Never Said Yes](../eras/1970s-street-rod-nationals.md) and [the early Street Rod Nationals](nsra-early-nationals.md), the same street rod years; [Hot August Nights](../media/hot-august-nights-reno-1986.md), Reno's show from 1986; ["The 2005 Shirts"](../media/cruisin-the-coast-mississippi-gulf.md), the Mississippi Gulf Coast's October cruise; [Run to the Sun](run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md), a club charity show in Myrtle Beach.
 
 ## Open questions & disputed details
 

@@ -113,7 +113,7 @@ As for the closing, a Yellow Bullet forum recollection says it came at the end o
 
 The racers had stayed at the two-story house. Don was about 13 in 1960. We therefore credit the Gay family (Carl and Marie) as buyers.
 
-*See also:* [Gene Snow](../people/gene-snow.md), [Voices: Strip Owners & Door-Slammers](../voices/strip-owners-and-door-slammers.md), [Texas: Caddo Mills...](../places/texas.md), [Westheimer cruising](../places/westheimer-houston.md), [Detroit & Cordova](detroit-cordova.md) (other early purpose-built strips), [Regional Scenes](../places/regional-scenes.md).
+*See also:* [Gene Snow](../people/gene-snow.md), [Voices: Strip Owners & Door-Slammers](../voices/strip-owners-and-door-slammers.md), [Texas: Caddo Mills...](../places/texas.md), [Westheimer cruising](../places/westheimer-houston.md), [Detroit & Cordova](detroit-cordova.md) (other early purpose-built strips), [Regional Scenes](../places/regional-scenes.md); [Yello Belly Drag Strip](yello-belly-drag-strip-grand-prairie.md), a family-run Sunday strip outside Dallas since 1955.
 
 ## Open questions & disputed details
 

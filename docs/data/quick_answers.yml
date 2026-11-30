@@ -1195,6 +1195,31 @@ themes:
         link: drag-racing/maple-grove-raceway-stauffer-mohnton.md
         also: [drag-racing/cecil-county-drag-o-way-rising-sun.md]
         flag: drag-racing/maple-grove-raceway-stauffer-mohnton.md#q-3
+      - id: yello-belly-name
+        q: Who built Yello Belly Drag Strip, and where did the name come from?
+        a: >-
+          O.L. Nelms, a Dallas real estate man, built an asphalt strip on his land by the Trinity River at Grand
+          Prairie, Texas, in 1955; the track says he named it as a jab at the racers' nerve ◐ (see Open questions).
+          Charlcie Townson bought it in 1968, and her family has run it every Sunday since.
+        link: drag-racing/yello-belly-drag-strip-grand-prairie.md
+        also: [drag-racing/houston-freeway-dragstrip.md]
+        flag: drag-racing/yello-belly-drag-strip-grand-prairie.md#q-3
+      - id: tulsa-first-world-finals
+        q: Where did NHRA crown its first season champions?
+        a: >-
+          At Southwest Raceway in Tulsa, Okla., at the first NHRA World Finals in 1965, where the prizes included six new
+          Ford Mustangs. The Finals stayed through 1968, and Bennie Osborn, a welder from Sand Springs, won Top Fuel
+          there in 1967 and 1968.
+        link: drag-racing/tulsa-raceway-park-southwest-raceway.md
+        also: [people/eddie-schartman.md]
+      - id: tulsa-raceway-lease
+        q: How did Tulsa Raceway Park survive being sold in 2011?
+        a: >-
+          The land went to APAC-Central for $3.425 million, and the track was set to close. Todd Martin, who had sold
+          it, and car dealer Keith Haney, who had both raced there since grade school, signed a five-year lease and kept
+          it racing; they still owned it in 2022.
+        link: drag-racing/tulsa-raceway-park-southwest-raceway.md
+        also: [drag-racing/oklahoma-city-nationals-rush-springs.md]
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1735,6 +1760,15 @@ themes:
         link: people/alexander-brothers-detroit-customizers.md
         also: [people/bill-hines-leadslinger-hydraulics.md]
         flag: people/alexander-brothers-detroit-customizers.md#q-2
+      - id: denise-mosley-doll
+        q: Why does a Wyoming pinstriper sign her work "Doll"?
+        a: >-
+          Denise Mosley taught high school art in Sweetwater County for 15 years, and her website says the pen name gave
+          her some anonymity with her students ◐ (see Open questions). She stripes in front of the crowd at shows,
+          because people do not understand pinstriping until they see it done.
+        link: people/denise-mosley-doll-kustom-green-river-pinstriper.md
+        also: [people/bikini-keeney-gator-gaydos-midwest-pinstripers.md]
+        flag: people/denise-mosley-doll-kustom-green-river-pinstriper.md#q-1
   - id: cars-customs-and-techniques
     title: Cars, customs and techniques
     questions:
@@ -2113,6 +2147,23 @@ themes:
         link: media/bullitt-mustang-kiernan-hendersonville.md
         also: [media/eleanor-halicki-gone-in-60-seconds.md]
         flag: media/bullitt-mustang-kiernan-hendersonville.md#q-1
+      - id: run-to-the-sun-shirt
+        q: What do the winners at Run to the Sun in Myrtle Beach get?
+        a: >-
+          No class trophies. The Pee Dee Street Rodders give sponsor plaques and put their best car, truck and street
+          rod on the front of next year's club T-shirt. The Florence club's charity show began with 84 cars in 1988 by
+          most accounts ⚠ (see Open questions).
+        link: street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md
+        also: [street-rodding/daytona-turkey-run-sarjeant.md]
+        flag: street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md#q-1
+      - id: two-lane-blacktop-camera-car
+        q: Which Two-Lane Blacktop car still looks the way it did in the film?
+        a: >-
+          The interior camera car, the one James Taylor drove most. A studio mechanic's son painted it white; Walt
+          Bailey found it in Canada in 2000, put it back in primer with builder Richard Ruth's help, and sold it at
+          Barrett-Jackson for $159,500 in 2015.
+        link: media/two-lane-blacktop-interior-car-walt-bailey.md
+        also: [drag-racing/lakeland-dragway-amusement-park.md]
   - id: how-we-know
     title: Sources and how we know
     questions:

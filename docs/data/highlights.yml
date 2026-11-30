@@ -2532,3 +2532,45 @@ highlights:
     added: '2026-11-29'
     eras: [1970s]
     regions: ['Madison, N.J.']
+
+  - id: yello-belly-warehouse-sheds
+    headline: Yello Belly's owner built its trackside sheds so they could turn into warehouses if the strip closed
+    teaser: In the 1960s the landowner put up steel structures with dock-high foundations along the Grand Prairie,
+      Texas, strip. It never closed, and the track says it knows of no other strip where you can park under a roof and watch.
+    link: drag-racing/yello-belly-drag-strip-grand-prairie.md#a-riverbed-and-a-millionaire
+    evidence: so they could easily become warehouses if the track ever had to close
+    source_type: Local history site
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-11-30'
+    eras: [1960s]
+    regions: ['Grand Prairie, Texas']
+
+  - id: tulsa-osborn-no-flowers
+    headline: '"Tell them not to send flowers": the Sand Springs welder who won Top Fuel at Tulsa twice'
+    teaser: Bennie Osborn won NHRA's Top Fuel world title at the Tulsa Finals in 1967 and 1968. In 2009 he stood beside
+      his old championship car at a Tulsa show and sent word that he was still alive and in the same place.
+    link: drag-racing/tulsa-raceway-park-southwest-raceway.md#the-wizard-from-sand-springs
+    evidence: Tell them not to send flowers, I am still alive and in the same place.
+    source_type: Oral history
+    confidence: High
+    flag: none
+    grassroots: true
+    added: '2026-11-30'
+    eras: [1960s, 2000s]
+    regions: ['Sand Springs, Okla.']
+
+  - id: two-lane-blacktop-drive-in
+    headline: The fan who saved Two-Lane Blacktop's camera car first saw the film from the seat of his own '55
+    teaser: Walt Bailey watched it at 20 at a drive-in in Missouri. He found the interior car in Canada in 2000, put it
+      back in primer and took it to Tanglewood to show James Taylor.
+    link: media/two-lane-blacktop-interior-car-walt-bailey.md#the-man-at-the-missouri-drive-in
+    evidence: sitting in his own 1955 Chevy at a drive-in in Missouri
+    source_type: Local news
+    confidence: High
+    flag: none
+    grassroots: false
+    added: '2026-11-30'
+    eras: [1970s, 2000s]
+    regions: ['Stockbridge, Mass.']

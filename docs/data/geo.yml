@@ -297,6 +297,7 @@ places:
   'Fife, Washington': {lat: 47.2323, lon: -122.3506, precision: town, source: 'Census Gazetteer 2024: Fife city'}
   'Flemington, New Jersey': {lat: 40.5086, lon: -74.8599, precision: town, source: 'Census Gazetteer 2024: Flemington borough'}
   'Flint, Michigan': {lat: 43.0244, lon: -83.692, precision: town, source: 'Census Gazetteer 2024: Flint city'}
+  'Florence, South Carolina': {lat: 34.1789, lon: -79.7922, precision: town, source: 'Census Gazetteer 2024: Florence city'}
   'Fontana, California': {lat: 34.1097, lon: -117.4629, precision: town, source: 'Census Gazetteer 2024: Fontana city'}
   'Forest Park, Georgia': {lat: 33.6205, lon: -84.3582, precision: town, source: 'Census Gazetteer 2024: Forest Park city'}
   'Fort Collins, Colorado': {lat: 40.5482, lon: -105.0648, precision: town, source: 'Census Gazetteer 2024: Fort Collins city'}
@@ -339,6 +340,7 @@ places:
   'Grand Blanc, Michigan': {lat: 42.9325, lon: -83.6205, precision: town, source: 'Census Gazetteer 2024: Grand Blanc city'}
   'Grand Island, Nebraska': {lat: 40.9214, lon: -98.3586, precision: town, source: 'Census Gazetteer 2024: Grand Island city'}
   'Grand Junction, Colorado': {lat: 39.0891, lon: -108.5675, precision: town, source: 'Census Gazetteer 2024: Grand Junction city'}
+  'Grand Prairie, Texas': {lat: 32.6861, lon: -97.0208, precision: town, source: 'Census Gazetteer 2024: Grand Prairie city'}
   'Grand Rapids, Michigan': {lat: 42.9612, lon: -85.6556, precision: town, source: 'Census Gazetteer 2024: Grand Rapids city'}
   'Grandview, Indiana': {lat: 37.936, lon: -86.9834, precision: town, source: 'Census Gazetteer 2024: Grandview town'}
   'Grandview, Missouri': {lat: 38.8814, lon: -94.5227, precision: town, source: 'Census Gazetteer 2024: Grandview city'}
@@ -347,6 +349,7 @@ places:
   'Great Falls, South Carolina': {lat: 34.5721, lon: -80.9053, precision: town, source: 'Census Gazetteer 2024: Great Falls town'}
   'Great Meadows, New Jersey': {lat: 40.8758, lon: -74.8966, precision: town, source: 'Census Gazetteer 2024: Great Meadows CDP'}
   'Greeley, Colorado': {lat: 40.4166, lon: -104.7733, precision: town, source: 'Census Gazetteer 2024: Greeley city'}
+  'Green River, Wyoming': {lat: 41.5129, lon: -109.4708, precision: town, source: 'Census Gazetteer 2024: Green River city'}
   'Greenbelt, Maryland': {lat: 38.9947, lon: -76.8854, precision: town, source: 'Census Gazetteer 2024: Greenbelt city'}
   'Greencastle, Indiana': {lat: 39.6418, lon: -86.8463, precision: town, source: 'Census Gazetteer 2024: Greencastle city'}
   'Greensboro, North Carolina': {lat: 36.0949, lon: -79.8236, precision: town, source: 'Census Gazetteer 2024: Greensboro city'}
@@ -549,6 +552,7 @@ places:
   'Muleshoe, Texas': {lat: 34.2292, lon: -102.7284, precision: town, source: 'Census Gazetteer 2024: Muleshoe city'}
   'Mulvane, Kansas': {lat: 37.4765, lon: -97.2354, precision: town, source: 'Census Gazetteer 2024: Mulvane city'}
   'Muncie, Indiana': {lat: 40.1988, lon: -85.3951, precision: town, source: 'Census Gazetteer 2024: Muncie city'}
+  'Myrtle Beach, South Carolina': {lat: 33.7104, lon: -78.886, precision: town, source: 'Census Gazetteer 2024: Myrtle Beach city'}
   'Nashville, Arkansas': {lat: 33.9419, lon: -93.8517, precision: town, source: 'Census Gazetteer 2024: Nashville city'}
   'Nashville, Tennessee': {lat: 36.1718, lon: -86.785, precision: town, source: 'Census Gazetteer 2024: Nashville-Davidson metropolitan government (balance)'}
   'Natick, Massachusetts': {lat: 42.2848, lon: -71.3488, precision: town, source: 'Census Gazetteer 2024: Natick town'}
@@ -598,6 +602,7 @@ places:
   'Osceola, Indiana': {lat: 41.6657, lon: -86.0787, precision: town, source: 'Census Gazetteer 2024: Osceola town'}
   'Oswego, Illinois': {lat: 41.6832, lon: -88.3388, precision: town, source: 'Census Gazetteer 2024: Oswego village'}
   'Otsego, Michigan': {lat: 42.458, lon: -85.6986, precision: town, source: 'Census Gazetteer 2024: Otsego city'}
+  'Owasso, Oklahoma': {lat: 36.2872, lon: -95.8354, precision: town, source: 'Census Gazetteer 2024: Owasso city'}
   'Owensboro, Kentucky': {lat: 37.7572, lon: -87.1174, precision: town, source: 'Census Gazetteer 2024: Owensboro city'}
   'Oxford, Georgia': {lat: 33.6284, lon: -83.8723, precision: town, source: 'Census Gazetteer 2024: Oxford city'}
   'Oxford, Maine': {lat: 44.1449, lon: -70.5239, precision: town, source: 'Census Gazetteer 2024: Oxford CDP'}
@@ -675,6 +680,7 @@ places:
   'Roanoke, Virginia': {lat: 37.2785, lon: -79.9582, precision: town, source: 'Census Gazetteer 2024: Roanoke city'}
   'Rochester, New York': {lat: 43.1699, lon: -77.6169, precision: town, source: 'Census Gazetteer 2024: Rochester city'}
   'Rock Island, Illinois': {lat: 41.4694, lon: -90.5853, precision: town, source: 'Census Gazetteer 2024: Rock Island city'}
+  'Rock Springs, Wyoming': {lat: 41.5947, lon: -109.2209, precision: town, source: 'Census Gazetteer 2024: Rock Springs city'}
   'Rockingham, North Carolina': {lat: 34.9386, lon: -79.7603, precision: town, source: 'Census Gazetteer 2024: Rockingham city'}
   'Rockwood, Michigan': {lat: 42.0703, lon: -83.2417, precision: town, source: 'Census Gazetteer 2024: Rockwood city'}
   'Rolla, Missouri': {lat: 37.9459, lon: -91.7612, precision: town, source: 'Census Gazetteer 2024: Rolla city'}
@@ -699,6 +705,7 @@ places:
   'San Jose, California': {lat: 37.296, lon: -121.8146, precision: town, source: 'Census Gazetteer 2024: San Jose city'}
   'San Leandro, California': {lat: 37.7034, lon: -122.163, precision: town, source: 'Census Gazetteer 2024: San Leandro city'}
   'San Rafael, California': {lat: 37.981, lon: -122.5069, precision: town, source: 'Census Gazetteer 2024: San Rafael city'}
+  'Sand Springs, Oklahoma': {lat: 36.1365, lon: -96.132, precision: town, source: 'Census Gazetteer 2024: Sand Springs city'}
   'Sanford, Maine': {lat: 43.4241, lon: -70.7579, precision: town, source: 'Census Gazetteer 2024: Sanford city'}
   'Santa Ana, California': {lat: 33.7363, lon: -117.8829, precision: town, source: 'Census Gazetteer 2024: Santa Ana city'}
   'Santa Clara, California': {lat: 37.3646, lon: -121.968, precision: town, source: 'Census Gazetteer 2024: Santa Clara city'}
@@ -715,6 +722,7 @@ places:
   'Sciotoville, Ohio': {lat: 38.7581, lon: -82.8913, precision: town, source: 'USGS GNIS: Sciotoville (Populated Place, Scioto County, GNIS 1065293)'}
   'Scottsbluff, Nebraska': {lat: 41.8681, lon: -103.662, precision: town, source: 'Census Gazetteer 2024: Scottsbluff city'}
   'Scottsdale, Arizona': {lat: 33.6843, lon: -111.8614, precision: town, source: 'Census Gazetteer 2024: Scottsdale city'}
+  'Scranton, South Carolina': {lat: 33.9173, lon: -79.7441, precision: town, source: 'Census Gazetteer 2024: Scranton town'}
   'Scribner, Nebraska': {lat: 41.6652, lon: -96.6653, precision: town, source: 'Census Gazetteer 2024: Scribner city'}
   'Sedalia, Missouri': {lat: 38.7052, lon: -93.2358, precision: town, source: 'Census Gazetteer 2024: Sedalia city'}
   'Seffner, Florida': {lat: 28.0016, lon: -82.2741, precision: town, source: 'Census Gazetteer 2024: Seffner CDP'}
@@ -757,6 +765,7 @@ places:
   'Star, Idaho': {lat: 43.7042, lon: -116.4878, precision: town, source: 'Census Gazetteer 2024: Star city'}
   'Staunton, Virginia': {lat: 38.158, lon: -79.0619, precision: town, source: 'Census Gazetteer 2024: Staunton city'}
   'Sterling, Illinois': {lat: 41.7997, lon: -89.6959, precision: town, source: 'Census Gazetteer 2024: Sterling city'}
+  'Stockbridge, Massachusetts': {lat: 42.302, lon: -73.323, precision: town, source: 'Census Gazetteer 2024: Stockbridge town'}
   'Stockton Springs, Maine': {lat: 44.514, lon: -68.8391, precision: town, source: 'Census Gazetteer 2024: Stockton Springs town'}
   'Stockton, California': {lat: 37.9766, lon: -121.3086, precision: town, source: 'Census Gazetteer 2024: Stockton city'}
   'Stone Ridge, New York': {lat: 41.8467, lon: -74.1545, precision: town, source: 'Census Gazetteer 2024: Stone Ridge CDP'}
@@ -1016,6 +1025,7 @@ strips:
   Lakeland Dragway: {place: 'Lakeland, Tennessee'}
   Lakeview Drag Strip: {place: 'Bassett, Virginia'}
   Lancaster Drag-O-Way: {place: 'Manor Township, Pennsylvania'}
+  Lapeer International Dragway: {place: 'Lapeer, Michigan'}
   LaPlace Dragway: {place: 'LaPlace, Louisiana'}
   Las Vegas Motor Speedway: {place: 'Las Vegas, Nevada'}
   Lassiter Mountain Dragway: {place: 'Fultondale, Alabama'}
@@ -1029,6 +1039,7 @@ strips:
   Magic City International Dragway: {place: 'Minot, North Dakota'}
   Mahlon Sweet Airport drag strip: {place: 'Eugene, Oregon'}
   Manassas Drag Strip (Huntsville Dragway): {place: 'Harvest, Alabama'}
+  Maple Grove Raceway: {place: 'Mohnton, Pennsylvania'}
   Marana Army Air Field drags: {place: 'Marana, Arizona'}
   McConnell AFB runway: {place: 'Wichita, Kansas'}
   McMinnville Airport drag strip: {place: 'McMinnville, Oregon'}
@@ -1137,6 +1148,7 @@ strips:
   Tucson Dragway (Houghton Road): {place: 'Tucson, Arizona'}
   Tucson Dragway (Pima County Fairgrounds): {place: 'Tucson, Arizona'}
   Tulsa North Airport strip: {place: 'Tulsa, Oklahoma'}
+  Tulsa Raceway Park: {place: 'Tulsa, Oklahoma'}
   Twin City Dragway: {place: 'Oldsmar, Florida'}
   U.S. 13 Dragway: {place: 'Delmar, Delaware'}
   U.S. 131 Dragway (Martin Dragway): {place: 'Martin, Michigan'}
@@ -1154,13 +1166,12 @@ strips:
   Winslow Drag Strip: {place: 'Winslow, Arizona'}
   Winterport Dragway: {place: 'Winterport, Maine'}
   Woodburn Drag Strip: {place: 'Woodburn, Oregon'}
+  Yello Belly Drag Strip: {place: 'Grand Prairie, Texas'}
   Yellow River Drag Strip: {place: 'Covington, Georgia'}
   York U.S. 30 Drag-O-Way: {place: 'Thomasville, Pennsylvania'}
   Yuma Drag Strip (Highway 80): {place: 'Yuma, Arizona'}
   Yuma Drag Strip (Wellton airstrip): {place: 'Wellton, Arizona'}
   Zephyrhills Airport drag strip: {place: 'Zephyrhills, Florida'}
-  Maple Grove Raceway: {place: 'Mohnton, Pennsylvania'}
-  Lapeer International Dragway: {place: 'Lapeer, Michigan'}
 
 not_mapped:
   75-80 Drag-A-Way: the articles that name it do not give its town, so it has no pin yet

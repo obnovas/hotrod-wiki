@@ -25,6 +25,7 @@ How did a Barris chop in Lynwood become a look copied in Akron, Wichita and Port
 - [*Thunder Road* in Asheville (N.C., 1957)](thunder-road-asheville-bootleg-cars-1957.md): by one local account, Robert Mitchum's company buys real moonshine cars, a Canton racer's Y-block goes in the lead Ford, and a family of former runners teaches the spins (◐ the cars, the engine and the lessons); 23,000 tickets sell at one Asheville theater.
 - [A Dynamite-Loaded Camaro: *Vanishing Point* in Cisco, Utah, and Goldfield, Nev. (1970)](vanishing-point-cisco-goldfield-1970.md): Chrysler's white Challengers, a 1967 Camaro loaded with dynamite that a family photographed at Cisco before the crash, and the fans who drive the route (⚠ five cars or eight; ◐ the crash date).
 - ["Closer to Texas": The Lonestar Round Up (Austin, Texas)](lonestar-round-up-kontinentals-austin.md): a car club named for the Continental Club starts its own show in 2002 so Texans need not drive to California, with bands on the stage, cars 1963 or older and a T coupe built in 30 days to drive there (⚠ the first year's count).
+- [The Car the Camera Rode In: *Two-Lane Blacktop*'s '55 Chevy and Walt Bailey](two-lane-blacktop-interior-car-walt-bailey.md): three '55s built on Lankershim Boulevard in 1970, primered at the director's order; the interior camera car goes to a studio mechanic's son, turns up in Canada in 2000, and is put back by a fan who first saw the film from his own '55 at a Missouri drive-in (◐ the *Smokey and the Bandit* engine sounds).
 
 **Elsewhere in the archive**
 

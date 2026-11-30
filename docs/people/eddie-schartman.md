@@ -77,7 +77,7 @@ In Pro Stock, the 1972 Gatornationals tech crew disqualified his Maverick becaus
 
 The first pass, in December 1965, went 166 mph and took out the finish-line lights. The 1966 World Finals was NHRA's first Funny Car eliminator win.
 
-*See also:* [The Ohio Gassers](../places/ohio-gassers.md) (his Cleveland circle) and [Houston Freeway](../drag-racing/houston-freeway-dragstrip.md) (Roy Gay was runner-up to Schartman at the 1967 Manufacturers Championships).
+*See also:* [The Ohio Gassers](../places/ohio-gassers.md) (his Cleveland circle) and [Houston Freeway](../drag-racing/houston-freeway-dragstrip.md) (Roy Gay was runner-up to Schartman at the 1967 Manufacturers Championships); [Tulsa Raceway Park](../drag-racing/tulsa-raceway-park-southwest-raceway.md), the Tulsa strip that held the World Finals.
 
 ## Open questions & disputed details
 

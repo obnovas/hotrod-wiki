@@ -732,5 +732,25 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | One public-domain image: HAER TN-53, sheet 2 (Library of Congress). |
 
+### Round 55 additions
+- A track's own history and Dallas-area news: Yello Belly Drag Strip's "Our History" page (2024), NBC 5 Dallas-Fort Worth (2011), the *Dallas Observer* (2016) and the Forest Hills Dallas neighborhood history of O.L. Nelms (2021) → [Every Sunday Since 1955](../drag-racing/yello-belly-drag-strip-grand-prairie.md).
+- A school foundation's hall of fame and readers' letters: the Sand Springs Education Foundation's Bennie Osborn page, Tulsa readers' memories in an NHRA column (2009), News On 6 (Tulsa, 2011) and *The Journal Record* (2011, citing Tulsa County real estate records) → [The Finals Strip That Two Racers Kept](../drag-racing/tulsa-raceway-park-southwest-raceway.md).
+- A state House resolution and Myrtle Beach television: South Carolina House Resolution 4130 (2015), WBTW (2019), WMBF (2024), *Grand Strand Magazine* (2020) and a resort's event notice (2018) → [Next Year's T-Shirt](../street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md).
+- A Massachusetts daily's local story: *The Berkshire Eagle* (2009) on the *Two-Lane Blacktop* car at Tanglewood, with the Barrett-Jackson lot and *Hemmings*. The page rests mainly on national press and the auction house, so it carries no Grassroots badge → [The Car the Camera Rode In](../media/two-lane-blacktop-interior-car-walt-bailey.md).
+- Three Sweetwater County profiles: the *Rocket Miner* (2025), SweetwaterNOW's #WHYoming series (2018) and Wyo4News (2026) → [Signed "Doll"](../people/denise-mosley-doll-kustom-green-river-pinstriper.md).
+
+### Round 55 status
+| Archive | Round 55 status |
+|---|---|
+| *Grand Prairie Daily News* and *Dallas Morning News*, 1955 and 1968 | Not read; the founding rests on the track's history and the owner's family, which disagree (⚠). |
+| KERA (2025) on Yello Belly | The fetched page returned unrelated content; not used. |
+| *Tulsa World* and *Tulsa Tribune*, 1964–65 | Not read; who built Southwest Raceway is still open. |
+| *The Sun News* (Myrtle Beach), 1988 | Not read; the first show's year and count are flagged. |
+| Pee Dee Street Rodders' own site | Pages returned empty; not used. |
+| Classic Chevy blog on the *Two-Lane Blacktop* cars | Now redirects to a parts retailer; not cited. |
+| Edgewater Sports Park (Cleves, Ohio) | Set aside; the founding sources are thin (1956 or 1958). A H.A.M.B. thread was read but added little. Kept as a lead. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

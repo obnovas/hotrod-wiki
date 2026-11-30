@@ -91,7 +91,7 @@ And the parts came from close by. In July 2014 the blog's keeper mourned the los
 
 The school or club honk, Soc Row, and a Norton at $10 a race had been the Ribbon. For the drag strips Tulsa's teenagers could tow to, see [Oklahoma's hometown strips](../drag-racing/oklahoma-city-nationals-rush-springs.md); for other towns' loops, see [Dragging Main](dragging-main.md).
 
-*See also:* [Route 1 in Saugus, Mass.](route-1-saugus-adventure-car-hop.md), another drive-in where the hot rods got the best spots.
+*See also:* [Route 1 in Saugus, Mass.](route-1-saugus-adventure-car-hop.md), another drive-in where the hot rods got the best spots; [Tulsa Raceway Park](../drag-racing/tulsa-raceway-park-southwest-raceway.md), the city's drag strip since 1965.
 
 ## Open questions & disputed details
 
