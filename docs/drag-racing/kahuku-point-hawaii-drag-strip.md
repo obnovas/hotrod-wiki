@@ -93,7 +93,7 @@ Pflueger himself, born March 5, 1926, was by 30 "one of Hawaii's foremost sports
 
 One of the new park's early racers was a woman on two wheels. Sharon Lee Kornyei, born in 1943, "was the first woman to participate in organized drag races in Hawaii," by one compiled biography. She began in 1967 and took second in the South Pacific Championships in the 1969 winter season on a Yamaha 180. Before that summer's season began she was killed on her way to race at Hawaii Raceway Park, when her motorcycle hit a pickup.<sup class="hr-q" id="qr-7"><a href="#q-7" title="Single source so far: see the bottom of the page">◐</a></sup>[^wdr]
 
-(The park's own 42 years, from the December championship to the last day in 2006, are told in [Race on the Track, Not the Street](hawaii-raceway-park-campbell-industrial-park.md). For other drag racing far from the mainland, see [Alaska's Palmer and Kodiak strips](palmer-alaska-polar-dragway.md) and the Virgin Islands' [No Hot Rods, Please!](virgin-islands-no-hot-rods.md).)
+(The park's decades at Campbell Industrial Park, from the December championship to the closing in 2006, are told in [Race on the Track, Not the Street](hawaii-raceway-park-campbell-industrial-park.md). For other drag racing far from the mainland, see [Alaska's Palmer and Kodiak strips](palmer-alaska-polar-dragway.md) and the Virgin Islands' [No Hot Rods, Please!](virgin-islands-no-hot-rods.md).)
 
 They had lost the Navy road. They raced at Kahuku until the new park. The accounts still disagree on the years.
 

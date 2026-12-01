@@ -1,5 +1,5 @@
 ---
-title: 'A Racer Built It: Pat Joffrion and No Problem Raceway (Belle Rose, La., 2001– )'
+title: 'A Racer Built It: Pat Joffrion and No Problem Raceway (Belle Rose, La., c. 2000– )'
 summary: 'A Louisiana accountant who came back to drag racing in 1993 wanted somewhere to test his Camaro before Indianapolis, and ended up turning a cane field near Belle Rose into a national-event strip. He ran it as a party with a drag race in the middle.'
 department: drag-racing
 era: 2000s
@@ -47,7 +47,7 @@ location: 'Off La. 996 near Belle Rose, Assumption Parish, on a 163-acre cane fi
 peak: 'NHRA Cajun SPORTSnationals, first held there in April 2004, with 600 racers; back in 2024 after a nine-year absence[^ht04][^nhra24]'
 status: 'Racing in 2024 under Harold Petit and Nelson and Marla Hoyos[^nhra24]'
 ---
-# A Racer Built It: Pat Joffrion and No Problem Raceway (Belle Rose, La., 2001– )
+# A Racer Built It: Pat Joffrion and No Problem Raceway (Belle Rose, La., c. 2000– )
 
 *A borrowed helmet in 1993, a Camaro built with beer in the refrigerator, a test-and-tune turned down, two years to clear a cane field, a white slip and a yellow one, and 1,500 pounds of crawfish*
 
@@ -61,7 +61,7 @@ status: 'Racing in 2024 under Harold Petit and Nelson and Marla Hoyos[^nhra24]'
 
 ## The ride to Port Allen
 
-No Problem Raceway is a strip a racer built for himself and then opened to everybody. Pat "No Problem" Joffrion wanted a place to test his own cars. He ended up turning a cane field near Belle Rose, Louisiana, into a track that drew NHRA national events, and he ran it his own way: "We don't plan for a drag race. We throw a party and let a drag race break out."[^ht04][^225]
+No Problem Raceway is a strip a racer built for himself and then opened to everybody. Pat "No Problem" Joffrion wanted a place to test his own cars. He ended up turning a cane field near Belle Rose, Louisiana, into a track that drew NHRA national events, and he ran it his own way: "We don't plan for a drag race. We throw a party and let a drag race break out."[^225]
 
 He had raced through the 1960s and '70s, then gave it up and went into accounting when he and his wife started a family. In 1993 a friend asked him for a ride to State Capitol Raceway, outside Port Allen. Inside were 500 street cars. Somebody suggested he race his Corvette, so he borrowed a helmet and signed up. "I hadn't raced in 21 years," he said. "I had to ask if the signal lights were still the same." He got down to the last two cars out of 500.[^225]
 
@@ -79,7 +79,7 @@ The gates opened September 15, 2001, the weekend after 9/11, by *225*'s account.
 
 A normal week in 2004 was test-and-tune on Wednesday for the $10 general admission, a $20 purse race Friday, and points races Saturday. "You can come in here with your Ford truck or your Chevy Suburban," Joffrion said. The track's three rules were have fun, make friends and go home happy.[^ht04] He explained the time slips himself. "If I get that white slip, I know I have to race another round. If I get that yellow slip, that's a beer slip," he said. "You see a lot of buddies and a lot of next-door neighbors who camp out for the whole weekend."[^ht04] Twice a month there was a midnight street night for kids with street cars. "It's got to be a street car," he said. "No race cars."[^225]
 
-Getting an NHRA event took him three years of "pounding on doors in California." When it came down to a sponsor to guarantee the purses, he said, "I pulled out my wallet and said, 'I will guarantee it right here out of my back pocket.'" The first Cajun SPORTSnationals there started April 23, 2004. Rain pushed it to Monday, and 600 racers, almost all from out of state, ran before crowds of 5,000 to 10,000.[^ht04] By 2007 the event drew 450 drivers, and Joffrion boiled 1,500 pounds of crawfish.[^225] Ken Thibodeaux of Baton Rouge, who had raced in the top dragster class since 1975, put it plainly: "We're fortunate that a racer built the track."[^225]
+Getting an NHRA event took him three years of "pounding on doors in California." When it came down to a sponsor to guarantee the purses, he said, "I pulled out my wallet and said, 'I will guarantee it right here out of my back pocket.'" The first Cajun SPORTSnationals there started April 23, 2004. Rain pushed it to Monday, and 600 racers, almost all from out of state, ran before crowds of 5,000 to 10,000.[^ht04] By 2007 the event drew 450 drivers, and Joffrion boiled 1,500 pounds of crawfish.[^225] Ken Thibodeaux of Baton Rouge, a drag racer since 1975 who drives in the top dragster class, put it plainly: "We're fortunate that a racer built the track."[^225]
 
 Joffrion later sold the track to Harold Petit. Nelson Hoyos, a former NHRA Sport Compact champion, and his wife, Marla, bought into it around 2021, and in 2024 the SPORTSnationals came back after a nine-year absence, with jambalaya, pastalaya and crawfish.[^nhra24] The place now has a 1.8-mile, 14-turn road course beside the strip.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^225][^nhra24] It started because one racer could not find a place to test his car. He built one, and threw a party around it.
 

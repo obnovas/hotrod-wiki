@@ -1224,11 +1224,12 @@ themes:
       - id: hawaii-raceway-park-only-strip
         q: Why did Hawaii Raceway Park matter so much to Oahu?
         a: >-
-          For 42 years it was the only legal place on the island to race. Racers from the other islands shipped their
-          cars in for its December South Pacific Championship, a junior dragster program came with one rule, "No grades,
-          no racing," and when the lease ran out in 2006 Oahu lost its strip.
+          For more than four decades it was the only legal place on the island to race ⚠ (see Open questions). Racers from
+          the other islands shipped their cars in for its December South Pacific Championship, a junior dragster program
+          came with one rule, "No grades, no racing," and when the lease ran out in 2006 Oahu lost its strip.
         link: drag-racing/hawaii-raceway-park-campbell-industrial-park.md
         also: [drag-racing/kahuku-point-hawaii-drag-strip.md, people/roland-leong.md]
+        flag: drag-racing/hawaii-raceway-park-campbell-industrial-park.md#q-1
       - id: no-problem-raceway-built
         q: Why did a Louisiana racer build his own drag strip?
         a: >-

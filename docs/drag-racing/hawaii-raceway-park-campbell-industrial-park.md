@@ -1,6 +1,6 @@
 ---
-title: 'Race on the Track, Not the Street: Hawaii Raceway Park (Campbell Industrial Park, Oahu, 1964–2006)'
-summary: 'For 42 years a leased field in Campbell Industrial Park was the only legal place on Oahu to race. Island racers shipped their cars in for its December championship, parents raised their sons there on one rule, and when the lease ran out in 2006 the island lost its strip.'
+title: 'Race on the Track, Not the Street: Hawaii Raceway Park (Campbell Industrial Park, Oahu, 1960s–2006)'
+summary: 'For more than four decades a leased field in Campbell Industrial Park was the only legal place on Oahu to race. Island racers shipped their cars in for its December championship, parents raised their sons there on one rule, and when the lease ran out in 2006 the island lost its strip.'
 department: drag-racing
 era: 1970s
 eras:
@@ -62,7 +62,7 @@ location: 'Campbell Industrial Park, on the Ewa side of Oahu, on 66 acres leased
 peak: 'Big December meets, the South Pacific Championship, when racers from the other islands shipped their cars to Oahu; by one racer''s memory, crowds of 12,000 to 15,000 a day[^dz15]'
 status: 'Closed in April 2006 when its lease ran out; warehouses and industrial buildings stand on the site[^adv06a][^dz15]'
 ---
-# Race on the Track, Not the Street: Hawaii Raceway Park (Campbell Industrial Park, Oahu, 1964–2006)
+# Race on the Track, Not the Street: Hawaii Raceway Park (Campbell Industrial Park, Oahu, 1960s–2006)
 
 *An island's only legal strip, a December meet the other islands shipped their cars to, a junior dragster rule about report cards, and two fathers who kept their sons' records clean*
 
@@ -76,9 +76,9 @@ status: 'Closed in April 2006 when its lease ran out; warehouses and industrial 
 
 ## The only place on the island
 
-For 42 years, a leased field in Campbell Industrial Park was the one legal place on Oahu to race a car. The *Honolulu Advertiser* called Hawai'i Raceway Park "Hawai'i's only legal outlet" for car and motorcycle racers.[^adv06a] That is what made it different from a mainland strip. There was no next town over. Racers from the other islands shipped their cars in, families made it their weekend, and parents had one rule for their kids: race here, not on the street.[^dz15][^adv06b]
+For more than four decades, a leased field in Campbell Industrial Park was the one legal place on Oahu to race a car.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup> The *Honolulu Advertiser* called Hawai'i Raceway Park "Hawai'i's only legal outlet" for car and motorcycle racers.[^adv06a] That is what made it different from a mainland strip. There was no next town over. Racers from the other islands shipped their cars in, families made it their weekend, and parents had one rule for their kids: race here, not on the street.[^dz15][^adv06b]
 
-It grew out of the airfield drags at Kahuku Point and Jimmy Pflueger's push for a real track, told in [Hao Wela at Kahuku](kahuku-point-hawaii-drag-strip.md). The *Advertiser* wrote in 2006 that the park "opened on the Fourth of July weekend in 1964."[^adv06a] Tracy Arakaki, a former motorcycle racer, told *Dragzine* that NHRA founder Wally Parks "himself flew down to help christen it."[^dz15] A local racing history page dates the park's dirt oval to January 1, 1962, and its drag strip to 1963.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^hern]
+It grew out of the airfield drags at Kahuku Point and Jimmy Pflueger's push for a real track, told in [Hao Wela at Kahuku](kahuku-point-hawaii-drag-strip.md). The *Advertiser* wrote in 2006 that the park "opened on the Fourth of July weekend in 1964."[^adv06a] Tracy Arakaki, a former motorcycle racer, told *Dragzine* that NHRA founder Wally Parks "himself flew down to help christen it."[^dz15] A local racing history page dates the park's dirt oval to January 1, 1962, and its drag strip to 1963.<sup class="hr-q"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^hern]
 
 ## Shipped in from the other islands
 
@@ -98,7 +98,7 @@ Mike Oakland had run the park since 1990, on a series of lease extensions from t
 
 The last race came that April. A local autocrosser wrote that "April 2nd was the last race ever for Hawaii Raceway Park" and that the park was officially closed on April 3.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^mcp] Warehouses stand on the site now.[^dz15] Nine years later Arakaki, who by then hosted a motorsports program on KFVE, was working to bring a strip back to Oahu, and Okuhara was helping.[^dz15]
 
-What the racers missed was simple. "We used to go there every weekend, whether we were racing or not," Okuhara said. "You met people there. You didn't have to arrange it–you just knew you'd see them at the track on Saturdays."[^dz15] For 42 years that was the one place on the island where a father could tell his sons to race on the track, not on the street, and point to it.
+What the racers missed was simple. "We used to go there every weekend, whether we were racing or not," Okuhara said. "You met people there. You didn't have to arrange it–you just knew you'd see them at the track on Saturdays."[^dz15] For more than four decades that was the one place on the island where a father could tell his sons to race on the track, not on the street, and point to it.
 
 *See also:* [Hao Wela at Kahuku](kahuku-point-hawaii-drag-strip.md), the airfield drags before the park; [Roland Leong](../people/roland-leong.md), "The Hawaiian"; [Palmer, Alaska](palmer-alaska-polar-dragway.md), drag racing in the other state far from the mainland, whose racers some years swapped meets with Hawaii's.
 
