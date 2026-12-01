@@ -145,7 +145,7 @@ The strip Alaska got first was the private one. In 1963, the *Frontiersman* wrot
 
 (For the other state far from the mainland, see [Hao Wela at Kahuku](kahuku-point-hawaii-drag-strip.md), Oahu's airfield drags.) The runway, the fair site and the stock pledges were the town's 1963. The strip that opened in the trees was the private one.
 
-*See also:* [Hawaii Raceway Park](hawaii-raceway-park-campbell-industrial-park.md), Oahu's only legal strip from 1964 to 2006.
+*See also:* [Hawaii Raceway Park](hawaii-raceway-park-campbell-industrial-park.md), Oahu's only legal strip from the 1960s until 2006 [⚠](hawaii-raceway-park-campbell-industrial-park.md#q-1 "Sources disagree: see Open questions on Hawaii Raceway Park").
 
 ## Open questions & disputed details
 

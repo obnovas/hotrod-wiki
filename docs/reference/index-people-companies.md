@@ -35,7 +35,7 @@
 | Appalachian Motor Club | Abingdon-area, Va., hot rod club, 1955 or 1956 | [Roanoke](../drag-racing/roanoke-drag-strip-southwest-virginia.md) |
 | Aquasco Speedway | Southern Maryland quarter-mile drags from 1957; Art Arfons's jet ran 198 mph there, 1963 | [Washington suburbs](../drag-racing/washington-suburbs-drag-strip-debate.md) |
 | Aquilino, Mario | Marin hot rodder, drag race official, 1956 | [Marin & Cotati](../drag-racing/marin-cotati-strips.md) |
-| Arakaki, Tracy | Former motorcycle racer and KFVE motorsports host; remembered Hawaii Raceway Park's opening, 1964 | [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
+| Arakaki, Tracy | Former motorcycle racer and KFVE motorsports host; remembered the park's opening as 1964 (⚠ 1962 or 1963) | [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
 | Arbizu, Jimmy | President of the Intruders Car Club, Phoenix, for 17 years by 2021; Avondale garage | [The Intruders](../places/intruders-phoenix-lowriders-cruising.md) |
 | Arfons, Walt & Art | Akron airport racers; land speed; the paper names Walt as owner of the jet Green Monster booked at Phoenix, 1961 ◐ | [Akron Fulton](../drag-racing/akron-fulton-airport.md), [Arlen Vanke](../people/arlen-vanke.md), [Phoenix West Side](../drag-racing/phoenix-west-side-karbs-litchfield-road.md), [Brooksville](../drag-racing/brooksville-jaycees-drag-strip.md), [Chester](../drag-racing/chester-drag-strip-south-carolina.md), [Las Vegas & Henderson](../drag-racing/las-vegas-henderson-drag-strips.md), [Milton, Vt.](../drag-racing/milton-speedway-vermont.md) |
 | Argee, Don | Sacramento AA/Fueler; won the Redding season opener, 1969 | [Red Bluff & Redding](../drag-racing/red-bluff-schafer-oil-special.md) |
@@ -823,7 +823,7 @@
 | Petersen, Larry | Wahiawa, Hawaii, stock and sprint car racer who brought 10 to 15 relatives and friends to Hawaii Raceway Park | [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
 | Peterson, Jay | Pine Island, Minn., upholsterer; learned by trial and error; two-year wait by 2022 | [Trim shops](../people/don-angland-jay-peterson-trim-shops.md) |
 | Petit, Harold | Bought No Problem Raceway from Pat Joffrion; NHRA credits him with the road course ⚠ | [No Problem Raceway](../drag-racing/no-problem-raceway-belle-rose-joffrion.md) |
-| Pflueger, Jimmy | Honolulu hot rodder and car dealer; Kolea Racing Team; built Hawaii Raceway Park | [Kahuku & Hawaii Raceway Park](../drag-racing/kahuku-point-hawaii-drag-strip.md) |
+| Pflueger, Jimmy | Honolulu hot rodder and car dealer; Kolea Racing Team; built Hawaii Raceway Park | [Kahuku & Hawaii Raceway Park](../drag-racing/kahuku-point-hawaii-drag-strip.md), [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
 | Phelps, E. John | Geauga County, Ohio, sheriff who worked with the Road Ravens, 1956 | [Chardon & Thompson](../drag-racing/chardon-road-ravens-thompson-drag-strip.md) |
 | Pindell, Duane | Cheyenne NHRA technical man (obituary 2009) | [Greybull & Cheyenne](../drag-racing/greybull-cheyenne-wyoming-strips.md) |
 | Pink, Ed | Engine builder; shop in Tony Nancy's building | [Tony Nancy](../people/tony-nancy-sherman-oaks-trimmer.md) |
@@ -1040,7 +1040,7 @@
 | Taylor, Woodie | Missouri Pacific engineer; Twin City Speed Shop in his North Little Rock garage; ATA founder | [Carlisle](../drag-racing/carlisle-drag-strip-arkansas.md) |
 | Thaemert, Steve | *Rat Rod Magazine* publisher; rode the 2012 Rat Rod Tour to Las Vegas | [Rat rod shows](../customs/rat-rod-shows-saugerties-mahtowa.md) |
 | Tharpe, Will | Kil-Kare kid who paid at the gate for a year and a half; general manager from 2014 | [Kil-Kare](../drag-racing/kil-kare-dragway-xenia.md) |
-| Thibodeaux, Ken | Baton Rouge dragster racer since 1975; "We're fortunate that a racer built the track" | [No Problem Raceway](../drag-racing/no-problem-raceway-belle-rose-joffrion.md) |
+| Thibodeaux, Ken | Baton Rouge drag racer since 1975 who drives in the top dragster class; "We're fortunate that a racer built the track" | [No Problem Raceway](../drag-racing/no-problem-raceway-belle-rose-joffrion.md) |
 | Thomas, Carl | Won Muncie Dragway's first trophy in a 1951 Mercury | [Muncie Dragway](../drag-racing/muncie-dragway-albany-indiana.md) |
 | Thompson Drag Raceway | Thompson Township, Ohio, strip (1958 or 1960 ⚠); Garlits's Swamp Rat, 1961; Kuhnle Motorsports Park since 2021 | [Chardon & Thompson](../drag-racing/chardon-road-ravens-thompson-drag-strip.md) |
 | Thompson, Mickey | Slingshot dragster; tires, wheels, Lions Drag Strip | [Mickey Thompson](../companies/mickey-thompson.md) |
