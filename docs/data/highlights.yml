@@ -2574,3 +2574,63 @@ highlights:
     added: '2026-11-30'
     eras: [1970s, 2000s]
     regions: ['Stockbridge, Mass.']
+
+  - id: hawaii-no-grades-no-racing
+    headline: '"No grades, no racing": the junior dragster rule at Oahu''s only legal strip'
+    teaser: 'George Nitta started Hawaii Raceway Park''s junior dragster program with two cars and one stipulation
+      for every kid: keep a C average or better. For 42 years the park was the one legal place on the island
+      to race.'
+    link: drag-racing/hawaii-raceway-park-campbell-industrial-park.md#shipped-in-from-the-other-islands
+    evidence: ['No grades, no racing.', You must maintain a C grade level and higher.]
+    source_type: Local history site
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-01'
+    regions: ['Kapolei, Hawaii']
+
+  - id: no-problem-beer-slip
+    headline: A white slip means another round; a yellow one, the builder said, is a "beer slip"
+    teaser: 'Pat Joffrion built No Problem Raceway in a cane field near Belle Rose, La., because he could
+      not rent a track to test his Camaro. He ran it as a party: "We throw a party and let a drag race break
+      out."'
+    link: drag-racing/no-problem-raceway-belle-rose-joffrion.md#the-yellow-slip
+    evidence: ['If I get that yellow slip, that''s a beer slip', We throw a party and let a drag race break
+        out.]
+    source_type: Local news
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-01'
+    eras: [2000s]
+    regions: ['Belle Rose, Louisiana']
+
+  - id: winfield-jade-idol-price
+    headline: 'Gene Winfield called about buying back the Jade Idol: $150,000, then $400,000 a year later'
+    teaser: The faded 1956 Mercury won three or four trophies at a show, was flipped on the way home and
+      rebuilt. Years later its owner kept raising the price, as Winfield told a Modesto interviewer.
+    link: people/gene-winfield-modesto-fade-mojave.md#the-jade-idol
+    evidence: ['The first time, the price was $150,000. A year later it was $400,000.', Sometimes it would
+        win 3 or 4 trophies at one show]
+    source_type: [Oral history, Local history site]
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-01'
+    eras: [1950s, 1960s]
+    regions: ['Modesto, Calif.']
+
+  - id: tom-daniel-overnight-koach
+    headline: 'A Friday-night call from Barris: Tom Daniel sketched the Munster Koach overnight'
+    teaser: Barris needed drawings right away for a 1964 TV show. Daniel delivered them in the morning,
+      the cars were built pretty much as drawn, and the credit went to Barris.
+    link: people/tom-daniel-munster-koach-red-baron.md#a-friday-night-call-from-barris
+    evidence: [George Barris called one Friday evening, mostly the cars were built pretty much like I drew
+        them]
+    source_type: Trade press
+    confidence: Medium
+    flag: none
+    grassroots: false
+    added: '2026-12-01'
+    eras: [1960s]
+    regions: ['Huntington Park, Calif.']

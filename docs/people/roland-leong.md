@@ -93,7 +93,7 @@ He never stopped looking for people from home. Jerry Inouye, a retired Honolulu 
 
 He had raced cars of his own at the Kahuku drag strip. The license was taken after the crash, Prudhomme drove, and the Hawaiian cars ran for 30 years. He was still looking for people from home.
 
-*See also:* [Don Prudhomme](don-prudhomme.md), whose Snake career continues on his own page; [Don Garlits](don-garlits.md).
+*See also:* [Don Prudhomme](don-prudhomme.md), whose Snake career continues on his own page; [Don Garlits](don-garlits.md); [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md), where his Hawaiian Punch Funny Car came out for exhibitions.
 
 ## Open questions & disputed details
 

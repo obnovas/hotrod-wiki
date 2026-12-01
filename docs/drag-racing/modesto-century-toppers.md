@@ -94,6 +94,8 @@ The club also put cars on display. The Century Toppers held their first car show
 
 The 1949 papers put the club on the same side as the Highway Patrol. The year they started is still open.
 
+*See also:* [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md), the rest of his life after the chicken coop, from the Winfield Fade to his Mojave shop.
+
 ## Open questions & disputed details
 
 *From the detective's notebook: where the sources disagree, where we have only one, and what we are still looking for. Each item links back to its place in the story.*

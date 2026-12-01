@@ -109,7 +109,7 @@ The family's story goes further. Rick David wrote that his grandfather invented 
 
 NHRA's own history tells it another way and lists David's claim beside it. In 2013 NHRA's Phil Burgess found a La Verne newspaper story saying that NHRA's national field director, Ed Eaton, brought Chrondek's Oliver Riley the idea of a step-light countdown in 1962 and brought in Lew Bond of Dragtronics; *Hot Rod*, reporting on the tree's debut at the 1963 U.S. Nationals, credited "Drag-Tronics on the East Coast." McClelland, asked who was first, would not choose: "most likely they were all working on it at the same time, maybe with knowledge of the other, maybe not." Burgess's verdict: "as clear as bayou mud."[^nhra13][^hr63] Who was first is still open. The fence came down after every meet. On the starting light, Burgess's verdict was "as clear as bayou mud."
 
-*See also:* [LaPlace Dragway and the runways of south Louisiana](laplace-dragway-houma.md), including Houma's 1960 strip; [Harmon Raceway](harmon-raceway-monroe.md), where Opelousas shared a 1966 divisional calendar; [Detroit](detroit-cordova.md), where the 1959 Nationals ran; [Patents](../reference/patents.md).
+*See also:* [LaPlace Dragway and the runways of south Louisiana](laplace-dragway-houma.md), including Houma's 1960 strip; [Harmon Raceway](harmon-raceway-monroe.md), where Opelousas shared a 1966 divisional calendar; [Detroit](detroit-cordova.md), where the 1959 Nationals ran; [Patents](../reference/patents.md); [No Problem Raceway](no-problem-raceway-belle-rose-joffrion.md), a south Louisiana strip from 2001 by one account.
 
 ## Open questions & disputed details
 

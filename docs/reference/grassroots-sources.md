@@ -752,5 +752,25 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 56 additions
+- An island daily and a racers' history page: the *Honolulu Advertiser* (January and April 2006), Hernco's "Hawaii Racing" page and an Oahu autocrosser's blog on the last weekend (2006), with *Dragzine*'s 2015 interviews → [Race on the Track, Not the Street](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md).
+- Two south Louisiana interviews with the builder, three years apart: *The Courier* (Houma, 2004) and *225* magazine (Baton Rouge, 2007) → [A Racer Built It](../drag-racing/no-problem-raceway-belle-rose-joffrion.md).
+- A hometown paper's obituary and a Modesto interview: *The Modesto Bee* (2025) and Chris Murphy's Modestoview interview (2012, updated 2019) → [Where Two Candies Meet](../people/gene-winfield-modesto-fade-mojave.md).
+- The Boyd Coddington and Tom Daniel pages rest on regional dailies, magazines, obituaries and a fan site's interview, with no hometown source yet, so they carry no Grassroots badge → [A Shotgun for a Pickup](../people/boyd-coddington-rupert-billet-wheels.md), [The Drawing Came First](../people/tom-daniel-munster-koach-red-baron.md).
+
+### Round 56 status
+| Archive | Round 56 status |
+|---|---|
+| *Honolulu Star-Bulletin* and *Advertiser*, July 1964 | Not read; the opening year stays ⚠ here and on the Kahuku page. |
+| *Hana Hou!* and *Honolulu Streets* magazine on Hawaii Raceway Park | 403 or 404, and the archived copy did not load; not used. |
+| Around Hawaii's raceway history | Timed out; not used. |
+| Racers' reunion thread on Hawaii Raceway Park | 404; not used. |
+| *The New York Times* Coddington obituary | Timed out; not used. |
+| *Modern Rodding* (2023) on Winfield's move | Timed out; when he moved to Mojave stays open (?). |
+| Charlotte Historic Landmarks Commission, South 21 report | HTTP 500 again; the Charlotte cruising lead stays blocked. |
+| Metalflake (Haverhill, Mass.) | Too little found to write; dropped as a lead for now. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

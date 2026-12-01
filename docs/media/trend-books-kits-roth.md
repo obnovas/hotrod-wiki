@@ -66,6 +66,8 @@ Revell's customizer was Roth. Revell's first Roth car kit, the **Outlaw** (kit 1
 
 The 1951 book drew the line between a restyled car and a custom. The kits could be built stock, competition or custom. Then the customizers' names were on the box, and Roth's Outlaw was a Revell kit.
 
+*See also:* [Tom Daniel](../people/tom-daniel-munster-koach-red-baron.md), who designed more than 70 Monogram kits from 1968 to 1975.
+
 ## Open questions & disputed details
 
 *From the detective's notebook: where the sources disagree, where we have only one, and what we are still looking for. Each item links back to its place in the story.*

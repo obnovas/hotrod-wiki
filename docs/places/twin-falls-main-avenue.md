@@ -111,7 +111,7 @@ For other towns that argued about a strip in the same years, see [What the City 
 The paper put Main Avenue in quotation marks. The club offered to pay for a real strip, and the city voted the lease. Years later they were still looking. The nickname traveled.
 
 
-*See also:* [Portsmouth, Ohio, 1956](../drag-racing/portsmouth-kustom-kouriers.md); [Montana's Hoodoos, Road Runners and Royal Coachmen](../drag-racing/montana-hoodoos-road-runners-royal-coachmen.md), clubs of the same years one state north; [Dragging Main](dragging-main.md); [Firebird Raceway & the Bootleggers](../drag-racing/firebird-raceway-idaho-bootleggers.md), the Treasure Valley strip Bill New opened near Eagle in 1968; [Pocatello's McDougall Field strip](../drag-racing/pocatello-mcdougall-field-drag-strip.md).
+*See also:* [Portsmouth, Ohio, 1956](../drag-racing/portsmouth-kustom-kouriers.md); [Montana's Hoodoos, Road Runners and Royal Coachmen](../drag-racing/montana-hoodoos-road-runners-royal-coachmen.md), clubs of the same years one state north; [Dragging Main](dragging-main.md); [Firebird Raceway & the Bootleggers](../drag-racing/firebird-raceway-idaho-bootleggers.md), the Treasure Valley strip Bill New opened near Eagle in 1968; [Pocatello's McDougall Field strip](../drag-racing/pocatello-mcdougall-field-drag-strip.md); [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md), the Rupert farm boy who became a Stanton wheel maker.
 
 ## Open questions & disputed details
 

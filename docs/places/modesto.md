@@ -83,7 +83,7 @@ The city acted. On **March 27, 1990**, the city passed anti-cruising and anti-lo
 
 The film was set on that cruise. The city barred passing the same spot on McHenry more than once every four hours. For the late-1940s club scene behind the cruise, see [Modesto's Century Toppers](../drag-racing/modesto-century-toppers.md).
 
-*See also:* [Woodward](woodward-ordinances.md).
+*See also:* [Woodward](woodward-ordinances.md); [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md), Modesto's customizer, on the Legends of the Cruise Walk of Fame.
 
 ## Open questions & disputed details
 

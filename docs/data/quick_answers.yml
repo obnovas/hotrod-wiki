@@ -1221,6 +1221,23 @@ themes:
           it racing; they still owned it in 2022.
         link: drag-racing/tulsa-raceway-park-southwest-raceway.md
         also: [drag-racing/oklahoma-city-nationals-rush-springs.md]
+      - id: hawaii-raceway-park-only-strip
+        q: Why did Hawaii Raceway Park matter so much to Oahu?
+        a: >-
+          For 42 years it was the only legal place on the island to race. Racers from the other islands shipped their
+          cars in for its December South Pacific Championship, a junior dragster program came with one rule, "No grades,
+          no racing," and when the lease ran out in 2006 Oahu lost its strip.
+        link: drag-racing/hawaii-raceway-park-campbell-industrial-park.md
+        also: [drag-racing/kahuku-point-hawaii-drag-strip.md, people/roland-leong.md]
+      - id: no-problem-raceway-built
+        q: Why did a Louisiana racer build his own drag strip?
+        a: >-
+          Pat Joffrion could not rent State Capitol Raceway to test his Camaro before Indianapolis, and the owner told
+          him he could build his own. He cleared a cane field near Belle Rose and opened No Problem Raceway in 2001 by
+          one account ⚠ (see Open questions).
+        link: drag-racing/no-problem-raceway-belle-rose-joffrion.md
+        also: [drag-racing/laplace-dragway-houma.md, drag-racing/pel-state-dragway-opelousas.md]
+        flag: drag-racing/no-problem-raceway-belle-rose-joffrion.md#q-1
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1770,6 +1787,15 @@ themes:
         link: people/denise-mosley-doll-kustom-green-river-pinstriper.md
         also: [people/bikini-keeney-gator-gaydos-midwest-pinstripers.md]
         flag: people/denise-mosley-doll-kustom-green-river-pinstriper.md#q-1
+      - id: boyd-coddington-billet-wheels
+        q: What were Boyd Coddington's billet wheels?
+        a: >-
+          Wheels machined from solid aluminum instead of poured into a mold. Coddington, a machinist from Rupert, Idaho,
+          who made ride parts at Disneyland, started Boyds Wheels in Stanton, Calif., in 1988; his former president
+          called him the first to use billet for wheels ◐ (see Open questions).
+        link: people/boyd-coddington-rupert-billet-wheels.md
+        also: [street-rodding/lodi-mini-nats-goodguys-meadors.md, eras/1980s-pro-street.md]
+        flag: people/boyd-coddington-rupert-billet-wheels.md#q-2
   - id: cars-customs-and-techniques
     title: Cars, customs and techniques
     questions:
@@ -1887,6 +1913,14 @@ themes:
         link: customs/rat-fink-reunion-manti-utah.md
         also: [media/trend-books-kits-roth.md]
         flag: [customs/rat-fink-reunion-manti-utah.md#q-2, customs/rat-fink-reunion-manti-utah.md#q-1]
+      - id: winfield-fade
+        q: What is the Winfield Fade?
+        a: >-
+          Gene Winfield's blend of two candy colors where they meet, a technique Kustomrama dates to 1957. The Modesto
+          customizer, who started in his mother's chicken coop, taught it in weekend classes at his Mojave shop until
+          the last few years of his life.
+        link: people/gene-winfield-modesto-fade-mojave.md
+        also: [people/joe-bailon-candy-apple.md, drag-racing/modesto-century-toppers.md]
   - id: media-and-shows
     title: Media and shows
     questions:
@@ -2165,6 +2199,13 @@ themes:
           Barrett-Jackson for $159,500 in 2015.
         link: media/two-lane-blacktop-interior-car-walt-bailey.md
         also: [drag-racing/lakeland-dragway-amusement-park.md]
+      - id: who-designed-munster-koach
+        q: Who designed the Munster Koach?
+        a: >-
+          Tom Daniel, a designer who grew up in Huntington Park, Calif. George Barris called him one Friday evening in
+          1964, and his overnight sketches became the Munster Koach and the Drag-U-La; Barris got the public credit.
+        link: people/tom-daniel-munster-koach-red-baron.md
+        also: [media/show-circuit.md, media/trend-books-kits-roth.md]
   - id: how-we-know
     title: Sources and how we know
     questions:
