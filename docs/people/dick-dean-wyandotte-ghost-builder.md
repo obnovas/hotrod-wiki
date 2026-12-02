@@ -1,5 +1,5 @@
 ---
-title: 'The Ghost Builder: Dick Dean, from Wyandotte to Barris Kustom City (1933–2008)'
+title: 'Rod & Custom''s Ghost Builder: Dick Dean, from Wyandotte to Barris Kustom City (1933–2008)'
 summary: 'Dick Dean learned lead work as a boy from Bill Hines in Michigan, quit a steel mill to open a custom shop, and got a job with George Barris from a 1959 Autorama car. For decades he built famous show and TV cars under other men''s names, and said he would have built them for free.'
 department: people
 era: 1960s
@@ -62,14 +62,14 @@ related:
 canonical_for: []
 location: 'South End Kustom, Wyandotte, Mich. (1950s); Barris Kustoms, Los Angeles; from 1992, a shop in San Jacinto, Calif.[^kr][^rc98]'
 peak: 'The 1960s TV cars he built for George Barris and Dean Jeffries, among them the Munster Koach and the Monkeemobile[^rc98][^dean]'
-status: 'Died July 10, 2008; his son Keith runs the business as South End Kustom[^wp]'
+status: 'Died in July 2008, at 75 (July 10 is Wikipedia''s date ◐); his son Keith runs the business as South End Kustom[^samba08][^wp]'
 ---
-# The Ghost Builder: Dick Dean, from Wyandotte to Barris Kustom City (1933–2008)
+# Rod & Custom's Ghost Builder: Dick Dean, from Wyandotte to Barris Kustom City (1933–2008)
 
 *A $25 Hupmobile, his mother's birch cabinet doors, a hacksaw and a copy of Hot Rod, a runaway ladle at the steel mill, an orange-and-white Ford at the Autorama, and a thousand chopped tops*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (most of his life is his own account in a 1998 magazine profile; his son Keith added family details to a custom-car wiki in 2021–2024; the wiki, the magazine and an encyclopedia disagree on several dates and counts) · **Source types:** *Rod & Custom* (1998); Kustomrama, with Keith Dean's accounts; *Street Rodder* (2008); his interview on a Munster Koach fan site; Wikipedia; TheSamba forum (2008); Undiscovered Classics (2020) · **Last verified:** 2026-12-02 (Round 57) · **Open issues:** ⚠ where the dealership was; ⚠ his first chop; ⚠ how he got his name; ⚠ pilot or radio operator; ⚠ 1959 or 1960; ⚠ how many Mercurys · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (most of his life is his own account in a 1998 magazine profile; his son Keith added family details to a custom-car wiki in 2021–2024; the wiki, the magazine and an encyclopedia disagree on several dates and counts) · **Source types:** *Rod & Custom* (1998); Kustomrama, with Keith Dean's accounts; *Street Rodder* (2008); his interview on a Munster Koach fan site; Wikipedia; TheSamba forum (2008); Undiscovered Classics (2020) · **Last verified:** 2026-12-02 (Round 57 citation fixes) · **Open issues:** ⚠ where the dealership was; ⚠ his first chop; ⚠ how he got his name; ⚠ pilot or radio operator; ⚠ 1959 or 1960; ⚠ how many Mercurys; ◐ July 10 · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "If people want to give me credit, that's fine. But if I didn't need money to raise my family, I would have built those cars for free. That's what I enjoy."
@@ -100,7 +100,7 @@ When customizing slowed in the late 1960s he built dune buggies, including his o
 
 In the early 1980s a mechanic named Rudy Rodriguez asked what Dean would charge to chop his '51 Mercury and left disappointed at the price. Dean stopped him and told him to come by every day after work and ask questions. After a few weeks Rodriguez chopped the car himself. Dean had told him that cars are chopped "with feelings and eyes, not with formulas and templates," and when Rodriguez came back with the finished Merc, Dean said, "I knew you didn't need me."[^kr]
 
-He figured he had chopped about 1,000 tops, hundreds of them on '49–'51 Mercurys.<sup class="hr-q" id="qr-6"><a href="#q-6" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^rc98][^sr08][^kr] He died July 10, 2008, at 75, and his son Keith, who had worked beside him since his teens, took over the business and named it South End Kustom, after the Wyandotte shop.[^wp][^samba08][^uc20] For most of those years other names were on the cars. Dean said he would have built them for free.[^rc98]
+He figured he had chopped about 1,000 tops, hundreds of them on '49–'51 Mercurys.<sup class="hr-q" id="qr-6"><a href="#q-6" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^rc98][^sr08][^kr] He died in July 2008, at 75.[^samba08] *Street Rodder* reported the death that August and named no day.[^sr08] Wikipedia gives the day as July 10.<sup class="hr-q" id="qr-7"><a href="#q-7" title="Single source so far: see the bottom of the page">◐</a></sup>[^wp] His son Keith, who had worked beside him since his teens, took over the business and named it South End Kustom, after the Wyandotte shop.[^wp][^samba08][^uc20] For most of those years other names were on the cars. Dean said he would have built them for free.[^rc98]
 
 *See also:* [Bill Hines](bill-hines-leadslinger-hydraulics.md), who taught him lead; [Tom Daniel](tom-daniel-munster-koach-red-baron.md), who drew the Munster Koach he built; [the Alexander Brothers](alexander-brothers-detroit-customizers.md), Detroit's customizers of the same years; [the show circuit](../media/show-circuit.md).
 
@@ -108,7 +108,7 @@ He figured he had chopped about 1,000 tops, hundreds of them on '49–'51 Mercur
 
 *From the detective's notebook: where the sources disagree, where we have only one, and what we are still looking for. Each item links back to its place in the story.*
 
-<a id="q-1" class="hr-q-anchor"></a>**Disputed.** **Where was Vick Sawitskas's Nash dealership?** Kustomrama's page on Dean puts it in Wyandotte.[^kr] Kustomrama's page on Bill Hines, used on [our Hines page](bill-hines-leadslinger-hydraulics.md), puts it in River Rouge. *Rod & Custom* (1998) gives no town.[^rc98] <a class="hr-q-back" href="#qr-1" title="Back to the story">↩</a>
+<a id="q-1" class="hr-q-anchor"></a>**Disputed.** **Where was Vick Sawitskas's Nash dealership?** Kustomrama's page on Dean puts it in Wyandotte.[^kr] Kustomrama's page on Bill Hines, used on [our Hines page](bill-hines-leadslinger-hydraulics.md#q-4), puts it in River Rouge. *Rod & Custom* (1998) gives no town.[^rc98] <a class="hr-q-back" href="#qr-1" title="Back to the story">↩</a>
 
 <a id="q-2" class="hr-q-anchor"></a>**Disputed.** **What was his first chop?** *Rod & Custom* (1998) quotes him: "My first chop job was Teddy Z's Model A."[^rc98] Kustomrama says it was Teddy Zgrzemski's 1932 Ford coupe.[^kr] <a class="hr-q-back" href="#qr-2" title="Back to the story">↩</a>
 
@@ -119,6 +119,8 @@ He figured he had chopped about 1,000 tops, hundreds of them on '49–'51 Mercur
 <a id="q-5" class="hr-q-anchor"></a>**Disputed.** **Did he move to Los Angeles in 1959 or 1960?** In *Rod & Custom* he puts the move two months after the February 1959 Autorama, and Kustomrama says April 1959.[^rc98][^kr] Wikipedia gives April 1960, "verified by family members."[^wp] <a class="hr-q-back" href="#qr-5" title="Back to the story">↩</a>
 
 <a id="q-6" class="hr-q-anchor"></a>**Disputed.** **How many Mercurys?** "Nearly 300" in *Rod & Custom* (1998); "300 or more" in *Street Rodder* (2008); "around 400" in Kustomrama, citing *Custom Rodder* (2004).[^rc98][^sr08][^kr] <a class="hr-q-back" href="#qr-6" title="Back to the story">↩</a>
+
+<a id="q-7" class="hr-q-anchor"></a>**Single source so far.** **Did he die on July 10, 2008?** Wikipedia gives July 10, 2008.[^wp] A Samba forum post of August 11, 2008, says he "passed away this July," at 75, and gives no day.[^samba08] *Street Rodder* of August 28, 2008, says he "passed away recently" and gives no day.[^sr08] Kustomrama gives only the years, 1933–2008.[^kr] The day stays Wikipedia's until a second source names it. <a class="hr-q-back" href="#qr-7" title="Back to the story">↩</a>
 
 ### Next leads
 

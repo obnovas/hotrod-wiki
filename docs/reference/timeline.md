@@ -436,7 +436,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1965 | Bonneville Drag Strip opens in Salt Lake (May 2) and empties Salt Lake Raceway | [Utah](../drag-racing/utah-airport-no-2-salt-lake-strips.md) |
 | 1965 ⚠ | Frank Rupert's Eagle Electric dragster runs 202.24 at Deer Park (May 2), the strip's first 200-mph pass by one caption; Gary Parmenter and his brother Byron's obituary claim the first for their Krohn-Parmenter-Rue car | [Deer Park](../drag-racing/deer-park-spokane-nitrous.md) |
 | 1965 | Prudhomme wins the Winternationals and the Nationals in Roland Leong's Hawaiian | [Don Prudhomme](../people/don-prudhomme.md), [Roland Leong](../people/roland-leong.md) |
-| 1965 | Raceway Park opens in Old Bridge, N.J., off Englishtown Road | [Linden & NJ strips](../drag-racing/linden-njta-new-jersey-short-strips.md) |
+| 1965 ⚠ | Raceway Park opens in Old Bridge, N.J., off Englishtown Road (1964 or 1965 ⚠) | [Linden & NJ strips](../drag-racing/linden-njta-new-jersey-short-strips.md), [Raceway Park](../drag-racing/raceway-park-englishtown-napp-family.md) |
 | 1965 ⚠ | Gene Cromer's new *Moonlighter*, a 1940 or 1941 Willys, wins A/Gas at Donaldson AFB, Greenville, S.C. (May; ? the base's only drag meet) | [Gene Cromer](../people/gene-cromer-moonlighter.md) |
 | 1965 ◐ | Schilling AFB at Salina, Kan., closes (June 30); by one 2026 account, the town's drag strip moves from the base to an abandoned runway east of town | [Salina](../drag-racing/salina-raceway-old-runway-kansas.md) |
 | 1965 ⚠ | Eddie Harvey builds Knoxville Raceway on Maynardville Highway (his family's page says he opened Knoxville Dragway in 1964 ⚠) | [Broadway Speedway](../drag-racing/broadway-speedway-knoxville-eddie-harvey.md) |
@@ -695,7 +695,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2005 | Ringbrothers' first full custom build request, a 1967 Mustang | [Ringbrothers](../companies/ringbrothers-spring-green.md) |
 | 2005 | Hurricane Katrina cancels Cruisin' the Coast after 4,107 cars have registered; cruisers come anyway to help | [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md) |
 | 2005 | The first Back to the Bricks cruise on Flint's Saginaw Street (August) | [Back to the Bricks](../places/back-to-the-bricks-flint-saginaw-street.md) |
-| 2005 | Larry Carrier dies (June 7), at 82 | [Bristol Dragway](../drag-racing/bristol-dragway-thunder-valley-ihra.md) |
+| 2005 ⚠ | Larry Carrier dies June 7, at 82 (January 2005 in a 2016 account ⚠) | [Bristol Dragway](../drag-racing/bristol-dragway-thunder-valley-ihra.md) |
 | 2006 | Cruisin' the Coast's tenth show goes on in the 2005 shirts and poster | [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md) |
 | 2006 | "Return to Kingdon: A Day at the Races," the Lodi airpark's drag day (Oct 7) | [Kingdon](../drag-racing/kingdon-drag-strip-lodi.md) |
 | 2006 ⚠ | Hawaii Raceway Park's last race (April 1 or 2 ⚠); Oahu loses its only legal strip | [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
@@ -705,7 +705,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2007 | Engine builder Dave Himes takes over Muncie Dragway (Nov) | [Muncie Dragway](../drag-racing/muncie-dragway-albany-indiana.md) |
 | 2008 | Petaluma's Salute moves entirely downtown, and the cop-car scene is re-created at 4:30 a.m. (May 15) | [Petaluma & *American Graffiti*](../media/american-graffiti-petaluma-1972.md) |
 | 2008 | Boyd Coddington dies in Whittier, Calif. (Feb 27), at 63 | [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md) |
-| 2008 | Dick Dean dies (July 10), at 75 | [Dick Dean](../people/dick-dean-wyandotte-ghost-builder.md) |
+| 2008 | Dick Dean dies in July, at 75 (July 10 is Wikipedia's date ◐) | [Dick Dean](../people/dick-dean-wyandotte-ghost-builder.md) |
 | 2009 | George Ray dies at 85; his wife Bonnie keeps the Paragould track running (KAIT, 2011) | [George Ray's Wildcat](../drag-racing/george-rays-wildcat-drag-strip-paragould.md) |
 | 2009 ⚠ | First Rat Rod Rendezvous, Mahtowa, Minn. (second annual in 2010) | [Rat rod shows](../customs/rat-rod-shows-saugerties-mahtowa.md) |
 | 2009 | Walt Bailey takes the *Two-Lane Blacktop* car to Tanglewood to show James Taylor (August) | [*Two-Lane Blacktop* car](../media/two-lane-blacktop-interior-car-walt-bailey.md) |

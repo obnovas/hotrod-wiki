@@ -1,6 +1,6 @@
 ---
-title: 'A Christmas Tree on a Trash Can: Edgewater (Cleves, Ohio, 1950s– )'
-summary: 'West of Cincinnati on the Great Miami River, Edgewater has raced since the 1950s (1954, 1956 or 1958, by different sources), and early racers remember a starting tree that sat on a trash can. For 40 years it belonged to Dick Weinle, a local engine builder, and his five sons now run it.'
+title: 'Edgewater Sports Park and the Weinles (Cleves, Ohio, 1950s– )'
+summary: 'West of Cincinnati on the Great Miami River, Edgewater has raced since the 1950s (1954, 1956 or 1958, by different sources), and one racer remembered a starting tree that sat on a trash can. For 40 years it belonged to Dick Weinle, a local engine builder, and his five sons now run it.'
 department: drag-racing
 era: 1960s
 eras:
@@ -56,12 +56,12 @@ location: '4819 E. Miami River Rd., Cleves, Ohio, on the Great Miami River west 
 peak: 'Weekly Super Stock racing in the 1960s and ''70s, remembered by the racers who ran it[^cr08][^cr19]'
 status: 'Racing in 2021 under the Weinle family, with Scotty Richardson as race director[^di21]'
 ---
-# A Christmas Tree on a Trash Can: Edgewater (Cleves, Ohio, 1950s– )
+# Edgewater Sports Park and the Weinles (Cleves, Ohio, 1950s– )
 
-*A starting tree on a trash can, a sweep-hand clock, a crowd that would not leave without rain checks, an engine builder who owned the place for 40 years, and a memorial roll of the racers*
+*One racer remembered a starting tree on a trash can and a sweep-hand clock; another said a crowd would not leave without rain checks; an engine builder owned the place for 40 years, and the track keeps a memorial roll of the racers*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the early years come only from racers' memories on a forum; the founding year differs in every source; the Weinle years come from his obituary, his son and the racers) · **Source types:** <span class="hr-badge">Grassroots</span> racers' posts on the Class Racer forum (2008, 2019); Dick Weinle's obituary in *The Cincinnati Enquirer* and its guest book (2019); the track's own About and Memorial pages; WLWT-TV (2020); an Ohio appeals-court opinion (2021); BangShift (2014); *Drag Illustrated* (2021) · **Last verified:** 2026-12-02 (Round 57) · **Open issues:** ⚠ 1954, 1956 or 1958; ⚠ 1978 or 1979; ◐ the trash-can tree; ◐ "Gentleman Jim" and the rain checks · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the early years come only from racers' memories on a forum; the founding year differs in every source; the Weinle years come from his obituary, his son and the racers) · **Source types:** <span class="hr-badge">Grassroots</span> racers' posts on the Class Racer forum (2008, 2019); Dick Weinle's obituary in *The Cincinnati Enquirer* and its guest book (2019); the track's own About and Memorial pages; WLWT-TV (2020); an Ohio appeals-court opinion (2021); BangShift (2014); *Drag Illustrated* (2021) · **Last verified:** 2026-12-02 (Round 57 citation fixes) · **Open issues:** ⚠ 1954, 1956 or 1958; ⚠ 1978 or 1979; ◐ the trash-can tree; ◐ "Gentleman Jim" and the rain checks · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "I raced at Edgewater in the early 60's and they had the first tree that I saw. It sat on a trash can and I think it had only 2 or 3 lights and a sweep hand clock on the tower."
@@ -74,7 +74,7 @@ Edgewater is a river-bottom drag strip west of Cincinnati whose history lives mo
 
 The strip sits on the banks of the Great Miami River in Cleves, Ohio, on East Miami River Road.[^about][^mem] Nobody agrees on when it started. The track's own page says it has run continuously since 1958. A Cincinnati television station said in 2020 that it had been open since 1956, and a 2021 Ohio appeals-court opinion, in a case about a separate dirt track on the property, says the paved drag strip "has existed at Edgewater Sports Park since 1954."<sup class="hr-q" id="qr-1"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^about][^wlwt20][^court21]
 
-## The tree on the trash can
+## The tree one racer remembered
 
 What the early racers remember is small and specific. Steve Dillman raced there in the early 1960s, and it had the first Christmas tree he ever saw. It sat on a trash can, he wrote, with two or three lights, and the tower had a sweep-hand clock.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^cr08] Dick Butler called it his local track for years, and he raced in its weekly Super Stock program. "When the air was good the track was great if the air was hot and humid it was REALLY slow," he wrote.[^cr08] Others remembered Harvey Bond, who worked the staging lanes like nobody else, and, in a set of old photographs from the strip, the cars of Tom Longenecker, Tom Fox and Leo Lopez.[^cr08]
 
@@ -88,7 +88,7 @@ The guest book on his obituary reads like a racers' reunion. Keino Williams wrot
 
 The sons took over. Rob, the youngest, told *Drag Illustrated* in 2021 that all five had run their own businesses, not racing ones. "As the sons of a gentleman who owned a racetrack for 40 years, we knew surprisingly little about the nuts and bolts of racing," he said. They hired Scotty Richardson, a bracket racer whose best memory of Edgewater was winning an NHRA divisional there in 1994, as race director. They laid new asphalt in the pits and kept the monthly Friday-night street program, Cincy Street Nights.[^di21] The nostalgia crowd still comes, too. In 2014 the Cincy Street Rods hosted the Hot Rod Drags, with a car show and a swap meet where a father and his boys bought a pair of headers for $40.[^bs14]
 
-The track's memorial page is a long list of names, some with dates and some without, and asks families who know a date or have a photo to send it in. Harvey Bond is on it. So is Dick Weinle.[^mem] At Edgewater the racers keep the history, from the trash-can tree to the roll of names, and that is what has kept this river-road strip running since the 1950s.
+The track's memorial page is a long list of names, some with dates and some without, and asks families who know a date or have a photo to send it in. Harvey Bond is on it. So is Dick Weinle.[^mem] At Edgewater the racers keep the history, from the trash-can tree one racer remembered to the roll of names, and that is what has kept this river-road strip running since the 1950s.
 
 *See also:* [Ohio's gassers](../places/ohio-gassers.md), where Weinle appears among the state's racers; [Kil-Kare Dragway](kil-kare-dragway-xenia.md), another family-run Ohio strip; [Muncie Dragway](muncie-dragway-albany-indiana.md), across the Indiana line.
 

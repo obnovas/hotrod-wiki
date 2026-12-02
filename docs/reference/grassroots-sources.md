@@ -773,9 +773,9 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Images | None this round. |
 
 ### Round 57 additions
-- A track's own memorial roll and its racers' forum memories: Edgewater Sports Park's "About" and "Memorial" pages, two Class Racer Forum threads (2008, 2019), and the guest book on Dick Weinle's *Cincinnati Enquirer* obituary (2019) → [A Christmas Tree on a Trash Can](../drag-racing/edgewater-sports-park-cleves-weinle.md).
+- A track's own memorial roll and its racers' forum memories: Edgewater Sports Park's "About" and "Memorial" pages, two Class Racer Forum threads (2008, 2019), and the guest book on Dick Weinle's *Cincinnati Enquirer* obituary (2019) → [Edgewater Sports Park](../drag-racing/edgewater-sports-park-cleves-weinle.md).
 - A founding family's own telling and its archive: Alex Napp's captions in *Hemmings* (2018), the track-supplied captions in the *Asbury Park Press* (2024) and Rich Napp's archive site → [A Junior Dragster from a Winston Sign](../drag-racing/raceway-park-englishtown-napp-family.md).
-- The Bristol, Dick Dean and Shades of the Past pages rest on obituaries, local television, national magazines and NHRA's historian, with no hometown club or racer source yet, so they carry no Grassroots badge → [We'll Just Start Our Own](../drag-racing/bristol-dragway-thunder-valley-ihra.md), [The Ghost Builder](../people/dick-dean-wyandotte-ghost-builder.md), [A Car Given Away Every September](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md).
+- The Bristol, Dick Dean and Shades of the Past pages rest on obituaries, local television, national magazines and NHRA's historian, with no hometown club or racer source yet, so they carry no Grassroots badge → [Thunder Valley](../drag-racing/bristol-dragway-thunder-valley-ihra.md), [Rod & Custom's Ghost Builder](../people/dick-dean-wyandotte-ghost-builder.md), [A Car Given Away Every September](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md).
 
 ### Round 57 status
 | Archive | Round 57 status |
