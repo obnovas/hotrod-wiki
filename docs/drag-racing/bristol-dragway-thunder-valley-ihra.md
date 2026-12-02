@@ -1,5 +1,5 @@
 ---
-title: 'We''ll Just Start Our Own: Bristol''s Thunder Valley and the IHRA (Bristol, Tenn., 1965– )'
+title: 'Thunder Valley: Bristol''s Drag Strip and the IHRA (Bristol, Tenn., 1965– )'
 summary: 'Three Bristol men, a home builder, a future state senator and a radio announcer, put a $1 million drag strip between two hills next to their speedway in 1965. When the strip lost the NHRA and then the AHRA, the owners started their own sanctioning body, the IHRA, and Bristol became its home track.'
 department: drag-racing
 era: 1960s
@@ -65,12 +65,12 @@ location: 'Beside the speedway in Bristol, Tenn.; the finish line runs between t
 peak: 'The NHRA Springnationals, 1965–67, and later the IHRA''s home track[^nhra08][^nhra15]'
 status: 'Racing today as Bristol Dragway, rebuilt after Bruton Smith bought it in 1996[^nhra15][^eb]'
 ---
-# We'll Just Start Our Own: Bristol's Thunder Valley and the IHRA (Bristol, Tenn., 1965– )
+# Thunder Valley: Bristol's Drag Strip and the IHRA (Bristol, Tenn., 1965– )
 
 *A home builder, a lawmaker and a radio man; a tower the color of rainbow sherbet; a stock-car star in a Barracuda; two sanctioning bodies gone; and the answer to what comes next*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the founders' lives come from their own obituaries and a friend's column; the racing years from NHRA's historian, writing in 2008 and 2015; the IHRA's start from an independent drag-racing editor and from the Associated Press, which disagree on the year) · **Source types:** obituaries (Weaver Funeral Home, 2005; Akard Funeral Home in *The Tennessean*, 2021); WCYB-TV (2021); the *Bristol Herald Courier* (2019); a columnist's tribute, reposted by RacersReunion (2008); NHRA (2008, 2015); Competition Plus on FOX Sports (2016); the Associated Press and the speedway (2005); BangShift; Explore Bristol; The Henry Ford · **Last verified:** 2026-12-02 (Round 57) · **Open issues:** ⚠ when the IHRA began; ⚠ two or three AHRA years; ◐ the conversation; ◐ the match-race cars · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the founders' lives come from their own obituaries and a friend's column; the racing years from NHRA's historian, writing in 2008 and 2015; the IHRA's start from an independent drag-racing editor and from the Associated Press, which disagree on the year) · **Source types:** obituaries (Weaver Funeral Home, 2005; Akard Funeral Home in *The Tennessean*, 2021); WCYB-TV (2021); the *Bristol Herald Courier* (2019); a columnist's tribute, reposted by RacersReunion (2008); NHRA (2008, 2015); Competition Plus on FOX Sports (2016); the Associated Press and the speedway (2005); BangShift; Explore Bristol; The Henry Ford · **Last verified:** 2026-12-02 (Round 57 citation fixes) · **Open issues:** ⚠ when the IHRA began; ⚠ two or three AHRA years; ◐ the conversation; ◐ the match-race cars; ⚠ June 7 or January 2005 · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "A full one. That's the most beautiful one I've ever seen."
@@ -103,7 +103,7 @@ He hired help from the Midwest. Ted Jones made his first pass down a drag strip 
 
 Bruton Smith bought the speedway and the dragway in 1996.[^ap05][^nhra15] With help from Kenny Bernstein the original tower was demolished in 1998, and the strip was rebuilt and raised more than 15 feet, an $18 million job.[^nhra15][^eb] NHRA came back for the Funny Car–versus–Top Fuel Showdown in 1999 and 2000, and for the first Thunder Valley Nationals in 2001.[^nhra08][^eb]
 
-Carrier, of Bluff City, died June 7, 2005, at 82. Ted Jones was one of his pallbearers.[^obit05] Hamrick died in September 2008, at 79,[^hd08] and Moore on September 30, 2021, at 91.[^moore21] When Jon Asher asked Carrier which drag strip was the most beautiful he had ever seen, Asher expected him to name his own. Carrier said, "A full one."[^cp16] He had built one that filled up, and when the sanctioning bodies walked away from it, he and his partner made their own.
+Carrier, of Bluff City, died June 7, 2005, at 82.<sup class="hr-q" id="qr-5"><a href="#q-5" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^obit05][^ap05][^bms05] Ted Jones was one of his pallbearers.[^obit05] Hamrick died in September 2008, at 79,[^hd08] and Moore on September 30, 2021, at 91.[^moore21] When Jon Asher asked Carrier which drag strip was the most beautiful he had ever seen, Asher expected him to name his own. Carrier said, "A full one."[^cp16] He had built one that filled up, and when the sanctioning bodies walked away from it, he and his partner made their own.
 
 *See also:* [Muncie Dragway](muncie-dragway-albany-indiana.md), where Ted Jones ran IHRA's Northern Nationals before Carrier brought him to Bristol; [Roanoke and the strips of Southwest Virginia](roanoke-drag-strip-southwest-virginia.md), Bristol's neighbors; [Logghe Stamping](../companies/logghe-stamping.md), whose car won the first Springnationals.
 
@@ -118,6 +118,8 @@ Carrier, of Bluff City, died June 7, 2005, at 82. Ted Jones was one of his pallb
 <a id="q-3" class="hr-q-anchor"></a>**Single source so far.** **Did Moore and Carrier really have that conversation?** Only Competition Plus tells it, and it says the exchange "was said to have transpired like this."[^cp16] <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
 
 <a id="q-4" class="hr-q-anchor"></a>**Single source so far.** **Did NHRA give in on the match-race cars in 1965?** Only BangShift's write-up of the opening-weekend film says Carrier demanded them and NHRA "blinked first."[^bs] <a class="hr-q-back" href="#qr-4" title="Back to the story">↩</a>
+
+<a id="q-5" class="hr-q-anchor"></a>**Disputed.** **Did Larry Carrier die on June 7, 2005, or in January?** Competition Plus, writing in 2016, says he "passed away in January 2005."[^cp16] The funeral home's obituary, the Associated Press and the speedway all say June 7, 2005.[^obit05][^ap05][^bms05] Those three are notices from the week he died, and they agree, so the story follows June 7. <a class="hr-q-back" href="#qr-5" title="Back to the story">↩</a>
 
 ### Next leads
 

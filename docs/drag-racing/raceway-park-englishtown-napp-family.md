@@ -1,6 +1,6 @@
 ---
-title: 'A Junior Dragster from a Winston Sign: The Napps'' Raceway Park (Englishtown, N.J., 1960s–2018)'
-summary: 'Two brothers from a Newark construction family bought 308 wooded acres near Englishtown and opened Raceway Park in the mid-1960s, home of the Summernationals and 32-car Funny Car shows. In 1991 one of them built a little dragster from conduit and an old sign; drag racing there ended in 2018.'
+title: 'A Junior Dragster from a Winston Sign: The Napps'' Raceway Park (Englishtown, N.J., 1960s–2017 or 2018) ⚠'
+summary: 'Two brothers from a Newark construction family bought 308 wooded acres near Englishtown and opened Raceway Park in the mid-1960s, home of the Summernationals and 32-car Funny Car shows. In 1991 one of them built a little dragster from conduit and an old sign; drag racing there ended in 2017 or 2018.'
 department: drag-racing
 era: 1970s
 eras:
@@ -57,14 +57,14 @@ related:
 canonical_for: []
 location: 'Old Bridge Township, N.J., near the borough of Englishtown, on 308 acres bought in 1962[^hem18][^gar]'
 peak: 'The NHRA Summernationals from 1971, and 32-car Funny Car shows[^hem18][^gar]'
-status: 'Drag racing ended in 2018; the road course, drifting, track days and motocross go on[^app24][^gar][^ss24]'
+status: 'Drag racing ended in 2017 or 2018 [⚠](#q-3); the road course, drifting, track days and motocross go on[^app24][^gar][^ss24]'
 ---
-# A Junior Dragster from a Winston Sign: The Napps' Raceway Park (Englishtown, N.J., 1960s–2018)
+# A Junior Dragster from a Winston Sign: The Napps' Raceway Park (Englishtown, N.J., 1960s–2017 or 2018) [⚠](#q-3)
 
 *A stock-car oval's front stretch, 308 acres of pine and skinny oak, 172 cars on the first day, a seaplane on a borrow-pit lake, a phone that hung up on everyone but Jungle Jim, and a tiny dragster with a 5-horsepower Briggs*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the family's story comes from a son and a nephew of the founders, through Hemmings in 2018, the *Asbury Park Press* in 2024 and the family's own archive site; the opening year differs between them; the Garlits museum's Hall of Fame page adds the national-event years) · **Source types:** <span class="hr-badge">Grassroots</span> family accounts (Alex Napp in *Hemmings*, 2018; Rich Napoliello's archive site); the *Asbury Park Press* (2024); the track photographer Steve Bell (2018); the Don Garlits Museum of Drag Racing Hall of Fame; *Speed Sport* (2024) · **Last verified:** 2026-12-02 (Round 57) · **Open issues:** ⚠ 1964 or 1965; ◐ the first Junior Dragster; ⚠ 2017 or 2018 · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the family's story comes from a son and a nephew of the founders, through Hemmings in 2018, the *Asbury Park Press* in 2024 and the family's own archive site; the opening year differs between them; the Garlits museum's Hall of Fame page adds the national-event years) · **Source types:** <span class="hr-badge">Grassroots</span> family accounts (Alex Napp in *Hemmings*, 2018; Rich Napoliello's archive site); the *Asbury Park Press* (2024); the track photographer Steve Bell (2018); the Don Garlits Museum of Drag Racing Hall of Fame; *Speed Sport* (2024) · **Last verified:** 2026-12-02 (Round 57 citation fixes) · **Open issues:** ⚠ 1964 or 1965; ◐ the first Junior Dragster; ⚠ 2017 or 2018 · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "I know that we had 172 cars show up that first day, and it took all day to run them. I still hear all the time, though, from people who claim that they were here on opening day."
@@ -105,7 +105,7 @@ Drag racing at Raceway Park ended in 2018, after 53 years.<sup class="hr-q" id="
 
 <a id="q-2" class="hr-q-anchor"></a>**Single source so far.** **Was Vinny Napp's 1991 car the first Junior Dragster?** Alex Napp calls it "the very first one" and the start of the movement, and *Hemmings* says Vinny "for all practical purposes, invented" the class.[^hem18] We have no second source yet. <a class="hr-q-back" href="#qr-2" title="Back to the story">↩</a>
 
-<a id="q-3" class="hr-q-anchor"></a>**Disputed.** **Was the last drag race in 2017 or 2018?** The *Asbury Park Press* (2024) and the Garlits museum say drag racing ended in 2018.[^app24][^gar] Our [Island Dragway](island-dragway-great-meadows.md) page, citing a 2026 travel story, says it stopped after 2017. We have not yet found a dated report of the last meet. <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
+<a id="q-3" class="hr-q-anchor"></a>**Disputed.** **Was the last drag race in 2017 or 2018?** The *Asbury Park Press* (2024) and the Garlits museum say drag racing ended in 2018.[^app24][^gar] The [Island Dragway](island-dragway-great-meadows.md#q-6) page, citing a 2026 travel story, says it stopped after 2017. We have not yet found a dated report of the last meet. <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
 
 ### Next leads
 

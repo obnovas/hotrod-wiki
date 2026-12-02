@@ -260,7 +260,7 @@
 | Day, Ernest | Farmer who built Des Moines Dragway, 1957 | [Des Moines Dragway](../drag-racing/des-moines-dragway-ernest-day.md) |
 | Daytona Beach Street Rods | Club founded 1975 by Stu Sarjeant, Rick Finzer and Olin Hopes; runs the Turkey Run's show cars | [Turkey Run](../street-rodding/daytona-turkey-run-sarjeant.md) |
 | De La Rosa, Adan (Adam) | Sue Martin's first employee, who she said taught her the craft ⚠ | [Sue Martin & Kim Kemp-Mason](../people/sue-martin-kim-kemp-mason-trimmers.md) |
-| Dean, Dick | Wyandotte, Mich., customizer (born Sawitskas, 1933); learned lead from Bill Hines at his father's Nash dealership (⚠ Wyandotte or River Rouge); ghost builder for Barris and Jeffries; helped build the Munster Koach; died 2008 | [Dick Dean](../people/dick-dean-wyandotte-ghost-builder.md), [Bill Hines](../people/bill-hines-leadslinger-hydraulics.md), [Tom Daniel](../people/tom-daniel-munster-koach-red-baron.md) |
+| Dean, Dick | Wyandotte, Mich., customizer (born Sawitskas, 1933); learned lead from Bill Hines at his father's Nash dealership (⚠ Wyandotte or River Rouge); *Rod & Custom* called him the most famous ghost-builder; built show cars for Barris and Jeffries; helped build the Munster Koach; died 2008 | [Dick Dean](../people/dick-dean-wyandotte-ghost-builder.md), [Bill Hines](../people/bill-hines-leadslinger-hydraulics.md), [Tom Daniel](../people/tom-daniel-munster-koach-red-baron.md) |
 | DeBell, Leonard K. | So. Cal. Plating | [So. Cal. Plating](../companies/southern-california-plating.md) |
 | Decatur Road Runners | Indiana hot rod club (1956–57) | [Hoosier Road Runners](../drag-racing/indiana-small-town-clubs.md) |
 | DeLeeuw, Clarence | KK Sports Arena owner-operator, Kaukauna; vice president at the 1970 bankruptcy | [KK Sports Arena](../drag-racing/kk-sports-arena-kaukauna.md), [Hospitality Drag Strip](../drag-racing/kk-sports-arena-hospitality-bankruptcy.md) |
@@ -871,7 +871,7 @@
 | Quick Times Racing News | Becky White's drag racing paper, started 1981 in Pageland, S.C. | [Farmington](../drag-racing/farmington-dragway-becky-white.md) |
 | Quinnell, Cole | *Hot Rod* staffer whose idea was to drive to the Power Festival, 1995 | [Power Tour & Goodland](../media/power-tour-goodland-kansas-1995.md) |
 | Race of Gentlemen, The | The Oilers' prewar beach race; Allenhurst, N.J., 2012; Wildwood since 2013 | [Race of Gentlemen](../drag-racing/race-of-gentlemen-oilers-jersey-shore.md) |
-| Raceway Park (Englishtown) | Old Bridge Township, N.J., strip on 308 acres; Summernationals from 1971; drag racing ended 2018 (⚠ or after 2017) | [Raceway Park](../drag-racing/raceway-park-englishtown-napp-family.md) |
+| Raceway Park (Englishtown) | Old Bridge Township, N.J., strip on 308 acres; Summernationals from 1971; drag racing ended in 2017 or 2018 ⚠ | [Raceway Park](../drag-racing/raceway-park-englishtown-napp-family.md) |
 | Raffa, John B. | D.C. Dragons president who pushed a Montgomery County strip, 1956 | [D.C. Dragons](../drag-racing/dc-dragons-jo-ann-johnson.md) |
 | Ram Rods | Central Catholic High School car club, Portland, Ore.; Safe-Teen campaign | [High school clubs](../drag-racing/high-school-hot-rod-clubs.md) |
 | Rapid Shifters | Rapid City, S.D., club formed 1952; charter NHRA club, 1957; Vintage Dirt Drags, 2024 | [Sioux Falls & S.D. clubs](../drag-racing/sioux-falls-south-dakota-clubs.md) |
