@@ -133,7 +133,7 @@ Starkey outlived its NASCAR years. Its last Cup race was in August 1964. Local d
 
 The clubs had met in police stations and carried the cards. The catalog had come from Chattanooga. At Roanoke the shutdown ran uphill, and a Super Stock win took three hours to put back together.
 
-*See also:* [Honest Charley Speed Shop](../companies/honest-charley-speed-shop.md), the Chattanooga catalog the region ordered from; [Chester](chester-drag-strip-south-carolina.md), where the Abingdon club towed; [Kanawha Valley](kanawha-valley-drag-strip-winfield.md), West Virginia's first organized strip, opened the same year; [Our Name Is Mud](washington-suburbs-drag-strip-debate.md), where northern Virginia's argument over strips is told.
+*See also:* [Honest Charley Speed Shop](../companies/honest-charley-speed-shop.md), the Chattanooga catalog the region ordered from; [Chester](chester-drag-strip-south-carolina.md), where the Abingdon club towed; [Kanawha Valley](kanawha-valley-drag-strip-winfield.md), West Virginia's first organized strip, opened the same year; [Our Name Is Mud](washington-suburbs-drag-strip-debate.md), where northern Virginia's argument over strips is told; [Bristol's Thunder Valley](bristol-dragway-thunder-valley-ihra.md), the big strip across the state line in Tennessee.
 
 ## Open questions & disputed details
 

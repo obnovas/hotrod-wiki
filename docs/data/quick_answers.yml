@@ -1239,6 +1239,33 @@ themes:
         link: drag-racing/no-problem-raceway-belle-rose-joffrion.md
         also: [drag-racing/laplace-dragway-houma.md, drag-racing/pel-state-dragway-opelousas.md]
         flag: drag-racing/no-problem-raceway-belle-rose-joffrion.md#q-1
+      - id: bristol-ihra-start
+        q: How did Bristol's drag strip lead to the IHRA?
+        a: >-
+          Larry Carrier, Carl Moore and Hal Hamrick opened Bristol International Dragway beside the speedway in 1965. After NHRA
+          and then AHRA races there ended in disagreements, they started their own sanctioning body, the IHRA, with
+          Bristol as its flagship; the sources disagree on the year it began ⚠ (see Open questions).
+        link: drag-racing/bristol-dragway-thunder-valley-ihra.md
+        also: [drag-racing/muncie-dragway-albany-indiana.md, drag-racing/roanoke-drag-strip-southwest-virginia.md]
+        flag: drag-racing/bristol-dragway-thunder-valley-ihra.md#q-1
+      - id: edgewater-trash-can-tree
+        q: What do racers remember about Edgewater Sports Park near Cincinnati?
+        a: >-
+          Small things: one racer wrote that in the early 1960s its starting tree sat on a trash can, with two or three
+          lights and a sweep-hand clock on the tower ◐ (see Open questions). Dick Weinle, a local engine builder, owned
+          it for 40 years, and his sons run it now.
+        link: drag-racing/edgewater-sports-park-cleves-weinle.md
+        also: [places/ohio-gassers.md, drag-racing/kil-kare-dragway-xenia.md]
+        flag: drag-racing/edgewater-sports-park-cleves-weinle.md#q-3
+      - id: englishtown-junior-dragster
+        q: Where did the Junior Dragster come from?
+        a: >-
+          By the Napp family's account, from Raceway Park in Englishtown, N.J., where in 1991 Vinny Napp built a little
+          dragster from electrical conduit, an old Winston sign and a 5-horsepower Briggs for his son Dave to drive; no
+          second source yet ◐ (see Open questions).
+        link: drag-racing/raceway-park-englishtown-napp-family.md
+        also: [drag-racing/linden-njta-new-jersey-short-strips.md, drag-racing/island-dragway-great-meadows.md]
+        flag: drag-racing/raceway-park-englishtown-napp-family.md#q-2
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -2207,6 +2234,23 @@ themes:
           1964, and his overnight sketches became the Munster Koach and the Drag-U-La; Barris got the public credit.
         link: people/tom-daniel-munster-koach-red-baron.md
         also: [media/show-circuit.md, media/trend-books-kits-roth.md]
+      - id: dick-dean-ghost-builder
+        q: Who was Dick Dean?
+        a: >-
+          A Wyandotte, Mich., customizer who learned lead from Bill Hines and went to work for George Barris after
+          Barris saw his Orange Peel Ford at the Detroit Autorama. *Rod & Custom* called him "the most famous
+          ghost-builder that ever lived": he built show and TV cars, the Munster Koach among them, that carried other
+          men's names.
+        link: people/dick-dean-wyandotte-ghost-builder.md
+        also: [people/bill-hines-leadslinger-hydraulics.md, people/tom-daniel-munster-koach-red-baron.md]
+      - id: shades-of-the-past-giveaway
+        q: What was Shades of the Past known for?
+        a: >-
+          Giving things away. The Maryville, Tenn., club's rod run in Pigeon Forge gave away a car or a big prize
+          every year from 1987, many built at a member's shop, Alloway's, and gave thousands of dollars to local
+          charities, until the last Hot Rod Roundup in 2022.
+        link: street-rodding/shades-of-the-past-pigeon-forge-alloway.md
+        also: [street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md, people/boyd-coddington-rupert-billet-wheels.md]
   - id: how-we-know
     title: Sources and how we know
     questions:

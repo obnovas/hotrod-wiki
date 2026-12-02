@@ -101,7 +101,7 @@ The wheel company went into bankruptcy in 1998. He started over that year, selli
 
 He died February 27, 2008, in Whittier, at 63.[^lat08][^ocw08] "It is my firm belief that Boyd is the founding father of this street-rod movement," said Gary Meadors of Goodguys. "From the Boyd cars to the Boyd billet aluminum wheels... that whole smooth look that he brought to street rodding is what set him apart."[^aw08] Dick Messer of the Petersen Automotive Museum, which holds two of his cars, put the machinist's part of it best: "A lot of the stuff he did looked like jewelry rather than automotive parts."[^lat08] It started with a farm boy who made his own parts because he could.
 
-*See also:* [Gene Winfield](gene-winfield-modesto-fade-mojave.md), where Chip Foose's father was shop foreman; [Gary Meadors and the Lodi Mini-Nats](../street-rodding/lodi-mini-nats-goodguys-meadors.md), the Goodguys side of the street rod revival; [Twin Falls's Main Avenue](../places/twin-falls-main-avenue.md), the Magic Valley's cruise; [the show circuit](../media/show-circuit.md), where his roadsters won.
+*See also:* [Gene Winfield](gene-winfield-modesto-fade-mojave.md), where Chip Foose's father was shop foreman; [Gary Meadors and the Lodi Mini-Nats](../street-rodding/lodi-mini-nats-goodguys-meadors.md), the Goodguys side of the street rod revival; [Twin Falls's Main Avenue](../places/twin-falls-main-avenue.md), the Magic Valley's cruise; [the show circuit](../media/show-circuit.md), where his roadsters won; [Shades of the Past](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md), which gave away his rolling chassis in 1988.
 
 ## Open questions & disputed details
 

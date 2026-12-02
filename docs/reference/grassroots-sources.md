@@ -772,5 +772,22 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 57 additions
+- A track's own memorial roll and its racers' forum memories: Edgewater Sports Park's "About" and "Memorial" pages, two Class Racer Forum threads (2008, 2019), and the guest book on Dick Weinle's *Cincinnati Enquirer* obituary (2019) → [A Christmas Tree on a Trash Can](../drag-racing/edgewater-sports-park-cleves-weinle.md).
+- A founding family's own telling and its archive: Alex Napp's captions in *Hemmings* (2018), the track-supplied captions in the *Asbury Park Press* (2024) and Rich Napp's archive site → [A Junior Dragster from a Winston Sign](../drag-racing/raceway-park-englishtown-napp-family.md).
+- The Bristol, Dick Dean and Shades of the Past pages rest on obituaries, local television, national magazines and NHRA's historian, with no hometown club or racer source yet, so they carry no Grassroots badge → [We'll Just Start Our Own](../drag-racing/bristol-dragway-thunder-valley-ihra.md), [The Ghost Builder](../people/dick-dean-wyandotte-ghost-builder.md), [A Car Given Away Every September](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md).
+
+### Round 57 status
+| Archive | Round 57 status |
+|---|---|
+| *Bristol Herald Courier*, 1965 and November 10, 1970 ("Carrier Named President Of IHRA") | Newspaper-archive clippings did not load; not read. The IHRA's founding year stays ⚠. |
+| *Bristol Herald Courier*, June 12, 2019 (Ted Jones) | Behind a subscription; only the opening lines were used. |
+| *The Cincinnati Enquirer*, October 5, 1963 (Edgewater) | Clipping timed out; not read. The opening year stays ⚠. |
+| Shades of the Past's own site | Returned an empty page, and the web archive's index was offline; not used. |
+| *The Daily Times* (Maryville) | Returned 429 (too many requests); not used. |
+| Cabin-rental blog on the Pigeon Forge show | Read but not cited; not a history source. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

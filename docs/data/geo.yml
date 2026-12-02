@@ -102,6 +102,7 @@ places:
   'Blair, Nebraska': {lat: 41.5416, lon: -96.1353, precision: town, source: 'Census Gazetteer 2024: Blair city'}
   'Blakeslee, Pennsylvania': {lat: 41.0926, lon: -75.5927, precision: town, source: 'USGS GNIS: Blakeslee (Populated Place, Monroe County, GNIS 1217340)'}
   'Bloomfield Hills, Michigan': {lat: 42.5814, lon: -83.2464, precision: town, source: 'Census Gazetteer 2024: Bloomfield Hills city'}
+  'Bluff City, Tennessee': {lat: 36.4595, lon: -82.2779, precision: town, source: 'Census Gazetteer 2024: Bluff City city'}
   'Boise, Idaho': {lat: 43.5993, lon: -116.2298, precision: town, source: 'Census Gazetteer 2024: Boise City city'}
   'Bonner Springs, Kansas': {lat: 39.0754, lon: -94.8717, precision: town, source: 'Census Gazetteer 2024: Bonner Springs city'}
   'Bonneville Salt Flats, Utah': {lat: 40.7997, lon: -113.8, precision: site, source: 'USGS GNIS: Bonneville Salt Flats (Flat, Tooele County, GNIS 1425872)'}
@@ -187,6 +188,7 @@ places:
   'Clay, New York': {lat: 43.1786, lon: -76.1918, precision: town, source: 'Census Gazetteer 2024: Clay town'}
   'Clearwater, Florida': {lat: 27.9794, lon: -82.7713, precision: town, source: 'Census Gazetteer 2024: Clearwater city'}
   'Cleveland, Ohio': {lat: 41.4785, lon: -81.6794, precision: town, source: 'Census Gazetteer 2024: Cleveland city'}
+  'Cleves, Ohio': {lat: 39.1646, lon: -84.7414, precision: town, source: 'Census Gazetteer 2024: Cleves village'}
   'Cloquet, Minnesota': {lat: 46.7251, lon: -92.5013, precision: town, source: 'Census Gazetteer 2024: Cloquet city'}
   'Clovis, New Mexico': {lat: 34.4386, lon: -103.1942, precision: town, source: 'Census Gazetteer 2024: Clovis city'}
   'Colchester, Connecticut': {lat: 41.5776, lon: -72.3327, precision: town, source: 'Census Gazetteer 2024: Colchester CDP'}
@@ -274,6 +276,7 @@ places:
   'Elizabeth City, North Carolina': {lat: 36.2942, lon: -76.2382, precision: town, source: 'Census Gazetteer 2024: Elizabeth City city'}
   'Elk River, Minnesota': {lat: 45.3322, lon: -93.5665, precision: town, source: 'Census Gazetteer 2024: Elk River city'}
   'Elkton, Maryland': {lat: 39.6058, lon: -75.8217, precision: town, source: 'Census Gazetteer 2024: Elkton town'}
+  'Englishtown, New Jersey': {lat: 40.2961, lon: -74.3596, precision: town, source: 'Census Gazetteer 2024: Englishtown borough'}
   'Enid, Oklahoma': {lat: 36.4067, lon: -97.8699, precision: town, source: 'Census Gazetteer 2024: Enid city'}
   'Ephraim, Utah': {lat: 39.3591, lon: -111.586, precision: town, source: 'Census Gazetteer 2024: Ephraim city'}
   'Epping, New Hampshire': {lat: 43.0349, lon: -71.0984, precision: town, source: 'Census Gazetteer 2024: Epping CDP'}
@@ -425,6 +428,7 @@ places:
   'Jamestown, North Dakota': {lat: 46.9059, lon: -98.6936, precision: town, source: 'Census Gazetteer 2024: Jamestown city'}
   'Jean, Nevada': {lat: 35.7789, lon: -115.3239, precision: town, source: 'USGS GNIS: Jean (Populated Place, Clark County, GNIS 845519)'}
   'Jet, Oklahoma': {lat: 36.6665, lon: -98.1816, precision: town, source: 'Census Gazetteer 2024: Jet town'}
+  'Johnson City, Tennessee': {lat: 36.3423, lon: -82.3809, precision: town, source: 'Census Gazetteer 2024: Johnson City city'}
   'Johnston, Rhode Island': {lat: 41.8274, lon: -71.5199, precision: town, source: 'Census Gazetteer 2024: Johnston town'}
   'Jonesboro, Georgia': {lat: 33.5208, lon: -84.3547, precision: town, source: 'Census Gazetteer 2024: Jonesboro city'}
   'Julesburg, Colorado': {lat: 40.9849, lon: -102.2627, precision: town, source: 'Census Gazetteer 2024: Julesburg town'}
@@ -467,6 +471,7 @@ places:
   'Las Cruces, New Mexico': {lat: 32.3264, lon: -106.7897, precision: town, source: 'Census Gazetteer 2024: Las Cruces city'}
   'Las Vegas, Nevada': {lat: 36.2335, lon: -115.264, precision: town, source: 'Census Gazetteer 2024: Las Vegas city'}
   'Lawrenceville, Illinois': {lat: 38.7263, lon: -87.6873, precision: town, source: 'Census Gazetteer 2024: Lawrenceville city'}
+  'Level Cross, North Carolina': {lat: 35.8718, lon: -79.8075, precision: town, source: 'Census Gazetteer 2024: Level Cross township'}
   'Lewistown, Montana': {lat: 47.0514, lon: -109.4524, precision: town, source: 'Census Gazetteer 2024: Lewistown city'}
   'Lexington, Minnesota': {lat: 45.1382, lon: -93.1714, precision: town, source: 'Census Gazetteer 2024: Lexington city'}
   'Lima, Ohio': {lat: 40.7407, lon: -84.1121, precision: town, source: 'Census Gazetteer 2024: Lima city'}
@@ -486,6 +491,7 @@ places:
   'Longmont, Colorado': {lat: 40.1682, lon: -105.1005, precision: town, source: 'Census Gazetteer 2024: Longmont city'}
   'Los Angeles, California': {lat: 34.0194, lon: -118.4108, precision: town, source: 'Census Gazetteer 2024: Los Angeles city'}
   'Louisville, Kentucky': {lat: 38.2247, lon: -85.7406, precision: town, source: 'Census Gazetteer 2024: Louisville city'}
+  'Louisville, Tennessee': {lat: 35.8227, lon: -84.0527, precision: town, source: 'Census Gazetteer 2024: Louisville city'}
   'Loveland, Colorado': {lat: 40.4169, lon: -105.0631, precision: town, source: 'Census Gazetteer 2024: Loveland city'}
   'Lynwood, California': {lat: 33.924, lon: -118.2017, precision: town, source: 'Census Gazetteer 2024: Lynwood city'}
   'Madison, New Jersey': {lat: 40.758, lon: -74.4178, precision: town, source: 'Census Gazetteer 2024: Madison borough'}
@@ -514,6 +520,7 @@ places:
   'Marlow, Oklahoma': {lat: 34.6311, lon: -97.9567, precision: town, source: 'Census Gazetteer 2024: Marlow city'}
   'Marshall, Missouri': {lat: 39.1151, lon: -93.2025, precision: town, source: 'Census Gazetteer 2024: Marshall city'}
   'Martin, Michigan': {lat: 42.537, lon: -85.639, precision: town, source: 'Census Gazetteer 2024: Martin village'}
+  'Maryville, Tennessee': {lat: 35.7478, lon: -83.9802, precision: town, source: 'Census Gazetteer 2024: Maryville city'}
   'Mattoon, Illinois': {lat: 39.4778, lon: -88.3622, precision: town, source: 'Census Gazetteer 2024: Mattoon city'}
   'McDonough, Georgia': {lat: 33.4422, lon: -84.151, precision: town, source: 'Census Gazetteer 2024: McDonough city'}
   'McMinnville, Oregon': {lat: 45.211, lon: -123.1918, precision: town, source: 'Census Gazetteer 2024: McMinnville city'}
@@ -572,6 +579,7 @@ places:
   'New Orleans, Louisiana': {lat: 30.0534, lon: -89.9345, precision: town, source: 'Census Gazetteer 2024: New Orleans city'}
   'New Richland, Minnesota': {lat: 43.8939, lon: -93.4939, precision: town, source: 'Census Gazetteer 2024: New Richland city'}
   'Newark, California': {lat: 37.5043, lon: -122.0319, precision: town, source: 'Census Gazetteer 2024: Newark city'}
+  'Newark, New Jersey': {lat: 40.7242, lon: -74.1726, precision: town, source: 'Census Gazetteer 2024: Newark city'}
   'Newberg, Oregon': {lat: 45.3073, lon: -122.9602, precision: town, source: 'Census Gazetteer 2024: Newberg city'}
   'Newcastle, California': {lat: 38.8667, lon: -121.132, precision: town, source: 'Census Gazetteer 2024: Newcastle CDP'}
   'Newington, Connecticut': {lat: 41.687, lon: -72.7308, precision: town, source: 'Census Gazetteer 2024: Newington CDP'}
@@ -639,6 +647,7 @@ places:
   'Philadelphia, Pennsylvania': {lat: 40.0094, lon: -75.1333, precision: town, source: 'Census Gazetteer 2024: Philadelphia city'}
   'Phoenix, Arizona': {lat: 33.5722, lon: -112.0901, precision: town, source: 'Census Gazetteer 2024: Phoenix city'}
   'Phoenix, New York': {lat: 43.2309, lon: -76.2958, precision: town, source: 'Census Gazetteer 2024: Phoenix village'}
+  'Pigeon Forge, Tennessee': {lat: 35.798, lon: -83.5638, precision: town, source: 'Census Gazetteer 2024: Pigeon Forge city'}
   'Pine Bluff, Arkansas': {lat: 34.2116, lon: -92.0176, precision: town, source: 'Census Gazetteer 2024: Pine Bluff city'}
   'Pine Island, Minnesota': {lat: 44.1981, lon: -92.6281, precision: town, source: 'Census Gazetteer 2024: Pine Island city'}
   'Pineville, Louisiana': {lat: 31.3429, lon: -92.4089, precision: town, source: 'Census Gazetteer 2024: Pineville city'}
@@ -711,6 +720,7 @@ places:
   'San Bernardino, California': {lat: 34.1411, lon: -117.2946, precision: town, source: 'Census Gazetteer 2024: San Bernardino city'}
   'San Dimas, California': {lat: 34.108, lon: -117.8085, precision: town, source: 'Census Gazetteer 2024: San Dimas city'}
   'San Fernando, California': {lat: 34.2819, lon: -118.439, precision: town, source: 'Census Gazetteer 2024: San Fernando city'}
+  'San Jacinto, California': {lat: 33.7989, lon: -116.9959, precision: town, source: 'Census Gazetteer 2024: San Jacinto city'}
   'San Jose, California': {lat: 37.296, lon: -121.8146, precision: town, source: 'Census Gazetteer 2024: San Jose city'}
   'San Leandro, California': {lat: 37.7034, lon: -122.163, precision: town, source: 'Census Gazetteer 2024: San Leandro city'}
   'San Rafael, California': {lat: 37.981, lon: -122.5069, precision: town, source: 'Census Gazetteer 2024: San Rafael city'}
@@ -875,6 +885,7 @@ places:
   'Woodland Park, Colorado': {lat: 38.9982, lon: -105.059, precision: town, source: 'Census Gazetteer 2024: Woodland Park city'}
   'Wray, Colorado': {lat: 40.0799, lon: -102.2286, precision: town, source: 'Census Gazetteer 2024: Wray city'}
   'Wrightstown, New Jersey': {lat: 40.0256, lon: -74.6319, precision: town, source: 'Census Gazetteer 2024: Wrightstown borough'}
+  'Wyandotte, Michigan': {lat: 42.2107, lon: -83.1572, precision: town, source: 'Census Gazetteer 2024: Wyandotte city'}
   'Xenia, Ohio': {lat: 39.6831, lon: -83.9408, precision: town, source: 'Census Gazetteer 2024: Xenia city'}
   'York Springs, Pennsylvania': {lat: 40.0093, lon: -77.1159, precision: town, source: 'Census Gazetteer 2024: York Springs borough'}
   'York, Pennsylvania': {lat: 39.9648, lon: -76.7318, precision: town, source: 'Census Gazetteer 2024: York city'}
@@ -920,6 +931,7 @@ strips:
   Bonneville Salt Flats: {place: 'Bonneville Salt Flats, Utah'}
   Brainerd Optimist Drag Strip: {place: 'Chattanooga, Tennessee'}
   Bremerton Raceway: {place: 'Bremerton, Washington'}
+  Bristol International Dragway: {place: 'Bristol, Tennessee'}
   Broadway Speedway (drag strip): {place: 'Knoxville, Tennessee'}
   Brooksville Drag Strip: {place: 'Brooksville, Florida'}
   Bud's Race Track (Nettleton): {place: 'Nettleton, Mississippi'}
@@ -966,6 +978,7 @@ strips:
   Duncan Dragway: {place: 'Duncan, Oklahoma'}
   Easy Street Dragstrip: {place: 'Newton Grove, North Carolina'}
   Eddyville Raceway Park: {place: 'Eddyville, Iowa'}
+  Edgewater Sports Park: {place: 'Cleves, Ohio'}
   Eldora Raceway (Fairmont): {place: 'Fairmont, West Virginia'}
   Esler Field: {place: 'Pineville, Louisiana'}
   ESTA Safety Park Dragstrip: {place: 'Cicero, New York'}

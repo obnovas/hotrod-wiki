@@ -93,7 +93,7 @@ Then the model went the other way. Bob Larivee of Show Promotions got the rights
 
 He kept drawing. He did model railroad backdrops for his own company, HO West, and work for Peterbilt. "If you see any of their droop-snoot trucks, I'm in there somewhere," he said.[^sae00] He lived and worked in Las Vegas, painted railroads and landscapes, and displayed at home the many vintage locomotives he had built.[^mob][^im26] He died in October 2026, at 89.[^bt26] Atlantis was reissuing his kits.[^im26] The Munster Koach is famous and the Red Baron sold by the million, and both started the same way, as a drawing of a car nobody had built yet.
 
-*See also:* [the show circuit](../media/show-circuit.md), Bob Larivee's Detroit side; [Bill Hines](bill-hines-leadslinger-hydraulics.md), one of the shops near his boyhood home; [Gene Winfield](gene-winfield-modesto-fade-mojave.md), who designed kits and built show cars for AMT; [Trend Books, kits and Roth](../media/trend-books-kits-roth.md).
+*See also:* [the show circuit](../media/show-circuit.md), Bob Larivee's Detroit side; [Bill Hines](bill-hines-leadslinger-hydraulics.md), one of the shops near his boyhood home; [Gene Winfield](gene-winfield-modesto-fade-mojave.md), who designed kits and built show cars for AMT; [Trend Books, kits and Roth](../media/trend-books-kits-roth.md); [Dick Dean](dick-dean-wyandotte-ghost-builder.md), who built the Munster Koach.
 
 ## Open questions & disputed details
 

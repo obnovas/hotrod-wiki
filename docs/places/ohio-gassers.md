@@ -139,7 +139,7 @@ There was money in it, too. Hill's *Hot Rod* piece explains why a Nationals clas
 
 Never a chartered club. A loose circle of Cleveland high-school friends and their rivals across the state. Out of that circle came Mr. Gasket, a Crane Cams sales manager, Funny Car pioneer Eddie Schartman, and a blues bassist.
 
-*See also:* [Mr. Gasket](../companies/mr-gasket.md), [Eddie Schartman](../people/eddie-schartman.md), [Arlen Vanke](../people/arlen-vanke.md), [Red Baron](../cars/hill-bros-red-baron.md), [Akron Fulton Airport strip](../drag-racing/akron-fulton-airport.md), [Bob Bartel](../people/bob-bartel.md) (World Series at Cordova, where the Moody & Jones '37 Chevy also won), [Midwest & East](midwest-east.md).
+*See also:* [Mr. Gasket](../companies/mr-gasket.md), [Eddie Schartman](../people/eddie-schartman.md), [Arlen Vanke](../people/arlen-vanke.md), [Red Baron](../cars/hill-bros-red-baron.md), [Akron Fulton Airport strip](../drag-racing/akron-fulton-airport.md), [Bob Bartel](../people/bob-bartel.md) (World Series at Cordova, where the Moody & Jones '37 Chevy also won), [Midwest & East](midwest-east.md); [Edgewater](../drag-racing/edgewater-sports-park-cleves-weinle.md), the Cleves strip Dick Weinle owned for 40 years.
 
 ## Open questions & disputed details
 

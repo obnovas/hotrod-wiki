@@ -88,7 +88,7 @@ The 35th show, in March 2024, took more than 3,250 cars and trucks built before 
 
 Thirty families started it to give the money away, and they still do. The prize is still a picture on next year's shirt.[^sch15][^ch19]
 
-*See also:* [NSRA and the early Nationals](nsra-early-nationals.md), the street rod revival the show grew out of; [the Daytona Turkey Run](daytona-turkey-run-sarjeant.md), another Southern club show that outgrew its first lot; [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md), a Gulf Coast week of old cars; [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md), a South Carolina strip built for charity, by its own account; [the Syracuse Nationals](syracuse-nationals-oconnor.md), a show two local rodders started on their own.
+*See also:* [NSRA and the early Nationals](nsra-early-nationals.md), the street rod revival the show grew out of; [the Daytona Turkey Run](daytona-turkey-run-sarjeant.md), another Southern club show that outgrew its first lot; [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md), a Gulf Coast week of old cars; [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md), a South Carolina strip built for charity, by its own account; [the Syracuse Nationals](syracuse-nationals-oconnor.md), a show two local rodders started on their own; [Shades of the Past](shades-of-the-past-pigeon-forge-alloway.md), a Tennessee club show that gave away a car or a big prize every year.
 
 ## Open questions & disputed details
 

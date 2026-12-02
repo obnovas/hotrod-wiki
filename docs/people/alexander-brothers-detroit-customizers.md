@@ -92,7 +92,7 @@ The Schoolcraft shop was marked for the freeway too. Larry went to Ford in 1968 
 
 Larry died on August 25, 2010, at 79.[^aw10] Mike came back to the Autorama one more time: at 76, in 2012, his Vision 33 roadster, drawn by Chip Foose and built with his son, was one of the Ridler's Great Eight. He lived on Grosse Ile, and he died on July 18, 2014, at 80.[^hag19][^obit14] The Autorama still gives the A. Brothers Award, which the brothers set up, for work that is "clean and neat."[^hag19] When Wren went looking for the shops where the Deora and the Silver Sapphire were built, he found the addresses. "FYI, they're just roads," he wrote.[^awshops] The cars survived. The shops became freeway.
 
-*See also:* [Bill Hines](bill-hines-leadslinger-hydraulics.md), the brothers' friend and teacher of candy paint; [the show circuit](../media/show-circuit.md), including the Detroit Autorama; [KKOA and the lead sled revival](../customs/kkoa-lead-sled-revival.md), which honored them; [Trend books, model kits and Roth](../media/trend-books-kits-roth.md), where they joined AMT's customizing team.
+*See also:* [Bill Hines](bill-hines-leadslinger-hydraulics.md), the brothers' friend and teacher of candy paint; [the show circuit](../media/show-circuit.md), including the Detroit Autorama; [KKOA and the lead sled revival](../customs/kkoa-lead-sled-revival.md), which honored them; [Trend books, model kits and Roth](../media/trend-books-kits-roth.md), where they joined AMT's customizing team; [Dick Dean](dick-dean-wyandotte-ghost-builder.md), who did contract work for them, by his son's account.
 
 ## Open questions & disputed details
 

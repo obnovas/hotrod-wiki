@@ -2634,3 +2634,47 @@ highlights:
     added: '2026-12-01'
     eras: [1960s]
     regions: ['Huntington Park, Calif.']
+
+  - id: edgewater-trash-can-tree
+    headline: A starting tree on a trash can
+    teaser: 'One racer remembers the first Christmas tree he ever saw, at Edgewater near Cincinnati in the
+      early 1960s: two or three lights on a trash can, and a sweep-hand clock on the tower.'
+    link: drag-racing/edgewater-sports-park-cleves-weinle.md
+    evidence: It sat on a trash can, he wrote, with two or three lights, and the tower had a sweep-hand
+      clock.
+    source_type: Forum post
+    confidence: Medium
+    flag: single-source
+    grassroots: true
+    added: '2026-12-02'
+    eras: [1960s]
+    regions: [Midwest]
+
+  - id: englishtown-winston-sign-junior-dragster
+    headline: A junior dragster from a Winston sign
+    teaser: 'In 1991 Vinny Napp built his son a little dragster at Englishtown: a conduit frame, an old
+      Winston sign for a body and a 5-horsepower Briggs. His family calls it the start of the Junior Dragster.'
+    link: drag-racing/raceway-park-englishtown-napp-family.md
+    evidence: The frame was electrical conduit, the body was an old Winston sign, and the engine was a 5-horsepower
+      Briggs
+    source_type: Family account
+    confidence: Medium
+    flag: single-source
+    grassroots: true
+    added: '2026-12-02'
+    eras: [1990s]
+    regions: [Northeast]
+
+  - id: shades-handful-of-bills
+    headline: A handful of bills for the kid who drew the ticket
+    teaser: At the 2011 Shades of the Past show in Pigeon Forge, Steve Braden won $22,905 in the fifty-fifty
+      drawing and handed a handful of it to the child who had pulled his ticket.
+    link: street-rodding/shades-of-the-past-pigeon-forge-alloway.md
+    evidence: won $22,905 in the fifty-fifty drawing
+    source_type: Trade press
+    confidence: Medium
+    flag: none
+    grassroots: false
+    added: '2026-12-02'
+    eras: [2010s]
+    regions: [South]

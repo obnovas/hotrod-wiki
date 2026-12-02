@@ -82,7 +82,7 @@ Racing chassis work at Logghe Stamping was discontinued in 1975.[^mms] The stamp
 Their father forbade them to drive diggers. They kept building, and the Fraser shop built the flip-top Funny Cars.
 
 
-*See also:* [Eddie Schartman](../people/eddie-schartman.md), [Fran Hernandez](../people/fran-hernandez.md), [Al Bergler](../people/al-bergler.md), [Detroit Dragway & Cordova](../drag-racing/detroit-cordova.md), [Malcolm Durham](../people/malcolm-durham.md) (later Logghe Camaro), [Gene Snow](../people/gene-snow.md) (Logghe-chassis Charger *Rambunctious*, 118-in. wheelbase, per *Hot Rod* June 1969).
+*See also:* [Eddie Schartman](../people/eddie-schartman.md), [Fran Hernandez](../people/fran-hernandez.md), [Al Bergler](../people/al-bergler.md), [Detroit Dragway & Cordova](../drag-racing/detroit-cordova.md), [Malcolm Durham](../people/malcolm-durham.md) (later Logghe Camaro), [Gene Snow](../people/gene-snow.md) (Logghe-chassis Charger *Rambunctious*, 118-in. wheelbase, per *Hot Rod* June 1969); [Bristol's Thunder Valley](../drag-racing/bristol-dragway-thunder-valley-ihra.md), where the Logghe car won the first Springnationals, 1965.
 
 ## Open questions & disputed details
 
