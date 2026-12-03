@@ -2695,11 +2695,11 @@ highlights:
     regions: [West]
 
   - id: mason-dixon-yardstick
-    headline: Dyno Don measured the strip with a yardstick
+    headline: One man remembered Dyno Don measuring the strip
     teaser: 'Racers said Mason-Dixon Dragway was fast because it was short. When an oil-down stopped the racing,
       one man remembered, Dyno Don Nicholson measured it with a yardstick for the crowd.'
     link: drag-racing/mason-dixon-dragway-boonsboro-wachter.md
-    evidence: Nicholson measured the strip with a yardstick for the crowd.
+    evidence: one man remembered Nicholson measuring the strip with a yardstick for the crowd.
     source_type: [Forum post]
     confidence: Medium
     flag: single-source
@@ -2709,11 +2709,12 @@ highlights:
     regions: [Northeast]
 
   - id: sumerduck-judge-street-racer
-    headline: A judge sent a teenage street racer to the strip
-    teaser: 'Caught drag racing his 1974 Maverick on the streets of Fredericksburg at sixteen, Richard Storm heard
-      a judge say there were safer, legal ways to race. He started at Sumerduck Dragway and never stopped.'
+    headline: A racer says a judge sent him to the strip
+    teaser: 'By his own account, Richard Storm was sixteen when he got caught drag racing his 1974 Maverick on
+      the streets of Fredericksburg, and a judge told him there were safer, legal ways to race. He started at
+      Sumerduck Dragway and never stopped.'
     link: drag-racing/sumerduck-dragway-fauquier-curtis.md
-    evidence: He started racing at Sumerduck and never stopped.
+    evidence: Storm said of the judge. He started racing at Sumerduck and never stopped.
     source_type: [Local news]
     confidence: Medium
     flag: single-source

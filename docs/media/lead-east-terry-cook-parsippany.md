@@ -51,7 +51,7 @@ related:
 - street-rodding/syracuse-nationals-oconnor.md
 - media/hot-august-nights-reno-1986.md
 canonical_for: []
-location: 'The Parsippany Hilton, Parsippany, N.J., Labor Day weekend; the first one at the Flemington Fairgrounds (1983)[^krle][^hr95][^mp18]'
+location: 'The Parsippany Hilton, Parsippany, N.J., Labor Day weekend; the first one, by Cook''s account, at the Flemington Fairgrounds (1983) [◐](#q-2)[^krle]'
 peak: 'The 1980s and 1990s, when it was billed as "The World''s Biggest 50s Party"[^cc25][^hr95]'
 status: 'Still held each Labor Day weekend in Parsippany under new owners; Cook stepped away in 2018 or 2019 ⚠[^njm24][^mp18]'
 ---
