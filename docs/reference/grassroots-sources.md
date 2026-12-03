@@ -799,7 +799,7 @@ These hold the period coverage we most want, and none was readable by our fetche
 ### Round 58 status
 | Archive | Round 58 status |
 |---|---|
-| *The Herald-Mail* (Hagerstown), 2015 and 2016 | Returned 402 to our fetchers; read only through a search index's copy and paraphrased. |
+| *The Herald-Mail* (Hagerstown), 2015 and 2016 | Live site returns 402; read through Internet Archive copies from May 18 and August 12, 2022. |
 | *Pharos-Tribune* (Logansport), August 9, 2023 | Read to the subscription line only. |
 | nj.com (Lead East coverage) | Returned 403; not used. |
 | Kustomrama, Hemmings, Fiberglass Freaks | Refused one fetcher (403) but read through another. |

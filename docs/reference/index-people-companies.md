@@ -221,7 +221,7 @@
 | Coterel, David | Local businessman who bought Kil-Kare, 2011 | [Kil-Kare](../drag-racing/kil-kare-dragway-xenia.md) |
 | Cotton, Kelly | Robert Kiernan's daughter; rode along when the *Bullitt* Mustang sold, 2020 | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | Cox, Gary | Manager of Kingdon in its last years as a drag strip | [Kingdon](../drag-racing/kingdon-drag-strip-lodi.md) |
-| Craig, Jim | Great Meadows, N.J.; Lead East coordinator for its new owners, 2018 | [Lead East](../media/lead-east-terry-cook-parsippany.md) |
+| Craig, Jim | Great Meadows, N.J.; Lead East coordinator for its new owners, 2018 or 2019 ⚠ | [Lead East](../media/lead-east-terry-cook-parsippany.md) |
 | Cress, Bob | Event director of the Lodi rod run, 1979, on that same list; no director is named for 1978 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Costa, John | Rod Knockers member, Johnston, R.I., 1956 | [Charlestown](../drag-racing/charlestown-dragway-rhode-island.md) |
 | Costianes, Bill | Phoenix International Raceway drag racing director, 1963 | [Phoenix's West Side](../drag-racing/phoenix-west-side-karbs-litchfield-road.md) |

@@ -1,6 +1,6 @@
 ---
 title: 'Sumerduck Dragway, a Paved Stretch in a Field (Fauquier County, Va., 1958 or 1959– )'
-summary: 'Sumerduck Dragway was a bare strip of pavement in a Virginia field when car dealer Roger Curtis bought it in 1963, and his family ran it for about 40 years. It stayed a small community track: a judge once sent a teenage street racer there, and a diner owner who washed dishes to buy his first fast car now runs it with a partner.'
+summary: 'Sumerduck Dragway was a bare strip of pavement in a Virginia field when car dealer Roger Curtis bought it in 1963, and his family ran it for about 40 years. It stayed a small community track: a racer who says a judge sent him there, and a diner owner who washed dishes to buy his first fast car now runs it with a partner.'
 department: drag-racing
 era: 1960s
 eras:
@@ -64,7 +64,7 @@ status: 'Running Saturday races from March to October in 2022, owned by Curtis S
 ---
 # Sumerduck Dragway, a Paved Stretch in a Field (Fauquier County, Va., 1958 or 1959– )
 
-*No guardrails, no lights and no timing system in 1963; a car dealer who also flew airplanes and farmed; a judge's advice to a sixteen-year-old in a Maverick; and a diner owner who still remembers the dishes*
+*No guardrails, no lights and no timing system in 1963; a car dealer who also flew airplanes and farmed; a judge's advice, in one racer's account, to a sixteen-year-old in a Maverick; and a diner owner who still remembers the dishes*
 
 !!! abstract "Article record"
     **Confidence:** Medium (the outline comes from a county news site, the first owner's obituary and a racer's own account; the founding year and the latest sale year are each told two ways) · **Source types:** <span class="hr-badge">Grassroots</span> FauquierNow (2022); Roger Curtis's obituary in the *Culpeper Star-Exponent* (2006); a racer's account in *Cooperative Living*, the Virginia electric co-ops' magazine (2022); a promoter's 2011 post on the Drag Racing News Daily blog · **Last verified:** 2026-12-03 (Round 58) · **Open issues:** ⚠ 1958 or 1959; ? sold in 2019 or 2020; ◐ the judge · [How we rate this](../reference/source-standards.md)
@@ -80,7 +80,7 @@ Sumerduck is a small Virginia strip that never tried to be big. It began as a st
 
 It was built in 1959, FauquierNow wrote; a promoter wrote in 2011 that it was founded in 1958.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^fn22][^dl11] When Roger Curtis bought it in 1963, it was "just a big empty field with a long paved track running through the middle." There were no guardrails, no lights and no timing system.[^fn22] Curtis, born in New York City in 1936, lived in Culpeper and Sumerduck. He had owned Culpeper Chrysler Plymouth, he belonged to both the NHRA and the IHRA, and he liked flying airplanes, drag racing and farming his place, Pine View, in Sumerduck.[^obit06] He made changes to the track and ran it for about forty years, then turned it over to his daughter Joy and her husband, Mike Anderson.[^fn22][^obit06] In 2011 a promoter called it the second-longest continually operating track in the region, in continuous operation since 1963.[^dl11] Curtis died October 20, 2006, at 70.[^obit06]
 
-## Where a judge sent a street racer
+## Where one racer says a judge sent him
 
 Richard Storm was sixteen when he got caught drag racing his 1974 Ford Maverick on the streets of Fredericksburg. "He told me that if I was going to continue racing, there were better, safer — and legal — ways to do it," Storm said of the judge. He started racing at Sumerduck and never stopped. Nearly fifty years later he was the safety director at Dominion Raceway in Thornburg.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^col22]
 
