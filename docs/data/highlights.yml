@@ -2678,3 +2678,46 @@ highlights:
     added: '2026-12-02'
     eras: [2010s]
     regions: [South]
+
+  - id: x54-cardboard-fenders
+    headline: Fenders formed over his father's cardboard
+    teaser: 'In Long Beach in 1955, Jim Logue formed fiberglass fenders for his wrecked 1954 Ford over cardboard
+      from his father''s upholstery shop. Before the Army took him, he gave it 40 coats of lacquer and finished it with cornstarch.'
+    link: customs/fabulous-x54-jim-logue-long-beach.md
+    evidence: He made fiberglass fenders by forming them over thick gray cardboard, and the cardboard came from
+      his father's upholstery shop.
+    source_type: [Oral history]
+    confidence: Low
+    flag: single-source
+    grassroots: true
+    added: '2026-12-03'
+    eras: [1950s]
+    regions: [West]
+
+  - id: mason-dixon-yardstick
+    headline: Dyno Don measured the strip with a yardstick
+    teaser: 'Racers said Mason-Dixon Dragway was fast because it was short. When an oil-down stopped the racing,
+      one man remembered, Dyno Don Nicholson measured it with a yardstick for the crowd.'
+    link: drag-racing/mason-dixon-dragway-boonsboro-wachter.md
+    evidence: Nicholson measured the strip with a yardstick for the crowd.
+    source_type: [Forum post]
+    confidence: Medium
+    flag: single-source
+    grassroots: true
+    added: '2026-12-03'
+    eras: [1960s]
+    regions: [Northeast]
+
+  - id: sumerduck-judge-street-racer
+    headline: A judge sent a teenage street racer to the strip
+    teaser: 'Caught drag racing his 1974 Maverick on the streets of Fredericksburg at sixteen, Richard Storm heard
+      a judge say there were safer, legal ways to race. He started at Sumerduck Dragway and never stopped.'
+    link: drag-racing/sumerduck-dragway-fauquier-curtis.md
+    evidence: He started racing at Sumerduck and never stopped.
+    source_type: [Local news]
+    confidence: Medium
+    flag: single-source
+    grassroots: true
+    added: '2026-12-03'
+    eras: [1970s]
+    regions: [South]

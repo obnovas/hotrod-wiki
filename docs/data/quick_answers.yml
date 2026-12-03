@@ -1266,6 +1266,24 @@ themes:
         link: drag-racing/raceway-park-englishtown-napp-family.md
         also: [drag-racing/linden-njta-new-jersey-short-strips.md, drag-racing/island-dragway-great-meadows.md]
         flag: drag-racing/raceway-park-englishtown-napp-family.md#q-2
+      - id: mason-dixon-yardstick
+        q: Who keeps the early history of Mason-Dixon Dragway in Maryland?
+        a: >-
+          Mostly its racers and their children, in a forum thread of old photographs that ran from 2008 to 2021; one man
+          remembered Dyno Don Nicholson measuring the strip with a yardstick for the crowd. It was built in 1959
+          or 1961 ⚠ (see Open questions), and Elmer and Cathy Wachter ran it as a family place from 1988.
+        link: drag-racing/mason-dixon-dragway-boonsboro-wachter.md
+        also: [drag-racing/cecil-county-drag-o-way-rising-sun.md, people/malcolm-durham.md]
+        flag: drag-racing/mason-dixon-dragway-boonsboro-wachter.md#q-1
+      - id: sumerduck-field-strip
+        q: What was Sumerduck Dragway in Virginia like when Roger Curtis bought it?
+        a: >-
+          In 1963 it was "just a big empty field with a long paved track running through the middle," with no
+          guardrails, lights or timing. The Culpeper car dealer and his family ran it for about forty years; it was built
+          in 1958 or 1959 ⚠ (see Open questions).
+        link: drag-racing/sumerduck-dragway-fauquier-curtis.md
+        also: [drag-racing/washington-suburbs-drag-strip-debate.md, drag-racing/roanoke-drag-strip-southwest-virginia.md]
+        flag: drag-racing/sumerduck-dragway-fauquier-curtis.md#q-1
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1949,6 +1967,15 @@ themes:
           the last few years of his life.
         link: people/gene-winfield-modesto-fade-mojave.md
         also: [people/joe-bailon-candy-apple.md, drag-racing/modesto-century-toppers.md]
+      - id: x54-four-corners
+        q: Which early custom could raise and lower all four corners?
+        a: >-
+          Jim Logue's Fabulous X54, a 1954 Ford he fitted in Long Beach with war-surplus aircraft hydraulics from 1957; his
+          father showed it at Oakland in 1959 while he was in the Army. Whether it or Ron Aguirre's X-Sonic came first is
+          disputed ⚠ (see Open questions).
+        link: customs/fabulous-x54-jim-logue-long-beach.md
+        also: [customs/x-sonic-ron-aguirre-rialto.md, people/bill-hines-leadslinger-hydraulics.md]
+        flag: customs/fabulous-x54-jim-logue-long-beach.md#q-1
   - id: media-and-shows
     title: Media and shows
     questions:
@@ -2251,6 +2278,24 @@ themes:
           charities, until the last Hot Rod Roundup in 2022.
         link: street-rodding/shades-of-the-past-pigeon-forge-alloway.md
         also: [street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md, people/boyd-coddington-rupert-billet-wheels.md]
+      - id: batmobile-copies
+        q: How many Batmobiles were there in the 1960s?
+        a: >-
+          One TV car, which Barris built from the Lincoln Futura, plus fiberglass copies cast from its mold for touring:
+          three by the restorer of one, five by Ford historians ⚠ (see Open questions). One, the No. 4, was built for the
+          drag strips, and a Logansport, Ind., shop now builds licensed replicas.
+        link: media/batmobile-barris-fiberglass-freaks-logansport.md
+        also: [people/dick-dean-wyandotte-ghost-builder.md, media/show-circuit.md]
+        flag: media/batmobile-barris-fiberglass-freaks-logansport.md#q-2
+      - id: lead-east-party
+        q: What is Lead East?
+        a: >-
+          A '50s party around old cars that Terry Cook, a former Island Dragway flagman and *Hot Rod* editor, started in
+          New Jersey in 1983, with doo-wop, a teeter-totter and a flamethrower contest; it settled at the Parsippany
+          Hilton on Labor Day weekend and has new owners now ⚠ (see Open questions).
+        link: media/lead-east-terry-cook-parsippany.md
+        also: [drag-racing/island-dragway-great-meadows.md, media/hot-august-nights-reno-1986.md]
+        flag: media/lead-east-terry-cook-parsippany.md#q-1
   - id: how-we-know
     title: Sources and how we know
     questions:

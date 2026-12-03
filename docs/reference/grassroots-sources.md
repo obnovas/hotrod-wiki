@@ -789,5 +789,23 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 58 additions
+- A builder's own telling: Jim Logue's interviews with Sondre Kvipt (2017–2019), as published on Kustomrama, with the car's current owner's 2019 comments → [The Fabulous X54](../customs/fabulous-x54-jim-logue-long-beach.md).
+- An attendee's memoir and a county weekly: Stephen Pellegrino's Curbside Classic memoir of fifteen years at Lead East (2025) and *My Paper Online* of Morris County (2018) → [Lead East](../media/lead-east-terry-cook-parsippany.md).
+- A forum thread kept by racers and their children: "Old Drag pics from Mason Dixon Dragway Maryland" on the H.A.M.B. (2008–2021); with the *Cumberland Times-News* (2006), the track's own tribute and Cathy Wachter's funeral-home obituary (2025) → [Mason-Dixon Dragway](../drag-racing/mason-dixon-dragway-boonsboro-wachter.md).
+- A county news site, a first owner's obituary and a racer's own story: FauquierNow (2022), the *Culpeper Star-Exponent* obituary of Roger Curtis (2006) on Legacy.com, and *Cooperative Living*, the Virginia co-ops' magazine (2022) → [Sumerduck Dragway](../drag-racing/sumerduck-dragway-fauquier-curtis.md).
+- The Batmobile page rests on Ford historians, a television station, the patent and the replica builder's own pages, with the *Pharos-Tribune* of Logansport (2023) and a St. Clair County history site as its local sources; it carries no Grassroots badge → [The Batmobile's Copies](../media/batmobile-barris-fiberglass-freaks-logansport.md).
+
+### Round 58 status
+| Archive | Round 58 status |
+|---|---|
+| *The Herald-Mail* (Hagerstown), 2015 and 2016 | Returned 402 to our fetchers; read only through a search index's copy and paraphrased. |
+| *Pharos-Tribune* (Logansport), August 9, 2023 | Read to the subscription line only. |
+| nj.com (Lead East coverage) | Returned 403; not used. |
+| Kustomrama, Hemmings, Fiberglass Freaks | Refused one fetcher (403) but read through another. |
+| *Culpeper Star-Exponent* and *The Fauquier Democrat*, 1958–63 | Not searched yet; Sumerduck's founding year stays ⚠. |
+| Patents | One added: George Barris's Batmobile design patent, D205,998 (1966). |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).
