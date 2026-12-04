@@ -106,7 +106,7 @@ He traveled to do it. In September 2018, at a show in Lahti, Finland, he was cho
 
 Modesto kept him close. He was in the first class of the Legends of the Cruise Walk of Fame, sidewalk plaques at and near Tenth Street Plaza, in 2014, joined the Modesto High Hall of Fame in 2019, cut the top off a hot rod at a Graffiti Summer event in 2015, and took part in the *American Graffiti* parade in 2022.[^mb25] He died March 4, 2025, at 97.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^mb25] "He was fun, interesting, inspiring and he changed forever what car customs were to become," said Chris Murphy of the Graffiti USA Museum.[^mb25] The boy from the hamburger stand learned to make two candies meet, and spent the rest of his life showing other people how.
 
-*See also:* [the Century Toppers](../drag-racing/modesto-century-toppers.md), the club that met in his coop; [Modesto's cruise](../places/modesto.md); [Joe Bailon](joe-bailon-candy-apple.md), who made the first Candy Apple Red; [Larry Watson](larry-watson-bellflower-paint.md), another painter known for fades; [Boyd Coddington](boyd-coddington-rupert-billet-wheels.md), where Chip Foose went to work.
+*See also:* [the Century Toppers](../drag-racing/modesto-century-toppers.md), the club that met in his coop; [Modesto's cruise](../places/modesto.md); [Joe Bailon](joe-bailon-candy-apple.md), who made the first Candy Apple Red; [Larry Watson](larry-watson-bellflower-paint.md), another painter known for fades; [Boyd Coddington](boyd-coddington-rupert-billet-wheels.md), where Chip Foose went to work; [Rod Powell](rod-powell-salinas-flames.md), who found what was left of the Jade Idol.
 
 ## Open questions & disputed details
 

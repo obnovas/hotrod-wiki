@@ -91,7 +91,7 @@ The state had said no. The kids went anyway. In December 1960 the Chapel Hill hi
 
 An airman and a stock car man had asked for a supervised strip. A judge had called it a practice murder place, and the state had said no. On a Sunday in 1960 the Chapel Hill kids were at Easy Street.
 
-*See also:* [Farmington Dragway](farmington-dragway-becky-white.md), the Davie County strip of 1963, and the woman who wrote its race stories.
+*See also:* [Farmington Dragway](farmington-dragway-becky-white.md), the Davie County strip of 1963, and the woman who wrote its race stories. [The Dunn-Benson Dragstrip](dunn-benson-broadslab-dragstrip-parker.md), where by the founder's widow's account a tin can started the races.
 
 ## Open questions & disputed details
 

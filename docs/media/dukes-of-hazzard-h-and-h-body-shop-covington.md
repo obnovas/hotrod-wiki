@@ -103,7 +103,7 @@ Lee 1 turned up too, in a Metro Atlanta junkyard. Travis Bell and a partner foun
 
 In California the show went on to use hundreds of General Lees.[^hist][^scc20] The first ones were rebuilt overnight by three men in Norcross. "It's unbelievable that an orange car can be as popular as it is," Kelley said.[^brb07]
 
-*See also:* [Ghost Cars With No VIN](smokey-and-the-bandit-jonesboro-mcdonough.md), *Smokey and the Bandit*'s Norcross race shop, 1976; [Eleanor](eleanor-halicki-gone-in-60-seconds.md), another movie car built and rebuilt; [Yellow River Drag Strip](../drag-racing/yellow-river-covington.md), Covington's drag strip, 1959–69.
+*See also:* [Ghost Cars With No VIN](smokey-and-the-bandit-jonesboro-mcdonough.md), *Smokey and the Bandit*'s Norcross race shop, 1976; [Eleanor](eleanor-halicki-gone-in-60-seconds.md), another movie car built and rebuilt; [Yellow River Drag Strip](../drag-racing/yellow-river-covington.md), Covington's drag strip, 1959–69; [Ford's Starsky & Hutch Gran Torinos](starsky-hutch-gran-torino-chicago-assembly.md), the TV car Ford built for its dealers in 1976.
 
 ## Open questions & disputed details
 

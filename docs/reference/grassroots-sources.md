@@ -807,5 +807,23 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | One added: George Barris's Batmobile design patent, D205,998 (1966). |
 | Images | None this round. |
 
+### Round 59 additions
+- A widow's front-porch memories and her funeral-home obituary: Vendaria Parker's account to Van Abernethy (*Drag Illustrated*, 2025) and the Rose & Graham obituary (2010) on a family genealogy page, with *The News & Observer* (2016) and *JoCo Report* (2025) → [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md).
+- A hometown memoir site and the town paper's look back: Michael Lewis Moore's *Tommy's Drive-In, Odessa, Texas* pages, with Ken Brodnax's *Odessa American* feature (2009) reprinted there, and NewsWest9 (2023) → [Odessa and Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md).
+- A Ford club's newsletter: the *Fairlaner* of the Fairlane Club of America (January–February and November–December 1996), with a Chicago Assembly paint mixer's own account, as posted and reconstructed by owners → [Starsky & Hutch Torinos](../media/starsky-hutch-gran-torino-chicago-assembly.md).
+- A painter's own written answers: Rod Powell's replies to Ryan Cochran, printed "almost entirely unedited" in The Jalopy Journal (2008) → [Rod Powell](../people/rod-powell-salinas-flames.md).
+- The Cushenbery page rests on a model kit's biography, Kustomrama, Wikipedia and *Hemmings*, with a Bakersfield College student paper's interview of Red Harden (2012) as its local source; it carries no Grassroots badge → [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md).
+
+### Round 59 status
+| Archive | Round 59 status |
+|---|---|
+| Drag Strip List, Texas page (F–O) | Renders in the browser only; read as a search excerpt, so the 1966 filing stays ◐. |
+| jacobfordphotography.com (Odessa Raceway Park) | Returned 404 to one fetcher and nothing to another; not used. |
+| autoevolution | Timed out for one fetcher; read through another. |
+| *The Daily Record* (Dunn) and *Johnstonian-Sun* (Benson), 1957–61 | Not searched yet; the opening year stays ⚠. |
+| *Odessa American*, 1957–66 | Not searched yet; the Quarter Masters and Quarter Horses stay an open question. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

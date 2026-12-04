@@ -17,6 +17,7 @@
 places:
   'Aberdeen, Maryland': {lat: 39.5164, lon: -76.1745, precision: town, source: 'Census Gazetteer 2024: Aberdeen city'}
   'Aberdeen, South Dakota': {lat: 45.4647, lon: -98.4681, precision: town, source: 'Census Gazetteer 2024: Aberdeen city'}
+  'Abilene, Texas': {lat: 32.4545, lon: -99.7381, precision: town, source: 'Census Gazetteer 2024: Abilene city'}
   'Abingdon, Virginia': {lat: 36.7067, lon: -81.9716, precision: town, source: 'Census Gazetteer 2024: Abingdon town'}
   'Abington, Pennsylvania': {lat: 40.1136, lon: -75.1142, precision: town, source: 'Census Gazetteer 2024: Abington township'}
   'Acampo, California': {lat: 38.1735, lon: -121.2799, precision: town, source: 'Census Gazetteer 2024: Acampo CDP'}
@@ -86,6 +87,7 @@ places:
   'Beltsville, Maryland': {lat: 39.0399, lon: -76.9204, precision: town, source: 'Census Gazetteer 2024: Beltsville CDP'}
   'Belvidere, New Jersey': {lat: 40.8298, lon: -75.0733, precision: town, source: 'Census Gazetteer 2024: Belvidere town'}
   'Bennettsville, South Carolina': {lat: 34.6282, lon: -79.686, precision: town, source: 'Census Gazetteer 2024: Bennettsville city'}
+  'Benson, North Carolina': {lat: 35.3871, lon: -78.5409, precision: town, source: 'Census Gazetteer 2024: Benson town'}
   'Berkley, Michigan': {lat: 42.4986, lon: -83.1853, precision: town, source: 'Census Gazetteer 2024: Berkley city'}
   'Bethany, Oklahoma': {lat: 35.5072, lon: -97.6417, precision: town, source: 'Census Gazetteer 2024: Bethany city'}
   'Bethesda, Maryland': {lat: 38.9873, lon: -77.1186, precision: town, source: 'Census Gazetteer 2024: Bethesda CDP'}
@@ -276,6 +278,7 @@ places:
   'Eau Claire, Wisconsin': {lat: 44.8183, lon: -91.4948, precision: town, source: 'Census Gazetteer 2024: Eau Claire city'}
   'Ecorse, Michigan': {lat: 42.2496, lon: -83.1404, precision: town, source: 'Census Gazetteer 2024: Ecorse city'}
   'Eddyville, Iowa': {lat: 41.1593, lon: -92.6303, precision: town, source: 'Census Gazetteer 2024: Eddyville city'}
+  'El Cajon, California': {lat: 32.8017, lon: -116.9605, precision: town, source: 'Census Gazetteer 2024: El Cajon city'}
   'El Paso, Texas': {lat: 31.8478, lon: -106.4311, precision: town, source: 'Census Gazetteer 2024: El Paso city'}
   'Elgin, South Carolina': {lat: 34.1702, lon: -80.7931, precision: town, source: 'Census Gazetteer 2024: Elgin town'}
   'Elizabeth City, North Carolina': {lat: 36.2942, lon: -76.2382, precision: town, source: 'Census Gazetteer 2024: Elizabeth City city'}
@@ -405,6 +408,7 @@ places:
   'Hixson, Tennessee': {lat: 35.1406, lon: -85.2327, precision: town, source: 'USGS GNIS: Hixson (Populated Place, Hamilton County, GNIS 1306579)'}
   'Hobart, Indiana': {lat: 41.5135, lon: -87.2764, precision: town, source: 'Census Gazetteer 2024: Hobart city'}
   'Hobbs, New Mexico': {lat: 32.7291, lon: -103.1606, precision: town, source: 'Census Gazetteer 2024: Hobbs city'}
+  'Hollister, California': {lat: 36.8556, lon: -121.3986, precision: town, source: 'Census Gazetteer 2024: Hollister city'}
   'Hollywood, California': {lat: 34.0983, lon: -118.3267, precision: town, source: 'USGS GNIS: Hollywood (Populated Place, Los Angeles County, GNIS 1660757)'}
   'Hondo, Texas': {lat: 29.3542, lon: -99.1618, precision: town, source: 'Census Gazetteer 2024: Hondo city'}
   'Honolulu, Hawaii': {lat: 21.3243, lon: -157.8476, precision: town, source: 'Census Gazetteer 2024: Urban Honolulu CDP'}
@@ -447,6 +451,7 @@ places:
   'Kearney, Nebraska': {lat: 40.7017, lon: -99.0823, precision: town, source: 'Census Gazetteer 2024: Kearney city'}
   'Kenai, Alaska': {lat: 60.5622, lon: -151.2081, precision: town, source: 'Census Gazetteer 2024: Kenai city'}
   'Kent, Washington': {lat: 47.388, lon: -122.2127, precision: town, source: 'Census Gazetteer 2024: Kent city'}
+  'Kermit, Texas': {lat: 31.8539, lon: -103.0924, precision: town, source: 'Census Gazetteer 2024: Kermit city'}
   'Kernersville, North Carolina': {lat: 36.1062, lon: -80.0819, precision: town, source: 'Census Gazetteer 2024: Kernersville town'}
   'Kerrville, Texas': {lat: 30.0383, lon: -99.1311, precision: town, source: 'Census Gazetteer 2024: Kerrville city'}
   'Kettlersville, Ohio': {lat: 40.4353, lon: -84.2549, precision: town, source: 'Census Gazetteer 2024: Kettlersville village'}
@@ -559,6 +564,7 @@ places:
   'Mojave, California': {lat: 35.015, lon: -118.1902, precision: town, source: 'Census Gazetteer 2024: Mojave CDP'}
   'Moline, Illinois': {lat: 41.4823, lon: -90.4934, precision: town, source: 'Census Gazetteer 2024: Moline city'}
   'Monroe, Louisiana': {lat: 32.519, lon: -92.0772, precision: town, source: 'Census Gazetteer 2024: Monroe city'}
+  'Monterey, California': {lat: 36.6012, lon: -121.8831, precision: town, source: 'Census Gazetteer 2024: Monterey city'}
   'Montgomery, Alabama': {lat: 32.3485, lon: -86.2673, precision: town, source: 'Census Gazetteer 2024: Montgomery city'}
   'Montgomery, Illinois': {lat: 41.721, lon: -88.3581, precision: town, source: 'Census Gazetteer 2024: Montgomery village'}
   'Montgomery, New York': {lat: 41.5213, lon: -74.2387, precision: town, source: 'Census Gazetteer 2024: Montgomery village'}
@@ -599,6 +605,7 @@ places:
   'Norcross, Georgia': {lat: 33.9374, lon: -84.2056, precision: town, source: 'Census Gazetteer 2024: Norcross city'}
   'Norridgewock, Maine': {lat: 44.7228, lon: -69.7631, precision: town, source: 'Census Gazetteer 2024: Norridgewock CDP'}
   'North East, Maryland': {lat: 39.608, lon: -75.9417, precision: town, source: 'Census Gazetteer 2024: North East town'}
+  'North Hollywood, California': {lat: 34.1722, lon: -118.379, precision: town, source: 'USGS GNIS: North Hollywood (Populated Place, Los Angeles County, GNIS 1661116)'}
   'North Little Rock, Arkansas': {lat: 34.7818, lon: -92.2351, precision: town, source: 'Census Gazetteer 2024: North Little Rock city'}
   'North Richland Hills, Texas': {lat: 32.8606, lon: -97.2191, precision: town, source: 'Census Gazetteer 2024: North Richland Hills city'}
   'North Syracuse, New York': {lat: 43.1339, lon: -76.1304, precision: town, source: 'Census Gazetteer 2024: North Syracuse village'}
@@ -650,6 +657,7 @@ places:
   'Pelion, South Carolina': {lat: 33.7849, lon: -81.2597, precision: town, source: 'Census Gazetteer 2024: Pelion town'}
   'Pennsauken, New Jersey': {lat: 39.9684, lon: -75.0579, precision: town, source: 'Census Gazetteer 2024: Pennsauken township'}
   'Pensacola, Florida': {lat: 30.441, lon: -87.1912, precision: town, source: 'Census Gazetteer 2024: Pensacola city'}
+  'Penwell, Texas': {lat: 31.7399, lon: -102.5915, precision: town, source: 'USGS GNIS: Penwell (Populated Place, Ector County, GNIS 1343836)'}
   'Peoria, Illinois': {lat: 40.7516, lon: -89.6172, precision: town, source: 'Census Gazetteer 2024: Peoria city'}
   'Perry, Georgia': {lat: 32.4737, lon: -83.7278, precision: town, source: 'Census Gazetteer 2024: Perry city'}
   'Perryville, Arizona': {lat: 33.4356, lon: -112.4613, precision: town, source: 'USGS GNIS: Perryville (Populated Place, Maricopa County, GNIS 9336)'}
@@ -724,13 +732,16 @@ places:
   'Salem, Ohio': {lat: 40.9046, lon: -80.8489, precision: town, source: 'Census Gazetteer 2024: Salem city'}
   'Salem, Virginia': {lat: 37.2853, lon: -80.0552, precision: town, source: 'Census Gazetteer 2024: Salem city'}
   'Salina, Kansas': {lat: 38.8131, lon: -97.6145, precision: town, source: 'Census Gazetteer 2024: Salina city'}
+  'Salinas, California': {lat: 36.6902, lon: -121.6338, precision: town, source: 'Census Gazetteer 2024: Salinas city'}
   'Salisbury, Maryland': {lat: 38.3753, lon: -75.5859, precision: town, source: 'Census Gazetteer 2024: Salisbury city'}
   'Salisbury, North Carolina': {lat: 35.6662, lon: -80.4926, precision: town, source: 'Census Gazetteer 2024: Salisbury city'}
   'Salt Lake City, Utah': {lat: 40.7769, lon: -111.931, precision: town, source: 'Census Gazetteer 2024: Salt Lake City city'}
+  'San Angelo, Texas': {lat: 31.4411, lon: -100.4505, precision: town, source: 'Census Gazetteer 2024: San Angelo city'}
   'San Antonio, Texas': {lat: 29.4628, lon: -98.5246, precision: town, source: 'Census Gazetteer 2024: San Antonio city'}
   'San Bernardino, California': {lat: 34.1411, lon: -117.2946, precision: town, source: 'Census Gazetteer 2024: San Bernardino city'}
   'San Dimas, California': {lat: 34.108, lon: -117.8085, precision: town, source: 'Census Gazetteer 2024: San Dimas city'}
   'San Fernando, California': {lat: 34.2819, lon: -118.439, precision: town, source: 'Census Gazetteer 2024: San Fernando city'}
+  'San Francisco, California': {lat: 37.775, lon: -122.4194, precision: town, source: 'USGS GNIS: San Francisco (Populated Place, San Francisco County, GNIS 277593); the Census internal point for the city and county falls offshore'}
   'San Jacinto, California': {lat: 33.7989, lon: -116.9959, precision: town, source: 'Census Gazetteer 2024: San Jacinto city'}
   'San Jose, California': {lat: 37.296, lon: -121.8146, precision: town, source: 'Census Gazetteer 2024: San Jose city'}
   'San Leandro, California': {lat: 37.7034, lon: -122.163, precision: town, source: 'Census Gazetteer 2024: San Leandro city'}
@@ -754,6 +765,8 @@ places:
   'Scottsdale, Arizona': {lat: 33.6843, lon: -111.8614, precision: town, source: 'Census Gazetteer 2024: Scottsdale city'}
   'Scranton, South Carolina': {lat: 33.9173, lon: -79.7441, precision: town, source: 'Census Gazetteer 2024: Scranton town'}
   'Scribner, Nebraska': {lat: 41.6652, lon: -96.6653, precision: town, source: 'Census Gazetteer 2024: Scribner city'}
+  'Seaside, California': {lat: 36.6251, lon: -121.8178, precision: town, source: 'Census Gazetteer 2024: Seaside city'}
+  'Sebastopol, California': {lat: 38.4, lon: -122.8276, precision: town, source: 'Census Gazetteer 2024: Sebastopol city'}
   'Sedalia, Missouri': {lat: 38.7052, lon: -93.2358, precision: town, source: 'Census Gazetteer 2024: Sedalia city'}
   'Seffner, Florida': {lat: 28.0016, lon: -82.2741, precision: town, source: 'Census Gazetteer 2024: Seffner CDP'}
   'Shakopee, Minnesota': {lat: 44.7719, lon: -93.4757, precision: town, source: 'Census Gazetteer 2024: Shakopee city'}
@@ -857,6 +870,7 @@ places:
   'Visalia, California': {lat: 36.328, lon: -119.3285, precision: town, source: 'Census Gazetteer 2024: Visalia city'}
   'Volo, Illinois': {lat: 42.3303, lon: -88.1587, precision: town, source: 'Census Gazetteer 2024: Volo village'}
   'Waipahu, Hawaii': {lat: 21.3849, lon: -158.011, precision: town, source: 'Census Gazetteer 2024: Waipahu CDP'}
+  'Wall, Texas': {lat: 31.3741, lon: -100.3076, precision: town, source: 'USGS GNIS: Wall (Populated Place, Tom Green County, GNIS 1370774)'}
   'Walterboro, South Carolina': {lat: 32.9013, lon: -80.6762, precision: town, source: 'Census Gazetteer 2024: Walterboro city'}
   'Ware Shoals, South Carolina': {lat: 34.3878, lon: -82.2433, precision: town, source: 'Census Gazetteer 2024: Ware Shoals town'}
   'Warminster, Pennsylvania': {lat: 40.2027, lon: -75.089, precision: town, source: 'Census Gazetteer 2024: Warminster township'}
@@ -992,6 +1006,7 @@ strips:
   Dover Drag Strip: {place: 'Wingdale, New York'}
   Dragway 42: {place: 'West Salem, Ohio'}
   Duncan Dragway: {place: 'Duncan, Oklahoma'}
+  Dunn-Benson Dragstrip: {place: 'Benson, North Carolina'}
   Easy Street Dragstrip: {place: 'Newton Grove, North Carolina'}
   Eddyville Raceway Park: {place: 'Eddyville, Iowa'}
   Edgewater Sports Park: {place: 'Cleves, Ohio'}
@@ -1120,6 +1135,7 @@ strips:
   Pascoag Race Track: {place: 'Pascoag, Rhode Island'}
   Pecos Valley Dragway: {place: 'Carlsbad, New Mexico'}
   Pel State Dragway: {place: 'Opelousas, Louisiana'}
+  Penwell Knights Raceway: {place: 'Penwell, Texas'}
   Perryville drag strip: {place: 'Perryville, Arizona'}
   Pocatello Drag Strip: {place: 'Pocatello, Idaho'}
   Pocono Drag Lodge: {place: 'Bear Creek, Pennsylvania'}

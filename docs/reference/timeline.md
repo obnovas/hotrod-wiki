@@ -82,6 +82,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1952 ⚠ | The CTA's first meet at the Scappoose airport, the last Sunday in May, about 30 cars (1953–56 in another racer's memory ⚠) | [Scappoose & CTA](../drag-racing/scappoose-aurora-columbia-timing-association.md) |
 | 1952 | Joe Bailon's '41 Chevy, later Miss Elegance, goes to the Oakland National Roadster Show billed as a rivalry with George Barris | [Joe Bailon](../people/joe-bailon-candy-apple.md) |
 | 1952 ⚠ | "Speedy" Bill Smith opens Speedway Motors in 400 square feet at 2232 O Street, Lincoln, Neb., on a $300 loan from Joyce (fiancée or wife ⚠) | [Speedway Motors](../companies/speedway-motors-lincoln.md) |
+| 1952 | Bill Cushenbery opens a small body shop in Wichita at 19 | [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md) |
 | 1953 | First Detroit Autorama (45–50 cars) | [Show Circuit](../media/show-circuit.md) |
 | 1953 | Godman takes up drag racing and writes to Wally Parks | [Ray Godman](../voices/ray-godman.md) |
 | 1953 | Bartel & Lamona start the ATAA (cash purses). Otie Smith begins racing a '32 roadster at Akron | [Bob Bartel](../people/bob-bartel.md), [Akron Fulton](../drag-racing/akron-fulton-airport.md) |
@@ -230,6 +231,9 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1957 ◐ | Alfred Stauffer lets the Friendship Motorcycle Club drag race inside his old oval near Mohnton, Pa., and paves the starting line with concrete | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | 1957 | Gene Winfield's first blended candy paint jobs, on a new Chevy (his memory) | [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md) |
 | 1957 ⚠ | Logue fits war-surplus aircraft hydraulics to all four corners of the Ford (whether it or the X-Sonic came first is disputed ⚠) | [Fabulous X54](../customs/fabulous-x54-jim-logue-long-beach.md), [X-Sonic](../customs/x-sonic-ron-aguirre-rialto.md) |
+| 1957 ⚠ | Dallas Parker opens Broadslab Dragstrip outside Benson, N.C., by a 2013 account (broke ground in 1959 by another ⚠); by his widow's account a dropped tin can starts the races ◐ | [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md) |
+| 1957 | Odessa, Texas: a muffler-shop owner closes for lunch to race a Chevy against a Ford on a quarter mile painted on the highway past the refineries | [Odessa & Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md) |
+| 1957 ⚠ | Cushenbery settles in Seaside, near Monterey, Calif. (1954 by another account ⚠) | [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md) |
 | 1958 | Winslow city council lets the Renegades Drag Club race the municipal airport taxiway (Mar 18); strip's last event 1985 | [Winslow](../drag-racing/winslow-renegades-airport.md) |
 | 1958 | AMT 3-in-1 kits (⚠ SMP claim). Wescott fenders in Hot Rod | [Kits](../media/trend-books-kits-roth.md), [Suppliers](../street-rodding/fiberglass-suppliers.md) |
 | 1958 | Harvey's Broiler opens in Downey and becomes a drive-in cruising hub | [Harvey's Broiler](../places/harveys-broiler-downey.md) |
@@ -341,6 +345,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1961 | Chet Anderson opens Dover Drag Strip, Wingdale, N.Y. (May 14) | [Dover Drag Strip](../drag-racing/dover-drag-strip-wingdale-new-york.md) |
 | 1961 | George Ray pours his Wildcat Hot Rod Drag Strip at Paragould, Ark. (Nov) | [George Ray's Wildcat](../drag-racing/george-rays-wildcat-drag-strip-paragould.md) |
 | 1961 | Manassas Drag Strip, later Huntsville Dragway, opens at Turner Farms, Harvest, Ala. | [Butch Hicks](../people/butch-hicks-huntsville-coachmen-manassas.md) |
+| 1961 | Cushenbery's El Matador debuts at the Oakland Roadster Show (February); Dallas Parker rigs homemade timing at Broadslab | [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md), [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md) |
 | 1962 | Revell's Roth Outlaw kit. Trend Books end and become Spotlite | [Kits & Roth](../media/trend-books-kits-roth.md) |
 | 1962 | The year *American Graffiti* (1973) depicts Modesto cruising | [Modesto](../places/modesto.md) |
 | 1962 | Vanke's Super Duty Pontiac at Knafel Pontiac, Akron | [Arlen Vanke](../people/arlen-vanke.md) |
@@ -390,6 +395,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1963 | Cecil County Drag-O-Way opens on Theodore Road near Rising Sun, Md.: 3,000 spectators, 135 cars (Apr 14) | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
 | 1963 | Lebanon Valley Dragway opens beside the family speedway at West Lebanon, N.Y. (Aug 18); by Howard Commander's account, built because a speed shop down Route 20 might build one first ◐ | [Lebanon Valley](../drag-racing/lebanon-valley-dragway-west-lebanon.md) |
 | 1963 | Culpeper car dealer Roger Curtis buys Sumerduck Dragway, then a paved track through an empty field with no guardrails, lights or timing | [Sumerduck Dragway](../drag-racing/sumerduck-dragway-fauquier-curtis.md) |
+| 1963 | Cushenbery's Silhouette, built with Don Varner, wins at the Oakland Roadster Show | [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md) |
 | 1964 | Al Bergler's Aggravation II wins first Ridler Award, Detroit Autorama | [Al Bergler](../people/al-bergler.md) |
 | 1964–67 ⚠ | Mr. Gasket founded or incorporated | [Mr. Gasket](../companies/mr-gasket.md) |
 | 1964 | Don Gay wins A/Stock at Indy. Altizer-Finders-Kibler "Traveler" B/GS record 9.76/146.57 (Nov, ◐) | [Houston Freeway](../drag-racing/houston-freeway-dragstrip.md), [Ohio Gassers](../places/ohio-gassers.md) |
@@ -462,6 +468,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1966 | Gary Ward buys the '55 Thunderbird in Salina that becomes the fiberglass match racer Tweety Bird | [Salina](../drag-racing/salina-raceway-old-runway-kansas.md) |
 | 1966 | Larry Watson sells his shop to act in Mexico; two impostor "Watson" shops open while he is gone | [Larry Watson](../people/larry-watson-bellflower-paint.md) |
 | 1966 | Barris files his Batmobile design patent (Mar 11; D205,998 issued Oct 18) | [Batmobile copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), [Patents](patents.md) |
+| 1966 ◐ | Papers filed June 27 for a strip fifteen miles west of Odessa ◐; the track's own history dates Penwell Raceway to September | [Odessa & Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md) |
 | 1967 | Hill brothers' Red Baron Willys built in 11 days. "WE'RE SORRY" letter | [Red Baron](../cars/hill-bros-red-baron.md) |
 | 1967 | Minnesota Street Rod Association formed | [Upper Midwest](../places/upper-midwest.md) |
 | 1967 | First SEMA trade show, Dodger Stadium (98 booths), produced by Dick Wells with Ray Brock and Alex Xydias | [Dick Wells](../people/dick-wells.md) |
@@ -513,6 +520,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1970 | Tony Nancy wins the Bakersfield U.S. Fuel and Gas Championships in a front-engined Top Fuel car | [Tony Nancy](../people/tony-nancy-sherman-oaks-trimmer.md) |
 | 1970 ◐ | *Vanishing Point* filmed from Denver to Goldfield, Nev.; at Cisco, Utah, a witness's slides show the 1967 Camaro used in the crash, loaded with dynamite, and two bulldozers (June, by his account) | [*Vanishing Point*](../media/vanishing-point-cisco-goldfield-1970.md) |
 | 1970 | Richard Ruth builds three '55 Chevys for *Two-Lane Blacktop* in North Hollywood; the director has them primered; filming starts in August | [*Two-Lane Blacktop* car](../media/two-lane-blacktop-interior-car-walt-bailey.md) |
+| 1970 | Rod Powell quits working for others and opens his own paint shop in Salinas, Calif. | [Rod Powell](../people/rod-powell-salinas-flames.md) |
 | 1971 | 2nd Street Rod Nationals, Memphis | [NSRA](../street-rodding/nsra-early-nationals.md) |
 | 1971 | W.R. Grace buys Mr. Gasket | [Mr. Gasket](../companies/mr-gasket.md) |
 | 1971 | *Street Rod* magazine Vol. 1 No. 1 (Oct), Portland: Bruce Miller & Bruce Craig | [*Street Rod*](../media/street-rod-magazine-portland.md) |
@@ -549,6 +557,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1973 | Stu Sarjeant's T-bucket is turned away from the Ormond Beach AACA Gaslight Parade because hot rods were not permitted | [Turkey Run](../street-rodding/daytona-turkey-run-sarjeant.md) |
 | 1973 | The USGS Yorkville Quadrangle map labels Oswego Drag Raceway a "Landing Strip" | [Oswego](../drag-racing/oswego-drag-raceway-illinois.md) |
 | 1973 ◐ | Hawaii Raceway Park closes for a time over unpaid lease rent, by one history page | [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
+| 1973 | A November 3 power bill of $31.77 runs the Dunn-Benson Dragstrip for a month (found in an attic shoebox in 2009) | [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md) |
 | 1974 | First Back to the 50's (Friday, June 21), a Midway Shopping Center cruise that meets a theater crowd leaving *American Graffiti*; 5th Nationals, St. Paul | [Upper Midwest](../places/upper-midwest.md), [Back to the 50's](../street-rodding/back-to-the-50s-msra-st-paul-1974.md) |
 | 1974 | First edition of Summit's "Big Book" catalog (per Classic American) | [Summit Racing](../companies/summit-racing.md) |
 | 1974 ⚠ | Evel Knievel jumps Mack trucks at Green Valley for ABC (Feb 17; crowd size disputed) | [Green Valley](../drag-racing/green-valley-raceway-smithfield.md) |
@@ -577,6 +586,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1976 ⚠ | Two Nationals: the NSVA's at Beech Bend (more than 6,300 trucks) and Rocky Mountain Vans' in Colorado | [National Truck-In](../media/national-truck-in-vans-beech-bend.md) |
 | 1976 | *Smokey and the Bandit* begins filming at Mundy's Mill Road and Highway 54, Jonesboro, Ga. (Aug 30); Baird and Trivette Racing of Norcross preps the stunt cars | [Smokey and the Bandit](../media/smokey-and-the-bandit-jonesboro-mcdonough.md) |
 | 1976 | Shades of the Past is named at a club meeting in Maryville, Tenn. | [Shades of the Past](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md) |
+| 1976 ⚠ | Ford announces about 1,000 red-and-white Starsky & Hutch Gran Torinos, built at Chicago Assembly (Feb 9; 1,305 by later counts ⚠) | [Starsky & Hutch Torinos](../media/starsky-hutch-gran-torino-chicago-assembly.md) |
 | 1977 | Quaker City's 20th season: Don Prudhomme runs 6.315 at 213 mph (July 17); the Bracket Bonanza draws over 400 racers (July 3) | [Quaker City](../drag-racing/quaker-city-salem.md) |
 | 1977 | AHRA moves its nationals from Green Valley to San Antonio's Alamo Dragway (July) | [San Antonio](../drag-racing/san-antonio-double-eagle-alamo-dragway.md), [Green Valley](../drag-racing/green-valley-raceway-smithfield.md) |
 | 1977 | Denver's Scotchman drive-in closes to a chorus of car horns (Oct 11) | [Denver's cruise](../places/denver-16th-street-colfax-scotchman.md) |
@@ -622,6 +632,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1985 | First NHRA national event at Firebird International Raceway, Chandler: Gene Snow Top Fuel, Bob Glidden Pro Stock (his 46th win, the 1985 championship), John Collins Funny Car | [Firebird (Chandler)](../drag-racing/firebird-international-raceway-chandler.md), [Gene Snow](../people/gene-snow.md) |
 | 1985 | The last drags at Blaney (Nov 16); the land becomes lots | [Blaney & the Midlands](../drag-racing/blaney-drag-strip-elgin-south-carolina.md) |
 | 1985 | *Lowrider*, taken over by its printer, folds (Dec); it returns in June 1988 | [King and Story](../places/king-and-story-san-jose-lowrider-magazine.md) |
+| 1985 | Dallas Parker dies; managers run the Dunn-Benson Dragstrip until 2004 | [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md) |
 | 1986 | Houston roadblocks end Westheimer cruising (about 1986) | [Westheimer](../places/westheimer-houston.md) |
 | 1986 | Bartel sells Cordova to Bob Gipson | [Bob Bartel](../people/bob-bartel.md) |
 | 1986 ⚠ | Green Valley's last NHRA Winston event (Feb) and "the Last Race," with jet dragsters (June 15) | [Green Valley](../drag-racing/green-valley-raceway-smithfield.md) |

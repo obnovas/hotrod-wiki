@@ -2722,3 +2722,47 @@ highlights:
     added: '2026-12-03'
     eras: [1970s]
     regions: [South]
+
+  - id: dunn-benson-power-bill
+    headline: A month of drag racing for \$31.77
+    teaser: In 2009 the strip's owner found shoeboxes in the attic of the Parkers' first little house in
+      the pits outside Benson, N.C. One power bill, dated November 3, 1973, for $31.77, had run the whole
+      strip for a month.
+    link: drag-racing/dunn-benson-broadslab-dragstrip-parker.md
+    evidence: The one Abernethy remembered best was a power bill dated November 3, 1973, for $31.77.
+    source_type: [Oral history, Trade press]
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-04'
+    eras: [1970s, 2000s]
+    regions: [South]
+
+  - id: odessa-under-the-bed
+    headline: Speed parts from under his bed
+    teaser: 'Bob Glast started his first business at 15, finding the speed parts Odessa''s racers wanted.
+      A friend vouched for him: "He sold more stuff out from under his bed than some of the auto parts stores."'
+    link: drag-racing/odessa-quarter-masters-penwell-raceway.md
+    evidence: He sold more stuff out from under his bed than some of the auto parts stores.
+    source_type: Local news
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-04'
+    eras: [1950s]
+    regions: [Southwest]
+
+  - id: starsky-white-under-red
+    headline: The white under the red
+    teaser: 'A paint mixer at Ford''s Chicago plant wrote down how the 1976 Starsky & Hutch Gran Torinos
+      were made: two coats of white where the stripe would be, a special 3M decal over it, then three coats
+      of red.'
+    link: media/starsky-hutch-gran-torino-chicago-assembly.md
+    evidence: It got two coats of ordinary Ford white in the main booth where the stripe would be.
+    source_type: Club newsletter
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-04'
+    eras: [1970s]
+    regions: [Midwest]

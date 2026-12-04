@@ -85,7 +85,7 @@ The Celtics' ad in 1962 asked readers to support the local club at the strip. Fo
 
 The clubs had been trying to convince the town they were safe drivers. In April 1966, 70 were arrested at the strip up the road, in a dry county.
 
-*See also:* [Big Spring's Lions Club strip](big-spring-lions-club-drag-strip-deshazo.md), where, by Howard Deshazo's account, a service club took on a strip in 1956.
+*See also:* [Big Spring's Lions Club strip](big-spring-lions-club-drag-strip-deshazo.md), where, by Howard Deshazo's account, a service club took on a strip in 1956. [Odessa and the strip at Penwell](odessa-quarter-masters-penwell-raceway.md), where Odessa's racers went from 1966.
 
 ## Open questions & disputed details
 

@@ -76,7 +76,7 @@ With the van, he wrote, "We used the timing unit to hold drags in towns so small
 
 He remembered the place by its name. They had brought drag racing, he wrote, to "a place named after a spring, a spring that had been dry for a hundred years." The town let them try, and people turned out and paid. The host of the 2014 post notes that Deshazo died in 2010.[^hl] A town that wanted a strip had a committee, a site and a timing van inside two months, and its manager had designed the van himself.
 
-*See also:* [Texas](../places/texas.md); [San Antonio's Double Eagle and Alamo Dragway](san-antonio-double-eagle-alamo-dragway.md); [Canyon, Amarillo and the Panhandle clubs](canyon-orchids-celtics-amarillo.md).
+*See also:* [Texas](../places/texas.md); [San Antonio's Double Eagle and Alamo Dragway](san-antonio-double-eagle-alamo-dragway.md); [Canyon, Amarillo and the Panhandle clubs](canyon-orchids-celtics-amarillo.md); [Odessa and the strip at Penwell](odessa-quarter-masters-penwell-raceway.md).
 
 ## Open questions & disputed details
 

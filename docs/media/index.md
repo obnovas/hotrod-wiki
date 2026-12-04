@@ -28,6 +28,7 @@ How did a Barris chop in Lynwood become a look copied in Akron, Wichita and Port
 - [The Car the Camera Rode In: *Two-Lane Blacktop*'s '55 Chevy and Walt Bailey](two-lane-blacktop-interior-car-walt-bailey.md): three '55s built on Lankershim Boulevard in 1970, primered at the director's order; the interior camera car goes to a studio mechanic's son, turns up in Canada in 2000, and is put back by a fan who first saw the film from his own '55 at a Missouri drive-in (◐ the *Smokey and the Bandit* engine sounds).
 - [The Batmobile's Copies: From Barris's Fiberglass Tour Cars to Logansport (1965– )](batmobile-barris-fiberglass-freaks-logansport.md): a 1966 design patent, fiberglass touring copies (⚠ how many), one of them built for the drag strips, and an Indiana fan who studied his dad's tapes and became a licensed replica builder.
 - [Lead East: "Not a Car Show" (Parsippany, N.J., 1983– )](lead-east-terry-cook-parsippany.md): a former Island Dragway flagman's '50s party, with a teeter-totter, a flamethrower contest and a model-kit contest for the kids (⚠ when he handed it on).
+- [The Striped Tomato on the Line: Ford's Starsky & Hutch Gran Torinos (Chicago, 1976)](starsky-hutch-gran-torino-chicago-assembly.md): fan mail to the studio, dealers painting their own, about a thousand factory copies with the stripe sprayed white first under a 3M mask, and a Ford club's owners reading the 0022 code (⚠ 1,000 or 1,305).
 
 **Elsewhere in the archive**
 

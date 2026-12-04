@@ -1284,6 +1284,24 @@ themes:
         link: drag-racing/sumerduck-dragway-fauquier-curtis.md
         also: [drag-racing/washington-suburbs-drag-strip-debate.md, drag-racing/roanoke-drag-strip-southwest-virginia.md]
         flag: drag-racing/sumerduck-dragway-fauquier-curtis.md#q-1
+      - id: dunn-benson-tin-can
+        q: How did the races start at the Dunn-Benson Dragstrip in North Carolina?
+        a: >-
+          By the founder's widow's account, with a dropped tin can: "They didn't even have a flag to wave" ◐ (see Open
+          questions). Vendaria Parker kept the books and ran a concession stand, and a $31.77 power bill from 1973 later
+          turned up in a shoebox in the attic.
+        link: drag-racing/dunn-benson-broadslab-dragstrip-parker.md
+        also: [drag-racing/north-carolina-drag-strip-debate-1956.md, drag-racing/shuffletown-dragway-charlotte.md]
+        flag: drag-racing/dunn-benson-broadslab-dragstrip-parker.md#q-2
+      - id: odessa-penwell
+        q: Where did Odessa, Texas, drag race?
+        a: >-
+          In the 1950s, on a quarter mile its hot rodders painted on the highway past the refineries; from 1966, at a strip
+          in the oil-patch ghost town of Penwell, which turned sixty in 2026 as Penwell Knights Raceway. Who filed for it
+          in 1966 rests on one source ◐ (see Open questions).
+        link: drag-racing/odessa-quarter-masters-penwell-raceway.md
+        also: [drag-racing/big-spring-lions-club-drag-strip-deshazo.md, drag-racing/canyon-orchids-celtics-amarillo.md]
+        flag: drag-racing/odessa-quarter-masters-penwell-raceway.md#q-1
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1976,6 +1994,24 @@ themes:
         link: customs/fabulous-x54-jim-logue-long-beach.md
         also: [customs/x-sonic-ron-aguirre-rialto.md, people/bill-hines-leadslinger-hydraulics.md]
         flag: customs/fabulous-x54-jim-logue-long-beach.md#q-1
+      - id: rod-powell-open-door
+        q: Where did Rod Powell learn to paint flames?
+        a: >-
+          Hanging around Verne Lacey's body shop on Market Street in Salinas, which by his account hardly ever had a lock on
+          the door. He opened his own shop in 1970, helped save Gene Winfield's Jade Idol ⚠ (see Open questions), and kept his
+          door open to the teenagers who came to watch.
+        link: people/rod-powell-salinas-flames.md
+        also: [people/joe-bailon-candy-apple.md, people/larry-watson-bellflower-paint.md]
+        flag: people/rod-powell-salinas-flames.md#q-3
+      - id: cushenbery-space-coupe
+        q: What happened to Bill Cushenbery's Silhouette II Space Coupe?
+        a: >-
+          It disappeared in a dispute with his financial backers before he could finish it. In 1999, the year after he died,
+          it turned up derelict on an El Cajon ranch for retired movie props, and Carl Green, a fellow Kansan, recognized it.
+          How his first Silhouette was stolen is told two ways ⚠ (see Open questions).
+        link: people/bill-cushenbery-wichita-monterey-bakersfield.md
+        also: [people/darryl-starbird-wichita-show-man.md, media/batmobile-barris-fiberglass-freaks-logansport.md]
+        flag: people/bill-cushenbery-wichita-monterey-bakersfield.md#q-3
   - id: media-and-shows
     title: Media and shows
     questions:
@@ -2296,6 +2332,15 @@ themes:
         link: media/lead-east-terry-cook-parsippany.md
         also: [drag-racing/island-dragway-great-meadows.md, media/hot-august-nights-reno-1986.md]
         flag: media/lead-east-terry-cook-parsippany.md#q-1
+      - id: starsky-torino-copies
+        q: Did Ford sell Starsky & Hutch Gran Torinos?
+        a: >-
+          Yes. After fan mail about the TV car, Ford built about 1,000 at its Chicago Assembly Plant in 1976; a later
+          count says 1,305 ⚠ (see Open questions). A paint mixer there said each was painted white first, masked with a 3M decal, then painted
+          red, and owners read the 0022 code on the data plate.
+        link: media/starsky-hutch-gran-torino-chicago-assembly.md
+        also: [media/dukes-of-hazzard-h-and-h-body-shop-covington.md, media/bullitt-mustang-kiernan-hendersonville.md]
+        flag: media/starsky-hutch-gran-torino-chicago-assembly.md#q-1
   - id: how-we-know
     title: Sources and how we know
     questions:
