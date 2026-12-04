@@ -34,7 +34,7 @@ people:
 - L.A. Moore
 - Carl Goetz
 - Buddy Bradshaw
-- Alan Bradshaw
+- Alan or Allen Bradshaw
 - Bob Glast
 - Charles M. Leckbee
 - Otis Lance
@@ -82,7 +82,7 @@ status: 'Penwell Knights Raceway, owned by Gary Gardenhire, joined the NHRA Memb
 *A muffler man who closed for lunch to test a promise; a teenager who sold speed parts from under his bed; a club that met for a while at the county courthouse; and a strip in a ghost town where a starter's flashlight sent off the street cars*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the 1950s come from one man's memoir and a 2009 *Odessa American* story built on old racers' memories; the strip's founding comes from its own history and a drag-strip directory read only in a search excerpt) · **Source types:** <span class="hr-badge">Grassroots</span> Michael Lewis Moore's memoir pages; Ken Brodnax, *Odessa American* (2009); NewsWest9 (2023); Vice (2016); RACER (2017); Dragzine (2018); the track's own history; NHRA (2026) · **Last verified:** 2026-12-04 (Round 59) · **Open issues:** ◐ the 1966 papers; ⚠ when Caprock Motorplex began; ? one club or two; ? Alan or Allen · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the 1950s come from one man's memoir and a 2009 *Odessa American* story built on old racers' memories; the strip's founding comes from its own history and a drag-strip directory read only in a search excerpt) · **Source types:** <span class="hr-badge">Grassroots</span> Michael Lewis Moore's memoir pages; Ken Brodnax, *Odessa American* (2009); NewsWest9 (2023); Vice (2016); RACER (2017); Dragzine (2018); the track's own history; NHRA (2026) · **Last verified:** 2026-12-04 (Round 59 citation fixes) · **Open issues:** ◐ the 1966 papers; ⚠ when Caprock Motorplex began; ? one club or two; ? Alan or Allen · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "We run a quarter of a mile at a time, and we are the hosses."

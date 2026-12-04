@@ -1,5 +1,5 @@
 ---
-title: 'A Tin Can for a Starter: Broadslab and the Dunn-Benson Dragstrip (Benson, N.C., 1957 or 1959– )'
+title: 'A Tin Can for a Starter, by His Widow''s Telling: Broadslab and the Dunn-Benson Dragstrip (Benson, N.C., 1957 or 1959– )'
 summary: 'Dallas Parker''s strip outside Benson, N.C., began as Broadslab Dragstrip, where by his widow''s account a dropped tin can started the races. His wife kept the books and ran a concession stand, and decades later the strip, renamed GALOT Motorsports Park, was rebuilt with 9,000 seats and sold to the IHRA in 2025.'
 department: drag-racing
 era: 1960s
@@ -52,16 +52,16 @@ related:
 - drag-racing/bristol-dragway-thunder-valley-ihra.md
 - places/cruising-overview.md
 canonical_for: []
-location: 'Outside Benson, in southern Johnston County, N.C., four miles from I-95[^dz13][^joco25]'
+location: 'Outside Benson, in southern Johnston County, N.C.,[^joco25] four miles from I-95[^dz13]'
 peak: 'Owned by the Parkers from its start until Dallas Parker''s death in 1985; rebuilt as GALOT Motorsports Park after 2013[^di25][^no16]'
 status: 'Bought by the International Hot Rod Association from the Wells family in 2025[^joco25]'
 ---
-# A Tin Can for a Starter: Broadslab and the Dunn-Benson Dragstrip (Benson, N.C., 1957 or 1959– )
+# A Tin Can for a Starter, by His Widow's Telling: Broadslab and the Dunn-Benson Dragstrip (Benson, N.C., 1957 or 1959– )
 
 *A strip named for log roads through the woods; a tin can for a starter, in the founder's widow's telling; her bookkeeping and her concession stand; a $31.77 power bill in a shoebox in the attic; and the same ground, rebuilt, with 9,000 seats*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the early years rest on one interview with the founder's widow, retold by the writer who sat with her, and on her obituary; the opening year is told two ways) · **Source types:** <span class="hr-badge">Grassroots</span> Vendaria Parker's account to Van Abernethy, *Drag Illustrated* (2025); her obituary (2010); *The News & Observer* (2016) and *JoCo Report* (2025); Dragzine (2013) · **Last verified:** 2026-12-04 (Round 59) · **Open issues:** ⚠ 1957 or 1959; ◐ the tin can · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the early years rest on one interview with the founder's widow, retold by the writer who sat with her, and on her obituary; the opening year is told two ways) · **Source types:** <span class="hr-badge">Grassroots</span> Vendaria Parker's account to Van Abernethy, *Drag Illustrated* (2025); her obituary (2010); *The News & Observer* (2016) and *JoCo Report* (2025); Dragzine (2013) · **Last verified:** 2026-12-04 (Round 59 citation fixes) · **Open issues:** ⚠ 1957 or 1959; ◐ the tin can · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "The noise doesn't bother me, but that jet car can sure rattle the windows!"
@@ -70,7 +70,7 @@ status: 'Bought by the International Hot Rod Association from the Wells family i
 
 ## Broadslab
 
-The strip outside Benson is the plainest kind of start you will find in the archive, and the paperwork survives to prove it. It began with a tin can for a starter and a family that lived in the pits, and the same ground now has climate-controlled suites.[^di25][^joco25]
+The strip outside Benson is the plainest kind of start you will find in the archive, and the paperwork survives to prove it. It began, by his widow's account, with a tin can for a starter and a family that lived in the pits, and the same ground now has climate-controlled suites.[^di25][^joco25]
 
 Dallas Parker opened it in 1957, Dragzine wrote in 2013. Van Abernethy, who interviewed his widow, wrote that Parker first broke ground there in 1959.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^dz13][^di25] Its first name was Broadslab Dragstrip. Vendaria Parker explained the name: there were hardly any roads out there, so people drove paths through the woods and laid slabs of cut logs in the grooves so their cars would not mire in the mud.[^di25] The strip was no more modern than the roads. "They didn't even have a flag to wave, so someone would stand between the cars and drop a tin can, which would signal the start of the race," she said.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see the bottom of the page">◐</a></sup>[^di25] In 1961 Dallas rigged up homemade timing equipment.[^di25]
 
@@ -82,7 +82,7 @@ In 2004 Roger Williams bought the strip, only its second owner, and gave it its 
 
 Vendaria Parker was 82 when Abernethy sat with her in rocking chairs on that porch across the road, about fifteen years before he wrote about it.[^di25] She died in February 2010, at 83.[^obit10]
 
-In 2013 the strip, by then an all-concrete, IHRA-sanctioned eighth-mile run by Roger and Brian Williams, went up for auction. It came with mowers, trucks and a sweeper, a mud track and Thursday test-and-tune nights, and three houses on the property were offered separately.[^dz13] Earl Wells bought it that year.[^di25][^joco25] He named it GALOT, for "Get A Load Of This," and after a two-year rebuild it had a laser-paved, temperature-controlled track, a fiber-optic timing system, LED scoreboards and 9,000 seats with backs. Children as young as 6 could race junior dragsters.[^no16] In 2025 the IHRA's owner, Darryl Cuttel, bought it from the Wells family.[^joco25] Abernethy, writing that spring, called it a 65-year-old facility. Looking at a photo of the strip from 2012, he remembered thinking how far it had come "from its days of dropping a tin can on the starting line."[^di25] The receipts in the attic say the same thing: it was a family's strip first, and the tin can is where it started.
+In 2013 the strip, by then an all-concrete, IHRA-sanctioned eighth-mile run by Roger and Brian Williams, went up for auction. It came with mowers, trucks and a sweeper, a mud track and Thursday test-and-tune nights, and three houses on the property were offered separately.[^dz13] Earl Wells bought it that year.[^di25][^joco25] He named it GALOT, for "Get A Load Of This," and after a two-year rebuild it had a laser-paved, temperature-controlled track, a fiber-optic timing system, LED scoreboards and 9,000 seats with backs. Children as young as 6 could race junior dragsters.[^no16] In 2025 the IHRA's owner, Darryl Cuttel, bought it from the Wells family.[^joco25] Abernethy, writing that spring, called it a 65-year-old facility. Looking at a photo of the strip from 2012, he remembered thinking how far it had come "from its days of dropping a tin can on the starting line."[^di25] The receipts in the attic say the same thing: it was a family's strip first, and, by his widow's account, the tin can is where it started.
 
 *See also:* [North Carolina's 1956 drag strip debate](north-carolina-drag-strip-debate-1956.md), when the state argued over strips like this one; [Shuffletown Dragway](shuffletown-dragway-charlotte.md) near Charlotte; [Farmington Dragway](farmington-dragway-becky-white.md); [Bristol's Thunder Valley](bristol-dragway-thunder-valley-ihra.md), where the IHRA began.
 

@@ -88,6 +88,19 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 - **N2, applied.** The [X-Sonic](customs/x-sonic-ron-aguirre-rialto.md) q-1 now links to the [Fabulous X54](customs/fabulous-x54-jim-logue-long-beach.md#q-1).
 - **Quick answers:** still 260.
 
+## Log, Round 59 citation fixes (Henry's check) (2026-12-04)
+
+- **Method:** The seven must-fixes and the note were applied on this round's pages. Dragzine (2013), the *JoCo Report* (2025), Fuel Curve (2019), *Custom Rodder* (2006), Kustomrama, the AMT kit biography, *Hemmings*, Wikipedia and *MotorTrend* (2020) were read before a sentence changed. No paywall was bypassed.
+- **M1, applied.** [Dunn-Benson](drag-racing/dunn-benson-broadslab-dragstrip-parker.md): the title, the H1, the opening and the closing now give the tin can as his widow's account. The summary, the deck, the path, the index blurb and the quick answer already did. The drag-racing index title matches.
+- **M2, applied.** [The Starsky Torinos](media/starsky-hutch-gran-torino-chicago-assembly.md): the lead and the [media index](media/index.md) now say about 1,000 or 1,305 ⚠, linking q-1. The summary names both counts. A summary cannot carry the mark. The status, the timeline, the path and the quick answer already hedged.
+- **M3, applied.** [Bill Cushenbery](people/bill-cushenbery-wichita-monterey-bakersfield.md): the Silhouette's 1962 date, the shortened 1956 Buick chassis, the 20-gauge steel and Don Varner now cite *MotorTrend* as well as Wikipedia. The Mercedes-Benz 300 SL restorations cite Kustomrama's shop page, which places them after the move to North Hollywood, so the sentence moved there. No second source turned up for a shop opened in Bakersfield in 1974, or for rubber-powered free-flight models, so those details are out. Chris Witham's memory still places him in Bakersfield from the mid-1970s. The El Matador is "a channeled 1939 or 1940 Ford ⚠" (new q-5): Wikipedia says 1939, often mistaken for a 1940, and Kustomrama says a 1940 Ford. The [people index](people/index.md) says the same.
+- **M4, applied.** The Odessa people list now says Alan or Allen Bradshaw. In [entities.yml](data/entities.yml) the club name is Odessa Quarter Masters (or Quarter Horses).
+- **M5, applied.** "Four miles from I-95" now cites Dragzine, which says just that. The *JoCo Report* stays on "southern Johnston County" and "outside of Benson," which is what that story says. It does not give the mileage.
+- **M6, applied.** The note named Custom Rodder as fc19. fc19 is Fuel Curve, and that is the source that says he painted cars for $35 at a used-car lot. *Custom Rodder* (hr06) says he painted at a dealership and bought a Buick for $35. It does not give the rate. The price sentence now cites only Fuel Curve. *Custom Rodder* stays on the Hartnell classes and the orange-flake Mercury.
+- **M7, applied.** The Flemington Fairgrounds sentence on [Lead East](media/lead-east-terry-cook-parsippany.md) no longer cites *New Jersey Monthly*. Kustomrama remains, with ◐ q-2. The footnote stays on the sentences that still use it.
+- **N1, applied.** [Gene Winfield](people/gene-winfield-modesto-fade-mojave.md) already named Rod Powell on the See also line. The `related` list now includes that page too.
+- **Quick answers:** still 265.
+
 ## Log, Round 59 (the Dunn-Benson Dragstrip, Odessa and Penwell, the Starsky & Hutch Torinos, Rod Powell, Bill Cushenbery; 2026-12-04)
 - **Scope:** the seventeenth round under the era-balance rule. Two hometown strips the archive had not told (one in eastern North Carolina, one in the West Texas oil patch), one Hollywood car told through the factory that copied it (the Starsky & Hutch Gran Torino), and two custom-car people from the Monterey Bay (a flame painter in Salinas and a show-car builder who came from Wichita).
 - **Reader mail:** no open issues labeled `triage`.

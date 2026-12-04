@@ -61,6 +61,7 @@ related:
 - people/joe-bailon-candy-apple.md
 - people/larry-watson-bellflower-paint.md
 - people/boyd-coddington-rupert-billet-wheels.md
+- people/rod-powell-salinas-flames.md
 canonical_for: []
 location: 'Modesto, Calif. (the Figaro Avenue coop from 1946, then Tully Road); later Mojave, Kern County[^mb25][^mv]'
 peak: 'The Jade Idol, shown in 1960 and 1961, which he called "the first radical-radical paint job that went nationwide"[^mv]'
@@ -71,7 +72,7 @@ status: 'Died March 4, 2025; his company, Winfield''s Custom Shop, is in Mojave[
 *A hamburger stand called Frank's Nickel Lunch, a 1928 Ford with fox tails on antennas for a radio it didn't have, a Mercury that won three or four trophies a show, a '31 Chevy that turned into a '67 Camaro for Dean Martin, and a weekend class in the desert*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (his Modesto years are told by his hometown paper and in his own words to a Modesto interviewer; his Hollywood and Detroit work by his obituaries and Kustomrama; a few dates differ) · **Source types:** <span class="hr-badge">Grassroots</span> *The Modesto Bee* (2025); Chris Murphy's interview for Modestoview (2012); Kustomrama; *Autoweek* (2025); SEMA (2025) · **Last verified:** 2026-12-01 (Round 56) · **Open issues:** ⚠ when the Jade Idol was started; ⚠ his age; ◐ the trip home from Finland; when he moved to Mojave · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (his Modesto years are told by his hometown paper and in his own words to a Modesto interviewer; his Hollywood and Detroit work by his obituaries and Kustomrama; a few dates differ) · **Source types:** <span class="hr-badge">Grassroots</span> *The Modesto Bee* (2025); Chris Murphy's interview for Modestoview (2012); Kustomrama; *Autoweek* (2025); SEMA (2025) · **Last verified:** 2026-12-04 (Round 59 citation fixes) · **Open issues:** ⚠ when the Jade Idol was started; ⚠ his age; ◐ the trip home from Finland; when he moved to Mojave · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "I had done some blended paint jobs in '57 on a new Chevy. But the Jade Idol was radical and hit nationwide."
