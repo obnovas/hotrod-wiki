@@ -10,7 +10,7 @@ eras:
 - 2010s
 - 2020s
 years:
-- 1985
+- 1985 # earlier side of q-1 (she says she started the frame in 1985); not a settled start. The Brandon Sun has the truck on the road in 1990. The span covers 1990 and does not decide the question. The run itself is 1995–.
 - 2025
 region: National
 states:
@@ -77,7 +77,7 @@ peak: '5,155 miles in two weeks in 1995, and a run every year since by the drive
 *A T-bucket, a '34 pickup and a '38 Chevy; a hundred letters, by one telling; flamed white pumps in Arvada; a Lipstick Run pin for Boyd; and gas-station questions about where the men were*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the 1995 trip is told in two *Hot Rod* items, one written from Liz Kitzul's report and the run's diary; the cars and the years since come from the women's interviews with a Brandon newspaper and two TV segments, which we paraphrase from the recordings rather than quote; the drivers' memories differ on small things) · **Source types:** <span class="hr-badge">Grassroots</span> Kyle Darbyson, *The Brandon Sun* (2022); a Brandon TV segment recorded before Super Run 2007 (posted 2015); CTV News (2025); *Hot Rod*, September and November 1995 · **Last verified:** 2026-12-05 · **Open issues:** ⚠ how long the pickup took; ◐ the hundred letters · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the 1995 trip is told in two *Hot Rod* items, one written from Liz Kitzul's report and the run's diary; the cars and the years since come from the women's interviews with a Brandon newspaper and two TV segments, which we paraphrase from the recordings rather than quote; the drivers' memories differ on small things) · **Source types:** <span class="hr-badge">Grassroots</span> Kyle Darbyson, *The Brandon Sun* (2022); a Brandon TV segment recorded before Super Run 2007 (posted 2015); CTV News (2025); *Hot Rod*, September and November 1995 · **Last verified:** 2026-12-05 (Round 60 citation fixes) · **Open issues:** ⚠ how long the pickup took; ◐ the hundred letters · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "It's interesting how they approached us and sort of had a hard time believing that nobody was following us, men in another vehicle."
@@ -94,9 +94,9 @@ Liz Kitzul of Winnipeg drove a 1923 Ford Model T bucket roadster with a late-mod
 
 ## Six girls, three hot rods
 
-Kitzul started the Lipstick Run. She was traveling on her own and wanted women to travel with, so, Milne told CTV News in 2025, she sent out 100 letters to all the women she knew.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see the bottom of the page">◐</a></sup> Milne and Balanyk answered.[^ctv25] Balanyk remembered a call about going to Bakersfield, and her answer that she had a truck.[^yt07] With Margaret Hartley, Lee Johnson and Avril Kousof along, they set out in May 1995 for the NSRA Western Nationals in Bakersfield.[^hr95][^hr95s]
+Kitzul started the Lipstick Run. She was traveling on her own and wanted women to travel with, so, Milne told CTV News in 2025, she sent out 100 letters to all the women she knew.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Single source so far: see the bottom of the page">◐</a></sup> Milne and Balanyk answered.[^ctv25] Balanyk remembered a call about going to Bakersfield, and her answer that she had a truck.[^yt07] With Margaret Hartley, Lee Johnson and Avril Kousof along, they drove to the NSRA Western Nationals in Bakersfield.[^hr95]
 
-They drove into monsoonlike rain and unseasonal snow in the Dakotas. "Lacking pontoons, we had to detour in Hurdsfield, North Dakota, due to the roads being flooded," the run's diary says.[^hr95] In Glenwood Springs, Colorado, their path crossed *Hot Rod*'s first Power Tour, heading east from Los Angeles to Ohio. After dinner the magazine's crew met "a group of six Canadian women rodders who are traveling in three cars from Winnipeg to Los Angeles," and wrote in its diary, "They look exhausted and are feeling the full effect of days of bad weather."[^hr95s]
+They drove into monsoonlike rain and unseasonal snow in the Dakotas. "Lacking pontoons, we had to detour in Hurdsfield, North Dakota, due to the roads being flooded," the run's diary says.[^hr95] In mid-May 1995 they were in Glenwood Springs, Colorado, where their path crossed *Hot Rod*'s first Power Tour, heading east from Los Angeles to Ohio. After dinner the magazine's crew met "a group of six Canadian women rodders who are traveling in three cars from Winnipeg to Los Angeles," and wrote in its diary, "They look exhausted and are feeling the full effect of days of bad weather."[^hr95][^hr95s]
 
 The weather got better in Colorado. In Arvada the illustrator Darrell Mayabb flamed a pair of white pumps for Kitzul ("shoes, not fuel," *Hot Rod* added), and the group stopped at the street rod body builder Zipper Motors in Grand Junction.[^hr95] They toured the museum at the Imperial Palace in Las Vegas, went shopping and sightseeing in Southern California, and went to the Nats. After the show they visited Hot Rods by Boyd, where Kousof gave Boyd Coddington a Lipstick Run pin. "Well, OK, if he's going to let us play his slot machine and crawl all over his office, the least we could do is give him a souvenir," the caption reads.[^hr95] In the San Francisco Bay Area the pinstriper Herb Martinez striped Kitzul's T-bucket. Then came Reno; Wendover, Utah, and the Bonneville Salt Flats Museum; Idaho, where it turned cold again; Montana; and the Trans Canada Highway home.[^hr95] "Now after setting a new record of 5155 miles in two weeks, we are all yapping about the next Lipstick Run," Kitzul wrote. "Where should we go? When should we go? Want to join us?"[^hr95]
 
