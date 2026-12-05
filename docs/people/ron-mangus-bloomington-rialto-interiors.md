@@ -1,5 +1,5 @@
 ---
-title: 'Ron the Stitcher Gives It Away: Ron Mangus''s Interiors (Bloomington and Rialto, Calif., 1969– )'
+title: 'Ron the Stitcher: Ron Mangus''s Interiors (Bloomington and Rialto, Calif.)'
 summary: 'Ron Mangus learned upholstery as a boy in his brother Ernie Yanez''s shop in Bloomington, Calif., opened his own in 1989 and trimmed the 1992 America''s Most Beautiful Roadster. Then he did what trimmers seldom did: wrote a how-to book and taught the trade at the local college.'
 department: people
 era: 1990s
@@ -12,7 +12,7 @@ eras:
 - 2010s
 - 2020s
 years:
-- 1969
+- 1969 # one side of q-1 (his book and the 2013 paper date his stitching to 1969); not a settled start. He also says he started at 13, and at 15. The span does not decide the question.
 - 2025
 region: West
 states:
@@ -66,12 +66,12 @@ canonical_for: []
 location: 'Bloomington, Calif., at his brother''s shop and from 1989 his own; later Rialto[^cbah][^thr11][^iecn13]'
 peak: 'From the 1992 America''s Most Beautiful Roadster through the 2010 one, with 50 or more interiors a year by 2011[^hr92][^thr11]'
 ---
-# Ron the Stitcher Gives It Away: Ron Mangus's Interiors (Bloomington and Rialto, Calif., 1969– )
+# Ron the Stitcher: Ron Mangus's Interiors (Bloomington and Rialto, Calif.)
 
 *Pulling staples after eighth grade; $600 dealer pickups with sunroofs; a brother's "hard look"; a weekend's work on an AMBR winner, by his telling; and a how-to book in a trade that kept its tricks*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (much of the early story is Mangus's own, told on a 2025 podcast recorded at the Grand National Roadster Show and paraphrased here from the recording, with his 2011 written interview; the shop dates come from his book's author page and a 2013 Inland Empire community paper; the 1992 interior is in *Hot Rod*; his own accounts differ on how old he was when he started) · **Source types:** <span class="hr-badge">Grassroots</span> Naomi Bonman, *Inland Empire Community Newspapers* (2013); Mangus to *Car Guy Confessions* (2025) and to The Hog Ring (2011); the author page of his book *Ford Roadster Custom Interiors*; Gray Baskerville, *Hot Rod* (1992) · **Last verified:** 2026-12-05 · **Open issues:** ⚠ how old he was when he started; ◐ the weekend before Oakland · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (much of the early story is Mangus's own, told on a 2025 podcast recorded at the Grand National Roadster Show and paraphrased here from the recording, with his 2011 written interview; the shop dates come from his book's author page and a 2013 Inland Empire community paper; the 1992 interior is in *Hot Rod*; his own accounts differ on how old he was when he started) · **Source types:** <span class="hr-badge">Grassroots</span> Naomi Bonman, *Inland Empire Community Newspapers* (2013); Mangus to *Car Guy Confessions* (2025) and to The Hog Ring (2011); the author page of his book *Ford Roadster Custom Interiors*; Gray Baskerville, *Hot Rod* (1992) · **Last verified:** 2026-12-05 (Round 60 citation fixes) · **Open issues:** ⚠ how old he was when he started; ◐ the weekend before Oakland · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "I can't upholster every car in the country, but I can share my knowledge and help others who share the same passion for the industry with the tips and tricks it took me years to figure out."

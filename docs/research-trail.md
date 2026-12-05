@@ -88,6 +88,18 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 - **N2, applied.** The [X-Sonic](customs/x-sonic-ron-aguirre-rialto.md) q-1 now links to the [Fabulous X54](customs/fabulous-x54-jim-logue-long-beach.md#q-1).
 - **Quick answers:** still 260.
 
+## Log, Round 60 citation fixes (Henry's check) (2026-12-05)
+
+- **Method:** The seven must-fixes were applied on this round's pages. Q98.5 and the two 1995 *Hot Rod* items were re-read before a sentence changed. The *Rockford Register Star* still refuses fetches, so that story is no longer cited. No paywall was bypassed.
+- **M1, applied.** [Ron Mangus](people/ron-mangus-bloomington-rialto-interiors.md): the title and the H1 no longer open in 1969. That year is one side of q-1 (13, or 15, or 1969). `years` still starts at 1969, with a note that it is one side of q-1 and not a settled start, so the span does not decide the question. The [people index](people/index.md), the customs [path](data/paths.yml) and the [timeline](reference/timeline.md) match.
+- **M2, applied.** "Gives It Away" is off the title, the H1 and the people index. "Ron the Stitcher" stays. The 2013 community paper calls him "the stitcher who creates fabulous interiors."
+- **M3, applied.** [Lodi and Goodguys](street-rodding/lodi-mini-nats-goodguys-meadors.md) flags the 1985 Tudor rebuild, linking [Sam Foose q-3](people/sam-foose-project-designs-santa-barbara.md#q-3) (early '80s, or the '80s, against 1985). The Foose, Sam and Chip row, Dick Magoo's row and the people-index line say the same.
+- **M4, applied.** [The Lipstick Run](street-rodding/lipstick-run-manitoba-women-1995.md): the November *Hot Rod* item names the crew and Bakersfield, and does not say they set out in May. The September diary meets them the day before its Monday, May 15 entry, and the November item places that crossing in Glenwood Springs. The line now says they were in Glenwood Springs in mid-May 1995.
+- **M5, applied.** The Lipstick Run `years` still starts at 1985, the earlier side of q-1 (she says she started the frame that year; the *Brandon Sun* has the truck on the road in 1990). A note says it is not a settled start. The span covers 1990 and does not decide the question. The title stays 1995–.
+- **M6, applied.** [Sam Foose](people/sam-foose-project-designs-santa-barbara.md): the title, the H1, the summary, the nav, the people index, the shop index, the timeline, the quick answer and the entity names no longer state "Project Designs" as the only spelling. The title says Project Design(s). The story gives both spellings. The 1970 opening stays ◐ q-2.
+- **M7, applied.** [Byron Dragway](drag-racing/byron-dragway-leek-bracket-nationals.md): the 2011 buyout cites only Q98.5, which says Leek's shares were bought out that year by BJ Vangsness. The *Register Star* footnote is gone, and so are its bibliography line and the grassroots note that treated the unread story as a source. "Who by then was a co-owner" is not in the Q98.5 story, so it came off with the paper. The people-and-companies row matches.
+- **Quick answers:** still 270.
+
 ## Log, Round 60 (the Lipstick Run, Sam Foose, Ron Mangus, Byron Dragway, Peterson Memorial Dragway; 2026-12-05)
 - **Scope:** the eighteenth round under the era-balance rule. Two leads carried from Round 59 (the Manitoba women on the 1995 Power Tour; the Foose family's shop), a trimmer who gave his tricks away, and two hometown strips the archive had not told: a Midwest strip that made bracket racing pay and a Pennsylvania runway laid over a 1920s board track.
 - **Reader mail:** no open issues labeled `triage`.

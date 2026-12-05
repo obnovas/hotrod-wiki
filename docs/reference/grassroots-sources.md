@@ -836,7 +836,7 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Archive | Round 60 status |
 |---|---|
 | Associated Press, "Drag racers reminisce about life in the fast lane" (2016) | Behind a bot check for every fetcher, with no archived copy; read as a search excerpt, so the 1966 details stay ◐. |
-| *Rockford Register Star* (rrstar.com) | Refused fetches (406); the 2011 sale story was read as a search excerpt. |
+| *Rockford Register Star* (rrstar.com) | Refused fetches (406). The 2011 sale story is not cited; the buyout line uses Q98.5. |
 | Drag Strip List (Illinois and Pennsylvania pages) | Renders in the browser only; not used. |
 | *Altoona Mirror*, 1966–77 | Not searched yet; Peterson's opening date and closing year stay ⚠. |
 | *Rockford Register Star*, 1964 and 1975–82 | Not searched yet; when the Bracket Nationals began stays ⚠. |

@@ -369,7 +369,7 @@
 | Flying Pistons | Syracuse, Ind., hot rod club (1958) | [Hoosier Road Runners](../drag-racing/indiana-small-town-clubs.md) |
 | Flynn, Dick | Spokane racer who researched nitrous oxide in 1958 and built the Thrifty system | [Deer Park](../drag-racing/deer-park-spokane-nitrous.md) |
 | Fontanini, Al | Highland, Ill., funny car racer; KK strip record holder, 1968 | [Hospitality Drag Strip](../drag-racing/kk-sports-arena-hospitality-bankruptcy.md) |
-| Foose, Sam and Chip | Sam stayed on alone in Santa Barbara at 14, ran Project Designs ◐ 1970; body and interior of Gary Meadors' '32 Tudor, 1985; Sam was Gene Winfield's shop foreman; Chip designed for Boyd Coddington, 1989–96 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md), [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md), [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md), [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
+| Foose, Sam and Chip | Sam stayed on alone in Santa Barbara at 14, ran his own shop (Project Design or Project Designs; ◐ 1970); body and interior of Gary Meadors' '32 Tudor, early '80s or 1985 [⚠](../people/sam-foose-project-designs-santa-barbara.md#q-3); Sam was Gene Winfield's shop foreman; Chip designed for Boyd Coddington, 1989–96 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md), [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md), [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md), [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
 | Foster, John | GSTA president 1954–66 | [Minnesota Dragways](../drag-racing/minnesota-dragways-coon-rapids-gsta.md) |
 | Fowler, Ted | Canyon Orchids secretary (1956); Plugs panelist (1957) | [Canyon clubs](../drag-racing/canyon-orchids-celtics-amarillo.md) |
 | Fox Valley Rod and Custom Association | Appleton-area car-club association, 1962–63 | [Road Deacons & Gas-Ketts](../drag-racing/fox-valley-road-deacons-gas-ketts.md) |
@@ -679,7 +679,7 @@
 | Lund, Milt | Ran Lund's drive-in, Petaluma; sponsored the Pacers' dragster | [Petaluma & *American Graffiti*](../media/american-graffiti-petaluma-1972.md) |
 | Madonia, Joe | First Nationals at 16, Beech Bend, 1975; 42 straight by 2017; Museum of Vanning, Hudson, Fla. | [National Truck-In](../media/national-truck-in-vans-beech-bend.md) |
 | Madrid, Sonny | Co-founder of *Lowrider*; born Yuma, 1945; died 2015 | [King and Story](../places/king-and-story-san-jose-lowrider-magazine.md) |
-| Magoo, Dick | Built the chassis of Gary Meadors' '32 Tudor, 1985 | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
+| Magoo, Dick | Built the chassis of Gary Meadors' '32 Tudor, early '80s or 1985 [⚠](../people/sam-foose-project-designs-santa-barbara.md#q-3) | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Mangus, Ron | Bloomington and Rialto, Calif., trimmer; 1992 and 2010 AMBR interiors; taught at San Bernardino Valley College | [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md) |
 | Maple Grove Raceway | Mohnton, Pa.; motorcycle drags 1957, Drag-O-Way August 1962, NHRA national 1985; sold to the Koretsky family, 2022 | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md) |
 | Marranca, Frank | Police detective who owned the *Bullitt* Mustang before the Kiernans (when bought ⚠) | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
@@ -902,7 +902,7 @@
 | Prickett, Dewitt | "Southern Negro Championship" race at Fairburn, Ga., 1960 | [Fairburn](../drag-racing/fairburn-atlanta-daily-world.md) |
 | Prieto, Don | Houma racer; $23 for 123 mph in 1960 | [LaPlace & Houma](../drag-racing/laplace-dragway-houma.md) |
 | Procipo, Al | Co-owner of Cecil County Drag-O-Way with Sonny DeCesaris, 1963 | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
-| Project Designs | Sam Foose's Santa Barbara shop, 1970 ◐ | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
+| Project Design(s) | Sam Foose's Santa Barbara shop; Fuel Curve writes Project Designs (2019) and Project Design (2018); opened 1970 ◐ | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
 | Prudhomme, Don | "The Snake"; Road Kings, Greer-Black-Prudhomme, Leong's Hawaiian, Hot Wheels; won Top Fuel at Bristol, 1967 | [Don Prudhomme](../people/don-prudhomme.md), [Roland Leong](../people/roland-leong.md), [Keith Black](../people/keith-black.md), [Tom McEwen](../people/tom-mcewen.md), [Bristol Dragway](../drag-racing/bristol-dragway-thunder-valley-ihra.md) |
 | Prufer, Tom | Oakland entrant since 1959 | [Show & Custom Voices](../voices/show-custom-voices.md) |
 | Pueblo Motor Sports, Inc. | Non-profit that raised money for Pueblo's strip (opened 1976) | [Mountain View & Colorado](../drag-racing/mountain-view-erie-colorado-strips.md) |
@@ -1145,7 +1145,7 @@
 | United Lowrider Council of San Jose | Council whose history page tells the King and Story story | [King and Story](../places/king-and-story-san-jose-lowrider-magazine.md) |
 | Van Daalwyk, Joseph | Kaukauna builder; KK Sports Arena president, 1968–70 | [KK Sports Arena](../drag-racing/kk-sports-arena-kaukauna.md), [Hospitality Drag Strip](../drag-racing/kk-sports-arena-hospitality-bankruptcy.md) |
 | VanderLey, Paul | Biloxi racer; Division IV title, 1976; family pit crew | [Biloxi Dragway](../drag-racing/biloxi-dragway-gulf-coast.md) |
-| Vangsness, BJ | Byron Dragway co-owner; bought out Ron Leek's shares, 2011 | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
+| Vangsness, BJ | Bought out Ron Leek's shares in Byron Dragway, 2011 | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
 | Vanke, Arlen | Akron racer | [Arlen Vanke](../people/arlen-vanke.md), [Quaker City](../drag-racing/quaker-city-salem.md) |
 | Varner, Don | Salinas striper at Lacey's shop who encouraged Rod Powell; built the Silhouette with Cushenbery, 1962 | [Rod Powell](../people/rod-powell-salinas-flames.md), [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md) |
 | Vasquez, Jr. | Sedalia Drag-Ons president; letter to the editor (1958) | [Sedalia Drag-Ons](../drag-racing/sedalia-drag-ons.md) |

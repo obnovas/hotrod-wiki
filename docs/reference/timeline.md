@@ -514,7 +514,8 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1969 | Ronnie Sox runs a preproduction 440 Six-Barrel Road Runner 13.02 at 111.52 at Cecil County, "the traction capital" ⚠ | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
 | 1969 | Grivins hosts the first Popular Hot Rodding Nationals at Martin, later an August fixture | [Martin Dragway](../drag-racing/martin-dragway-us-131-grivins.md) |
 | 1969 | At U.S. 30, a Vespa with a 427 races Terry Hedrick's Supernova; the Coca-Cola Cavalcade of Stars begins at U.S. 30 (to 1976) | [U.S. 30 Dragstrip](../drag-racing/us-30-dragstrip-hobart-indiana.md) |
-| 1969 | Ron Leek acquires Byron Dragway; Ron Mangus starts his stitching career under his brother Ernie Yanez | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md), [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md) |
+| 1969 | Ron Leek acquires Byron Dragway | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
+| 1969 ⚠ | Ron Mangus's book and a 2013 paper date his stitching career to this year (he also says he started at 13, and at 15) | [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md) |
 | 1970 | First NSRA Street Rod Nationals, Peoria. Vanke in Pro Stock | [Peoria](../eras/1970s-street-rod-nationals.md), [Vanke](../people/arlen-vanke.md) |
 | 1970 | Ralph Guldahl profiles Charley Card; SEMA's photograph shows a brand-new 30,000-square-foot store on Honest Street, and Card is the second SEMA Hall of Fame inductee | [Honest Charley](../companies/honest-charley-speed-shop.md) |
 | 1970 | KK Sports Arena, Inc. files for bankruptcy ($780,799 in debts) and closes (July 17–18); auction in November | [Hospitality Drag Strip](../drag-racing/kk-sports-arena-hospitality-bankruptcy.md) |
@@ -526,7 +527,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1970 ◐ | *Vanishing Point* filmed from Denver to Goldfield, Nev.; at Cisco, Utah, a witness's slides show the 1967 Camaro used in the crash, loaded with dynamite, and two bulldozers (June, by his account) | [*Vanishing Point*](../media/vanishing-point-cisco-goldfield-1970.md) |
 | 1970 | Richard Ruth builds three '55 Chevys for *Two-Lane Blacktop* in North Hollywood; the director has them primered; filming starts in August | [*Two-Lane Blacktop* car](../media/two-lane-blacktop-interior-car-walt-bailey.md) |
 | 1970 | Rod Powell quits working for others and opens his own paint shop in Salinas, Calif. | [Rod Powell](../people/rod-powell-salinas-flames.md) |
-| 1970 ◐ | Sam Foose opens Project Designs in Santa Barbara | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
+| 1970 ◐ | Sam Foose opens his own shop in Santa Barbara (Fuel Curve: Project Designs, or Project Design) | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
 | 1971 | 2nd Street Rod Nationals, Memphis | [NSRA](../street-rodding/nsra-early-nationals.md) |
 | 1971 | W.R. Grace buys Mr. Gasket | [Mr. Gasket](../companies/mr-gasket.md) |
 | 1971 | *Street Rod* magazine Vol. 1 No. 1 (Oct), Portland: Bruce Miller & Bruce Craig | [*Street Rod*](../media/street-rod-magazine-portland.md) |

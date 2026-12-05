@@ -1406,7 +1406,7 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [local] Naomi Bonman, *Inland Empire Community Newspapers*, January 31, 2013, p. A14. https://iecn.com/archives/archive/WEB2013/1:31:13%20web%20pages/IECN14.pdf
 - [mag] Ron Mangus and Gary D. Smith, *Ford Roadster Custom Interiors* (California Bill's Automotive Handbooks), "About the Authors"; Gray Baskerville, "Gold Dust Twins," *Hot Rod*, June 1992. https://www.hotrod.com/features/gold-dust-twins-june-1992-982-1559-60-1
 - [oral] "Byron Dragway Documentary," Byron Dragway (YouTube), March 14, 2021, with BJ Vangsness; the Robertson family's letter to the Byron Dragway community, August 19, 2022. https://byrondragway.com/a-letter-to-the-byron-dragway-community/
-- [local] Mark Charvat, Q98.5, August 7, 2017; WIFR, July 11, 2019; Doug Goodman, *Rockford Register Star*, April 12, 2011 (search excerpt). https://q985online.com/the-byron-dragway-is-for-sale/
+- [local] Mark Charvat, Q98.5, August 7, 2017; WIFR, July 11, 2019. https://q985online.com/the-byron-dragway-is-for-sale/
 - [mag] Jim Donnelly with Steve Reyes, "Byron Bracket Blitzkrieg," *Hemmings*, September 23, 2018. https://www.hemmings.com/stories/byron-bracket-blitzkrieg/
 - [local] "Local racing history featured at Tyrone Area History Museum," TyronePA.com, September 20, 2003; WTAJ News, June 27, 2023; Lightner Communications, June 29, 2023; Associated Press, 2016 (search excerpt). https://tyronepa.com/?p=45832
 - [oral] Jim Amos, *Ghost Drag Strip Stories*, Peterson Memorial Dragway segment, Bee On Video (YouTube), October 16, 2016. https://www.youtube.com/watch?v=yHoB98Wnk98
