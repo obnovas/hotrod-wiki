@@ -825,5 +825,23 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 60 additions
+- Three women's own accounts on hometown TV and in the hometown paper: Liz Kitzul, Barb Balanyk and Kathy Milne in a Brandon TV segment (recorded before 2007) and to CTV News Winnipeg (2025), with *The Brandon Sun* (2022) → [The Lipstick Run](../street-rodding/lipstick-run-manitoba-women-1995.md).
+- A trimmer's own telling, on a podcast recorded at the Grand National Roadster Show (2025) and in his written answers to a trimmers' trade blog (2011), with an Inland Empire community paper (2013) → [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md).
+- A strip's own documentary and its new owners' letter: Byron Dragway (2021, 2022), with Rockford radio and TV → [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md).
+- A small-town history museum exhibit and a reunion notice: TyronePA.com on the Tyrone Area Historical Society's racing exhibit (2003), a former racer to WTAJ (2023) and Lightner Communications (2023) → [Peterson Memorial Dragway](../drag-racing/peterson-memorial-dragway-tipton.md).
+- The Sam Foose page rests on Goodguys' Fuel Curve, *Hemmings* and *Classic American*, largely from Chip Foose's memories; it carries no Grassroots badge → [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md).
+
+### Round 60 status
+| Archive | Round 60 status |
+|---|---|
+| Associated Press, "Drag racers reminisce about life in the fast lane" (2016) | Behind a bot check for every fetcher, with no archived copy; read as a search excerpt, so the 1966 details stay ◐. |
+| *Rockford Register Star* (rrstar.com) | Refused fetches (406); the 2011 sale story was read as a search excerpt. |
+| Drag Strip List (Illinois and Pennsylvania pages) | Renders in the browser only; not used. |
+| *Altoona Mirror*, 1966–77 | Not searched yet; Peterson's opening date and closing year stay ⚠. |
+| *Rockford Register Star*, 1964 and 1975–82 | Not searched yet; when the Bracket Nationals began stays ⚠. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

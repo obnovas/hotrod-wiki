@@ -104,7 +104,7 @@ The Deuce got one more rebuild, in 1985: a new chassis by Dick Magoo, a chopped 
 
 Gary Meadors died December 27, 2015, at his home in Cave Creek, Arizona.[^aw] His son Marc, by then running Goodguys, told that same feature the yellow sedan had covered at least 200,000 miles.[^leg] It is still the car on the logo: the one that broke down on the way home from Paradise, in the year a Fremont club put on its first weekend in Lodi.
 
-*See also:* [NSRA and the Early Nationals](nsra-early-nationals.md); [The Street Rod Nationals](../eras/1970s-street-rod-nationals.md); [Back to the 50's](back-to-the-50s-msra-st-paul-1974.md), another club's rehearsal that became a giant; [Hot August Nights](../media/hot-august-nights-reno-1986.md); [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md), whom Meadors called the founding father of the street-rod movement.
+*See also:* [NSRA and the Early Nationals](nsra-early-nationals.md); [The Street Rod Nationals](../eras/1970s-street-rod-nationals.md); [Back to the 50's](back-to-the-50s-msra-st-paul-1974.md), another club's rehearsal that became a giant; [Hot August Nights](../media/hot-august-nights-reno-1986.md); [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md), whom Meadors called the founding father of the street-rod movement; [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md), who did the metal on the Tudor.
 
 ## Open questions & disputed details
 

@@ -2766,3 +2766,46 @@ highlights:
     added: '2026-12-04'
     eras: [1970s]
     regions: [Midwest]
+
+  - id: lipstick-flamed-pumps
+    headline: Flamed pumps in Arvada
+    teaser: On the 1995 Lipstick Run, three Manitoba women drove their own hot rods to Bakersfield with
+      no men in a chase car. In Arvada, Colo., an illustrator flamed a pair of white pumps for Liz Kitzul.
+    link: street-rodding/lipstick-run-manitoba-women-1995.md
+    evidence: flamed a pair of white pumps for Kitzul
+    source_type: Trade press
+    confidence: Medium
+    flag: none
+    grassroots: false
+    added: '2026-12-05'
+    eras: [1990s]
+    regions: [National]
+
+  - id: byron-five-dollar-paper
+    headline: Five dollars to pick up paper
+    teaser: BJ Vangsness was paid $5 in the 1970s to pick up paper at Byron Dragway in Illinois. In 2011
+      he bought out Ron Leek's shares, and he and his wife Rhonda ran the strip for more than 30 years.
+    link: drag-racing/byron-dragway-leek-bracket-nationals.md
+    evidence: being paid $5 in the 1970s to pick up paper
+    source_type: Oral history
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-05'
+    eras: [1970s, 2010s]
+    regions: [Midwest]
+
+  - id: peterson-board-track-plaques
+    headline: Plaques from the wooden track
+    teaser: Peterson Memorial Dragway ran from 1966 on an airport runway laid over the ground of the 1920s
+      Altoona Speedway, a wooden board track. A 2003 Tyrone exhibit showed a dragway jacket and pieces of
+      the old track made into plaques.
+    link: drag-racing/peterson-memorial-dragway-tipton.md
+    evidence: a few pieces of the original wooden track, made into plaques
+    source_type: Local history site
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-05'
+    eras: [1920s, 1960s]
+    regions: [Northeast]

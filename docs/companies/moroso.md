@@ -95,7 +95,7 @@ At its 30th anniversary, the company says, his son Rick became president in 1997
 
 He had started in a basement in Greenwich. He sold race parts. He bought the track because there were too many industrial parks and not enough racetracks.
 
-*See also:* [The Web of Influence](web-of-influence.md).
+*See also:* [The Web of Influence](web-of-influence.md); [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md), whose Bracket Nationals inspired Moroso's five-day bracket race.
 
 ## Open questions & disputed details
 

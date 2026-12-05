@@ -4,6 +4,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 
 | Year | Event | Article |
 |---|---|---|
+| 1923 | The Altoona Speedway, a mile-and-a-quarter wooden board track, opens near Tipton, Pa., later the ground of Peterson Memorial Dragway | [Peterson Memorial Dragway](../drag-racing/peterson-memorial-dragway-tipton.md) |
 | 1924 | Blackie Gold, 10, starts as a grease monkey at Fortner & Loud Ford, Pasadena (his recollection) | [Blackie Gold](../voices/blackie-gold.md) |
 | 1927 | Gene Winfield born in Springfield, Mo. (June 16); the family moves to Modesto two years later | [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md) |
 | 1928–1945 | Ed Winfield files at least ten U.S. patents (carburetors, heads, blocks) | [Patents](patents.md), [Winfield](../people/ed-winfield.md) |
@@ -42,6 +43,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1948 | Denver street racers advertise a meeting at Wyman Elementary; over 220 come. The Denver Timing Association is incorporated Apr 9, 1949 | [Denver & Bandimere](../drag-racing/denver-timing-association-bandimere.md) |
 | 1948 | Honest Charley Speed Shop is dated to 1948; the McCallie Avenue opening is a mid-1950s memory ⚠; Card hand-draws the catalog, and SEMA calls him one of the first to publish one | [Honest Charley](../companies/honest-charley-speed-shop.md) |
 | 1948 | Broadway Speedway opens off Maynardville Highway, Knoxville, Tenn., with midget racing (May) | [Broadway Speedway](../drag-racing/broadway-speedway-knoxville-eddie-harvey.md) |
+| 1948 ⚠ | Sam Foose, 14, stays on alone in Santa Barbara when his family moves away (to Arizona or Los Angeles ⚠) | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
 | 1949 | SCTA's first Bonneville meet. Johansen's twin-tank streamliner runs 147.54 | [Howard Johansen](../people/howard-johansen.md) |
 | 1949 | Apr 10: Fran Hernandez beats Tom Cobbs at Goleta (nitro '32 coupe) | [Fran Hernandez](../people/fran-hernandez.md) |
 | 1949 ◐ | Hono-Kai Timing Association formed in Honolulu, about 20 members; a Navy roadway for drags until the authorities refuse (via *Best Hot Rods*, 1952) | [Kahuku & Hawaii Raceway Park](../drag-racing/kahuku-point-hawaii-drag-strip.md) |
@@ -427,6 +429,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1964 | Shuffletown Dragway is paved | [Shuffletown](../drag-racing/shuffletown-dragway-charlotte.md) |
 | 1964 ⚠ | Hawaii Raceway Park opens at Campbell Industrial Park, Oahu, on the Fourth of July weekend; Wally Parks helps christen it (a local history page dates the dirt oval to 1962 and the strip to 1963 ⚠) | [Hawaii Raceway Park](../drag-racing/hawaii-raceway-park-campbell-industrial-park.md) |
 | 1964 | George Barris calls Tom Daniel on a Friday evening; his overnight sketches become the Munster Koach and the Drag-U-La, built in 21 days | [Tom Daniel](../people/tom-daniel-munster-koach-red-baron.md) |
+| 1964 | Byron Dragway opens near Rockford, Ill. (July 4); the track's documentary calls it the first four-lane strip ◐ | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
 | 1965 | Johansens retire; Jerry Johansen takes over Howard's | [Howard Johansen](../people/howard-johansen.md) |
 | 1965 | Gays' *Infinity* GTO Funny Car debuts (July 3, Dickinson). Hassel moves to Florida for Crane Cams. Virgil Cates's NHRA Comp title | [Houston Freeway](../drag-racing/houston-freeway-dragstrip.md), [Ohio Gassers](../places/ohio-gassers.md) |
 | 1965 | First annual MVTA Rod and Custom Show, Twin Falls (July 24–25) | [Twin Falls](../places/twin-falls-main-avenue.md) |
@@ -469,6 +472,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1966 | Larry Watson sells his shop to act in Mexico; two impostor "Watson" shops open while he is gone | [Larry Watson](../people/larry-watson-bellflower-paint.md) |
 | 1966 | Barris files his Batmobile design patent (Mar 11; D205,998 issued Oct 18) | [Batmobile copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), [Patents](patents.md) |
 | 1966 ◐ | Papers filed June 27 for a strip fifteen miles west of Odessa ◐; the track's own history dates Penwell Raceway to September | [Odessa & Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md) |
+| 1966 ⚠ | Peterson Memorial Dragway opens on Paul Peterson's airport runway at Tipton, Pa. (Sept 4–5 or Sept 18 ⚠) | [Peterson Memorial Dragway](../drag-racing/peterson-memorial-dragway-tipton.md) |
 | 1967 | Hill brothers' Red Baron Willys built in 11 days. "WE'RE SORRY" letter | [Red Baron](../cars/hill-bros-red-baron.md) |
 | 1967 | Minnesota Street Rod Association formed | [Upper Midwest](../places/upper-midwest.md) |
 | 1967 | First SEMA trade show, Dodger Stadium (98 booths), produced by Dick Wells with Ray Brock and Alex Xydias | [Dick Wells](../people/dick-wells.md) |
@@ -510,6 +514,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1969 | Ronnie Sox runs a preproduction 440 Six-Barrel Road Runner 13.02 at 111.52 at Cecil County, "the traction capital" ⚠ | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
 | 1969 | Grivins hosts the first Popular Hot Rodding Nationals at Martin, later an August fixture | [Martin Dragway](../drag-racing/martin-dragway-us-131-grivins.md) |
 | 1969 | At U.S. 30, a Vespa with a 427 races Terry Hedrick's Supernova; the Coca-Cola Cavalcade of Stars begins at U.S. 30 (to 1976) | [U.S. 30 Dragstrip](../drag-racing/us-30-dragstrip-hobart-indiana.md) |
+| 1969 | Ron Leek acquires Byron Dragway; Ron Mangus starts his stitching career under his brother Ernie Yanez | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md), [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md) |
 | 1970 | First NSRA Street Rod Nationals, Peoria. Vanke in Pro Stock | [Peoria](../eras/1970s-street-rod-nationals.md), [Vanke](../people/arlen-vanke.md) |
 | 1970 | Ralph Guldahl profiles Charley Card; SEMA's photograph shows a brand-new 30,000-square-foot store on Honest Street, and Card is the second SEMA Hall of Fame inductee | [Honest Charley](../companies/honest-charley-speed-shop.md) |
 | 1970 | KK Sports Arena, Inc. files for bankruptcy ($780,799 in debts) and closes (July 17–18); auction in November | [Hospitality Drag Strip](../drag-racing/kk-sports-arena-hospitality-bankruptcy.md) |
@@ -521,6 +526,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1970 ◐ | *Vanishing Point* filmed from Denver to Goldfield, Nev.; at Cisco, Utah, a witness's slides show the 1967 Camaro used in the crash, loaded with dynamite, and two bulldozers (June, by his account) | [*Vanishing Point*](../media/vanishing-point-cisco-goldfield-1970.md) |
 | 1970 | Richard Ruth builds three '55 Chevys for *Two-Lane Blacktop* in North Hollywood; the director has them primered; filming starts in August | [*Two-Lane Blacktop* car](../media/two-lane-blacktop-interior-car-walt-bailey.md) |
 | 1970 | Rod Powell quits working for others and opens his own paint shop in Salinas, Calif. | [Rod Powell](../people/rod-powell-salinas-flames.md) |
+| 1970 ◐ | Sam Foose opens Project Designs in Santa Barbara | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
 | 1971 | 2nd Street Rod Nationals, Memphis | [NSRA](../street-rodding/nsra-early-nationals.md) |
 | 1971 | W.R. Grace buys Mr. Gasket | [Mr. Gasket](../companies/mr-gasket.md) |
 | 1971 | *Street Rod* magazine Vol. 1 No. 1 (Oct), Portland: Bruce Miller & Bruce Craig | [*Street Rod*](../media/street-rod-magazine-portland.md) |
@@ -576,6 +582,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1975 | Third National Truck-In at Beech Bend Park, Bowling Green, Ky. (July): more than 4,500 vans come | [National Truck-In](../media/national-truck-in-vans-beech-bend.md) |
 | 1975 | The York Airport property is sold to York Building Products | [York U.S. 30 Drag-O-Way](../drag-racing/york-us-30-dragway-thomasville.md) |
 | 1975 ⚠ | The Intruders are founded in Phoenix (or 1976); by Jimmy Arbizu's account, Arizona's first all-lowrider club | [The Intruders](../places/intruders-phoenix-lowriders-cruising.md) |
+| 1975 ⚠ | First U.S. Bracket Nationals at Byron, by the track's account (*Hemmings*: the early 1980s) | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
 | 1976 | Competition Cams formed by six partners, producing out of RHS's warehouse | [COMP Cams & RHS](../companies/comp-cams-rhs.md) |
 | 1976 | Kanawha Valley Drag Strip closes | [Winfield, W.Va.](../drag-racing/kanawha-valley-drag-strip-winfield.md) |
 | 1976–77 | Minot's Bob Struksnes finishes fourth, then third, in NHRA Top Fuel | [North Dakota](../drag-racing/north-dakota-minot-borrowed-strips.md) |
@@ -662,6 +669,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1989 | Toby Halicki is killed by a falling pole while filming *Gone in 60 Seconds II* in Tonawanda, N.Y. (Aug 20) | [Eleanor](../media/eleanor-halicki-gone-in-60-seconds.md) |
 | 1989 | The Turkey Run moves into the Daytona International Speedway infield with more than 1,500 show cars | [Turkey Run](../street-rodding/daytona-turkey-run-sarjeant.md) |
 | 1989 ⚠ | *Hot Rod* names Boyd Coddington its person of the year (1988 by the *Los Angeles Times* ⚠) | [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md) |
+| 1989 | Ron Mangus opens Custom Auto Interiors in Bloomington, Calif. | [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md) |
 | 1990 | Modesto passes anti-cruising ordinances (Mar 27) | [Modesto](../places/modesto.md) |
 | 1990 | Honest Charley Speed Shop closes; Coker Tire revives the name in 1998 | [Honest Charley](../companies/honest-charley-speed-shop.md) |
 | 1990 ◐ | Sue Martin buys a failing Dallas upholstery shop for $4,500: ASM Auto Upholstery | [Sue Martin & Kim Kemp-Mason](../people/sue-martin-kim-kemp-mason-trimmers.md) |
@@ -673,6 +681,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1992 | Dave's Dream is blessed at El Santuario de Chimayó and shipped to the Smithsonian (April) | [Dave's Dream](../customs/daves-dream-chimayo-lowrider.md) |
 | 1992 | Bill and Joyce Smith start the collection that becomes the Museum of American Speed, Lincoln | [Speedway Motors](../companies/speedway-motors-lincoln.md) |
 | 1992 | Bobby Alloway opens Alloway's Hot Rod Shop in Louisville, Tenn. | [Shades of the Past](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md) |
+| 1992 | Dennis Varni's '29 highboy, trimmed by Ron Mangus in tan Connolly leather, wins America's Most Beautiful Roadster | [Ron Mangus](../people/ron-mangus-bloomington-rialto-interiors.md) |
 | 1993 | Mark Stielow's white '69 Camaro runs the One Lap of America, burns at Michigan International Speedway, then wins *Car Craft*'s Real Street Eliminator in St. Louis | [Pro-Touring](../eras/1990s-pro-touring-garage-engineers.md) |
 | 1993 | Pat Joffrion, back after 21 years, borrows a helmet and races his Corvette at State Capitol Raceway | [No Problem Raceway](../drag-racing/no-problem-raceway-belle-rose-joffrion.md) |
 | 1993 | Shades of the Past moves to a leased pasture, home for 17 years | [Shades of the Past](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md) |
@@ -682,6 +691,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1995 | Starbird founds the National Rod & Custom Car Hall of Fame Museum, Afton, Okla. | [Darryl Starbird](../people/darryl-starbird-wichita-show-man.md) |
 | 1995 | The NSRA holds its Nationals at the New York State Fairgrounds, its only Syracuse meet; 10,000 cars | [Syracuse Nationals](../street-rodding/syracuse-nationals-oconnor.md) |
 | 1995 | The first Hot Rod Power Tour leaves the Petersen (May 13); Goodland, Kan.'s vo-tech school opens its shop to the tour (May 15) | [Power Tour & Goodland](../media/power-tour-goodland-kansas-1995.md) |
+| 1995 | The first Lipstick Run: three Manitoba women drive their own hot rods 5,155 miles to the NSRA Western Nationals in Bakersfield and back | [The Lipstick Run](../street-rodding/lipstick-run-manitoba-women-1995.md) |
 | 1996 | The first Cruisin' the Coast on the Mississippi Gulf Coast: 374 cars at three venues | [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md) |
 | 1996 | The Boydster wins America's Most Beautiful Roadster at Oakland (January) | [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md) |
 | 1996 | Bruton Smith buys Bristol's speedway and dragway | [Bristol Dragway](../drag-racing/bristol-dragway-thunder-valley-ihra.md) |
@@ -742,6 +752,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2011 | David Coterel buys Kil-Kare after Dick Chrysler's death | [Kil-Kare](../drag-racing/kil-kare-dragway-xenia.md) |
 | 2011 | Seven gassers show up for the Southeast Gassers Association's first race, at Greer | [Greer Dragway](../drag-racing/greer-dragway-jaycees-south-carolina.md) |
 | 2011 | Tulsa Raceway Park's land is sold for $3.425 million; Todd Martin and Keith Haney lease the track back for five years (Nov); Run to the Sun returns to the old Myrtle Square Mall site | [Tulsa Raceway Park](../drag-racing/tulsa-raceway-park-southwest-raceway.md), [Run to the Sun](../street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md) |
+| 2011 | BJ Vangsness buys out Ron Leek's shares in Byron Dragway | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
 | 2012 | The first Race of Gentlemen, on the sand at Allenhurst and Loch Arbour, N.J. (Oct 20); Sandy comes ashore nine days later | [Race of Gentlemen](../drag-racing/race-of-gentlemen-oilers-jersey-shore.md) |
 | 2012 | Ten rat rods leave Mahtowa for Las Vegas on Labor Day; 14 by the end of the trip | [Rat rod shows](../customs/rat-rod-shows-saugerties-mahtowa.md) |
 | 2013 | Gila River Indian Community declines to renew Firebird's lease (Jan); by July, Dick Hahne takes over as Wild Horse Pass Motor Sports Park | [Firebird (Chandler)](../drag-racing/firebird-international-raceway-chandler.md) |
@@ -766,6 +777,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2018 | The Kiernans' *Bullitt* Mustang is shown at the Detroit auto show (Jan 14) | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
 | 2018 ◐ | Gene Winfield breaks his hip chopping a top at a show in Lahti, Finland (Sept); fans' fundraiser brings him home Oct 28 | [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md) |
 | 2018 ⚠ | Drag racing ends at Raceway Park, Englishtown (after 2017 by one account ⚠) | [Raceway Park](../drag-racing/raceway-park-englishtown-napp-family.md) |
+| 2018 | Sam Foose dies (Nov) | [Sam Foose](../people/sam-foose-project-designs-santa-barbara.md) |
 | 2019 | State historic markers go up at Milton, Vt. (Aug 17), and at the Kanawha Valley Drag Strip site, Winfield, W.Va. | [Milton, Vt.](../drag-racing/milton-speedway-vermont.md), [Winfield, W.Va.](../drag-racing/kanawha-valley-drag-strip-winfield.md) |
 | 2019 | Warren County votes to widen 1,650 feet of Beech Bend Road for LS Fest traffic (Nov 15) | [LS Fest](../media/ls-fest-beech-bend-bowling-green.md) |
 | 2019 | Run to the Sun registers 3,323 cars and trucks from 27 states and Canada | [Run to the Sun](../street-rodding/run-to-the-sun-pee-dee-street-rodders-myrtle-beach.md) |
@@ -785,10 +797,12 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2022 | Art Morrison sells the controlling interest in his Fife shop to his engineer, Matt Jones (July) | [Art Morrison Enterprises](../companies/art-morrison-enterprises-fife.md) |
 | 2022 | The Stauffers sell Maple Grove to the Koretsky family (April); the 20th Rat Fink Reunion in Manti (June 2–4) | [Maple Grove](../drag-racing/maple-grove-raceway-stauffer-mohnton.md), [Rat Fink Reunion](../customs/rat-fink-reunion-manti-utah.md) |
 | 2022 | The last Shades of the Past Hot Rod Roundup; the giveaway '32 highboy goes to entry No. 955 | [Shades of the Past](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md) |
+| 2022 | Byron Dragway closes (Aug 12) and is bought by the Robertson family | [Byron Dragway](../drag-racing/byron-dragway-leek-bracket-nationals.md) |
 | 2023 | Firebird International Raceway, then Wild Horse Pass, is renamed Firebird Motorsports Park (Dec) | [Firebird (Chandler)](../drag-racing/firebird-international-raceway-chandler.md) |
 | 2023–24 | CA AB 436 (Alvarez) chaptered Oct 13, 2023; effective Jan 1, 2024—removes local authority to ban cruising; repeals VC 24008 | [Cruise Nights](../places/cruising-overview.md) |
 | 2023 | Atco Dragway closes (July 18), leaving Island Dragway as New Jersey's last drag strip | [Atco & Strato Rods](../drag-racing/atco-strato-rods-south-jersey.md), [Island Dragway](../drag-racing/island-dragway-great-meadows.md) |
 | 2023 | Greybull's resurfaced crosswind runway proves "slicker than heck"; the club drags move to Powell | [Greybull & Cheyenne](../drag-racing/greybull-cheyenne-wyoming-strips.md) |
+| 2023 | First Peterson Memorial Drag Reunion, Altoona (July 1) | [Peterson Memorial Dragway](../drag-racing/peterson-memorial-dragway-tipton.md) |
 | 2024 | Rapid Shifters and Counts of the Cobblestone run the second Vintage Dirt Drags at Bandit Speedway, Box Elder, S.D. | [Sioux Falls & S.D. clubs](../drag-racing/sioux-falls-south-dakota-clubs.md) |
 | 2024 | The Simon grandchildren reopen Kansas International Dragway themselves | [M-N Raceway](../drag-racing/m-n-raceway-wichita-simon-farm.md) |
 | 2024 | Mississippi's House Bill 349 bans squatted trucks (April) | [Slamfest & Scrapin' the Coast](../customs/slamfest-scrapin-the-coast-gulf-trucks.md) |

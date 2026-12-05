@@ -112,7 +112,7 @@ The traffic still went right past one farm half a mile east. Matile wrote that v
 
 The last word went to a mapmaker. The U.S. Geological Survey's 1973 Yorkville Quadrangle map showed the raceway as a "Landing Strip." In the 1990s, Matile wrote, a USGS cartographer stopped at the *Ledger-Sentinel*, where Matile was editor, and asked if any errors needed fixing. Matile told him the landing strip was the old Oswego Drag Raceway.[^hotf] Harry Warner of Harry's Auto Repair was holding the ninth Drag Raceway Reunion in 2014, and the 19th was held beside the village's amphitheater in September 2025.[^cm14][^sl26] Across the country, racers had taken over old airfields. In Oswego they built a drag strip on a farm, and the government mistook it for an airfield.
 
-*See also:* [Kingdon Drag Strip](kingdon-drag-strip-lodi.md), an airfield that stayed one under the drag strip; [the upset at Cordova](detroit-cordova.md), where a reunion visitor watched Arnie Beswick run; [Half Day and the ATAA](half-day-ataa-maremont.md), an earlier Chicago-area strip; [Great Lakes Dragaway](great-lakes-dragaway-union-grove.md), another club-built strip of 1955.
+*See also:* [Kingdon Drag Strip](kingdon-drag-strip-lodi.md), an airfield that stayed one under the drag strip; [the upset at Cordova](detroit-cordova.md), where a reunion visitor watched Arnie Beswick run; [Half Day and the ATAA](half-day-ataa-maremont.md), an earlier Chicago-area strip; [Great Lakes Dragaway](great-lakes-dragaway-union-grove.md), another club-built strip of 1955; [Byron Dragway](byron-dragway-leek-bracket-nationals.md), whose owner Ron Leek also ran Oswego.
 
 ## Open questions & disputed details
 

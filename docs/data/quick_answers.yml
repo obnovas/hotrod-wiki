@@ -1293,6 +1293,23 @@ themes:
         link: drag-racing/dunn-benson-broadslab-dragstrip-parker.md
         also: [drag-racing/north-carolina-drag-strip-debate-1956.md, drag-racing/shuffletown-dragway-charlotte.md]
         flag: drag-racing/dunn-benson-broadslab-dragstrip-parker.md#q-2
+      - id: byron-bracket-nationals
+        q: What were the U.S. Bracket Nationals at Byron?
+        a: >-
+          A big-money bracket race that Ron Leek put on at Byron Dragway in Illinois for the weekend doorslammer racer, by
+          photographer Steve Reyes's account the biggest, highest-paying event of its kind in the country. When it began
+          is told two ways ⚠ (see Open questions).
+        link: drag-racing/byron-dragway-leek-bracket-nationals.md
+        also: [drag-racing/oswego-drag-raceway-illinois.md, companies/moroso.md]
+        flag: drag-racing/byron-dragway-leek-bracket-nationals.md#q-1
+      - id: peterson-board-track-ground
+        q: Where did Altoona-area racers drag race from 1966?
+        a: >-
+          At Peterson Memorial Dragway, on an airport runway at Tipton, Pa., laid over the ground of the 1920s Altoona
+          Speedway board track. Its opening date is told two ways ⚠ (see Open questions), and it closed in the 1970s.
+        link: drag-racing/peterson-memorial-dragway-tipton.md
+        also: [drag-racing/york-us-30-dragway-thomasville.md, drag-racing/mason-dixon-dragway-boonsboro-wachter.md]
+        flag: drag-racing/peterson-memorial-dragway-tipton.md#q-2
       - id: odessa-penwell
         q: Where did Odessa, Texas, drag race?
         a: >-
@@ -1833,6 +1850,33 @@ themes:
           She died on October 30, 2026.
         link: people/sue-martin-kim-kemp-mason-trimmers.md
         also: [people/don-angland-jay-peterson-trim-shops.md, people/tony-nancy-sherman-oaks-trimmer.md]
+      - id: lipstick-run-women
+        q: What was the Lipstick Run?
+        a: >-
+          A road trip by three Manitoba women, Liz Kitzul, Kathy Milne and Barb Balanyk, who in 1995 drove their own hot rods
+          5,155 miles to the NSRA Western Nationals in Bakersfield and back with no men in a chase car. How it began is
+          told by one source so far ◐ (see Open questions).
+        link: street-rodding/lipstick-run-manitoba-women-1995.md
+        also: [media/power-tour-goodland-kansas-1995.md, people/sue-martin-kim-kemp-mason-trimmers.md]
+        flag: street-rodding/lipstick-run-manitoba-women-1995.md#q-2
+      - id: sam-foose-santa-barbara
+        q: Who was Sam Foose?
+        a: >-
+          Chip Foose's father, a Santa Barbara metal and paint man who stayed on alone at 14 when his family moved away,
+          built full-size cars for AMT and safety prototypes for Minicars, and ran his own shop, Project Designs. Where his
+          family went is told two ways ⚠ (see Open questions).
+        link: people/sam-foose-project-designs-santa-barbara.md
+        also: [people/gene-winfield-modesto-fade-mojave.md, street-rodding/lodi-mini-nats-goodguys-meadors.md]
+        flag: people/sam-foose-project-designs-santa-barbara.md#q-1
+      - id: ron-mangus-gives-it-away
+        q: Who is Ron Mangus?
+        a: >-
+          A trimmer who learned in his brother Ernie Yanez's shop in Bloomington, Calif., opened his own in 1989, trimmed the
+          1992 America's Most Beautiful Roadster, and then wrote a how-to book and taught upholstery at San Bernardino Valley
+          College. How old he was when he started is told two ways ⚠ (see Open questions).
+        link: people/ron-mangus-bloomington-rialto-interiors.md
+        also: [people/tony-nancy-sherman-oaks-trimmer.md, people/sue-martin-kim-kemp-mason-trimmers.md]
+        flag: people/ron-mangus-bloomington-rialto-interiors.md#q-1
       - id: alexander-brothers-freeway
         q: Who were the Alexander Brothers, and why did their Detroit shop close?
         a: >-

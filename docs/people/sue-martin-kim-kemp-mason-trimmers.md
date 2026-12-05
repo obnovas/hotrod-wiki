@@ -89,7 +89,7 @@ Kimberly Kemp-Mason was born at the naval air station hospital on Whidbey Island
 
 Martin died at home on October 30, 2026, after a battle with cancer. Her family's statement on the shop's page said that she had faced barriers "as a woman, an immigrant, and a minority."[^hr26] The trade site that had interviewed her in 2013 closed its obituary on her answer about what car people should know.[^hr26] She had built ASM on general repairs, dealer accounts and word of mouth before the cameras came, and the answer fit the shop as well as the show: one man's junk turned into another man's treasure.[^hr13]
 
-*See also:* [A Street Rod Wife and a Two-Year Wait](don-angland-jay-peterson-trim-shops.md), two more trim shops known by word of mouth; [Tony Nancy](tony-nancy-sherman-oaks-trimmer.md), the Sherman Oaks trimmer of the 1950s and '60s.
+*See also:* [A Street Rod Wife and a Two-Year Wait](don-angland-jay-peterson-trim-shops.md), two more trim shops known by word of mouth; [Tony Nancy](tony-nancy-sherman-oaks-trimmer.md), the Sherman Oaks trimmer of the 1950s and '60s; [Ron Mangus](ron-mangus-bloomington-rialto-interiors.md), a trimmer who wrote his tricks down.
 
 ## Open questions & disputed details
 

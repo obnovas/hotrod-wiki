@@ -100,7 +100,7 @@ By 1998 more than 250 cars drove the whole distance, about twice the year before
 
 The school opened in 1964 as the Northwest Kansas Area Vocational Technical School and is Fort Hays Tech | Northwest today.[^fhnw] It grew from an editors' road trip, and the stop they wrote about first was a school shop in Goodland with the lights on past midnight.
 
-*See also:* [the Street Machine Nationals at Du Quoin](street-machine-nationals-du-quoin.md), the drive-in nationals of the decade before; [the Pro-Touring garage engineers](../eras/1990s-pro-touring-garage-engineers.md), whose cars rode on later Power Tours; [U.S. 30 Dragstrip](../drag-racing/us-30-dragstrip-hobart-indiana.md), a few miles from the tour's 1995 Merrillville stop; [*Street Rod* magazine in Portland](street-rod-magazine-portland.md), another magazine that put readers on the road.
+*See also:* [the Street Machine Nationals at Du Quoin](street-machine-nationals-du-quoin.md), the drive-in nationals of the decade before; [the Pro-Touring garage engineers](../eras/1990s-pro-touring-garage-engineers.md), whose cars rode on later Power Tours; [U.S. 30 Dragstrip](../drag-racing/us-30-dragstrip-hobart-indiana.md), a few miles from the tour's 1995 Merrillville stop; [*Street Rod* magazine in Portland](street-rod-magazine-portland.md), another magazine that put readers on the road; [The Lipstick Run](../street-rodding/lipstick-run-manitoba-women-1995.md), three Manitoba women who crossed the 1995 tour in Colorado.
 
 ## Open questions & disputed details
 
