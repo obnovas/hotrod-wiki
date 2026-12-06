@@ -1,6 +1,6 @@
 ---
 title: 'Ten Days for the Monkeemobile: Dean Jeffries (Osage, Iowa, to North Hollywood, 1933–2013)'
-summary: 'Dean Jeffries, born in Osage, Iowa, learned to stripe beside Von Dutch, painted "Little Bastard" on James Dean''s Porsche, and built TV and movie cars on Cahuenga Boulevard, among them the Monkeemobile in about ten days and Black Beauty. He also drove the stunts himself.'
+summary: 'Dean Jeffries, born in Osage, Iowa, learned to stripe beside Von Dutch, painted "Little Bastard" on James Dean''s Porsche, and built the Monkeemobile in about ten days, along with Black Beauty and the Mantaray. A New York Times preview says he drove his own stunts.'
 department: people
 era: 1960s
 eras:
@@ -56,10 +56,10 @@ peak: 'The mid-1960s: the Mantaray, Black Beauty and the Monkeemobile[^lat][^sem
 ---
 # Ten Days for the Monkeemobile: Dean Jeffries (Osage, Iowa, to North Hollywood, 1933–2013)
 
-*"Von Dutch and The Kid"; two words on a Porsche; a supercharger with its insides taken out; a drag chute opened in front of the shop; and a man who drove his own stunt cars*
+*"Von Dutch and The Kid"; two words on a Porsche; a supercharger with its insides taken out; a drag chute opened in front of the shop; and, in a New York Times preview, a man who drove his own stunt cars*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (obituaries in the *Los Angeles Times*, *The New York Times*, read as a preview, and NPR, his family's official obituary as quoted by a Monkees fan site, and a SEMA heritage column drawn from the Petersen archives; they differ on where he started, who painted the Porsche's number and the day he died) · **Source types:** obituaries (2013); his official obituary, quoted by The Monkees Home Page (2013); Drew Hardin, *SEMA News* (2013) · **Last verified:** 2026-12-06 · **Open issues:** ⚠ Lynwood or Compton; ⚠ who painted the "130"; ◐ the stunt injuries; ⚠ the day he died · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (obituaries in the *Los Angeles Times*, *The New York Times*, read as a preview, and NPR, his family's official obituary as quoted by a Monkees fan site, and a SEMA heritage column drawn from the Petersen archives; they differ on where he started, who painted the Porsche's number and the day he died) · **Source types:** obituaries (2013); his official obituary, quoted by The Monkees Home Page (2013); Drew Hardin, *SEMA News* (2013) · **Last verified:** 2026-12-06 (Round 61 citation fixes) · **Open issues:** ⚠ Lynwood or Compton; ⚠ who painted the "130"; ◐ the stunt driving and the injuries; ⚠ the day he died · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "He didn't talk about himself or promote his work. ... He's just a regular car guy who happened to create some of the most gorgeous cars you have ever seen."
@@ -80,11 +80,11 @@ The car most people saw was the Monkeemobile. Pontiac gave him two GTO convertib
 
 ## Behind the wheel
 
-Later he worked in movies as a builder, a stunt driver and a stunt producer, on pictures from *What's Up, Doc?* and *The Blues Brothers* to *Romancing the Stone* and *Die Hard with a Vengeance*.[^obit] He drove the stunt cars he built, and specialized in rolling them over at speed. He broke his back in 1981 filming *Honky Tonk Freeway*, recovered, and was hurt again on *Romancing the Stone* driving a five-ton truck off the edge of a ravine and over a 100-foot chasm.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^nyt] He retired from stunts about three years after the first injury.[^nyt]
+Later he worked in movies as a builder, a stunt driver and a stunt producer, on pictures from *What's Up, Doc?* and *The Blues Brothers* to *Romancing the Stone* and *Die Hard with a Vengeance*.[^obit] He drove the stunt cars he built, and specialized in rolling them over at speed.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^nyt] He broke his back in 1981 filming *Honky Tonk Freeway*, recovered, and was hurt again on *Romancing the Stone* driving a five-ton truck off the edge of a ravine and over a 100-foot chasm.[^nyt] He retired from stunts about three years after the first injury.[^nyt]
 
 In his last years he went to car shows as a guest, but mostly he was at the Cahuenga shop five days a week, restoring his own cars and seeing old friends.[^obit] "If he was born in France, he probably would have been a painter," said Tom Cotter, who wrote his biography. "But because he was in Southern California, the medium he used was on four wheels."[^lat] He died in his sleep at home in May 2013, at 80.<sup class="hr-q" id="qr-4"><a href="#q-4" title="Sources disagree: see the bottom of the page">⚠</a></sup>[^lat][^nyt]
 
-The Kid who striped beside Von Dutch ended up building the cars the cameras wanted, and drove them in the stunts himself.
+The Kid who striped beside Von Dutch ended up building the cars the cameras wanted, and, in a New York Times preview, drove them in the stunts himself.
 
 *See also:* [Larry Watson](larry-watson-bellflower-paint.md), who counted Jeffries's striped cars at the 1956 Norwalk show; [Dick Dean](dick-dean-wyandotte-ghost-builder.md), who worked on Jeffries's TV cars; [The Batmobile's copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), the other famous TV car of the same seasons; [Tom Daniel](tom-daniel-munster-koach-red-baron.md), who grew up a short distance from Jeffries and the Barris brothers.
 
@@ -96,9 +96,9 @@ The Kid who striped beside Von Dutch ended up building the cars the cameras want
 
 <a id="q-2" class="hr-q-anchor"></a>**Disputed.** **Who painted the "130" on James Dean's Porsche?** The *Los Angeles Times* says Jeffries painted both the number "130" and "Little Bastard."[^lat] NPR, quoting Jalopnik, says Barris put the "130" on the doors, hood and engine cover, and that the name was painted on later by Jeffries.[^npr] <a class="hr-q-back" href="#qr-2" title="Back to the story">↩</a>
 
-<a id="q-3" class="hr-q-anchor"></a>**Single source so far.** **How was he hurt doing stunts?** The broken back in 1981, the five-ton truck on *Romancing the Stone* and his retirement from stunts three years later come from *The New York Times* obituary, which we could read only as a preview.[^nyt] His family's obituary lists both films among his stunt work but does not describe the injuries.[^obit] <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
+<a id="q-3" class="hr-q-anchor"></a>**Single source so far.** **How was he hurt doing stunts?** *The New York Times* preview says he drove the stunt cars he built and specialized in rolling them over at speed, and it gives the broken back in 1981, the five-ton truck on *Romancing the Stone* and his retirement from stunts three years later. We could read that obituary only as a preview.[^nyt] The *Los Angeles Times* and his family's obituary say he worked as a stunt driver and a stunt producer, and they name the films, but they do not describe the rolls or the injuries.[^lat][^obit] <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
 
-<a id="q-4" class="hr-q-anchor"></a>**Disputed.** **Which day did he die, and where?** The *Los Angeles Times*, writing on Wednesday, May 8, 2013, says he died "Saturday" at his home in Hollywood.[^lat] *The New York Times* gives May 5, at his home in North Hollywood, and the Monkees fan site, quoting the family, says Sunday.[^nyt][^obit] <a class="hr-q-back" href="#qr-4" title="Back to the story">↩</a>
+<a id="q-4" class="hr-q-anchor"></a>**Disputed.** **Which day did he die, and where?** The *Los Angeles Times*, writing on Wednesday, May 8, 2013, says he died "Saturday" at his home in Hollywood.[^lat] *The New York Times* gives May 5, at his home in North Hollywood.[^nyt] The Monkees fan site says he "died Sunday at his home," but that sentence is the site's own. The family obituary it quotes gives no day.[^obit] <a class="hr-q-back" href="#qr-4" title="Back to the story">↩</a>
 
 ### Next leads
 

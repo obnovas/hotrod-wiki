@@ -238,7 +238,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1957 ⚠ | Dallas Parker opens Broadslab Dragstrip outside Benson, N.C., by a 2013 account (broke ground in 1959 by another ⚠); by his widow's account a dropped tin can starts the races ◐ | [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md) |
 | 1957 | Odessa, Texas: a muffler-shop owner closes for lunch to race a Chevy against a Ford on a quarter mile painted on the highway past the refineries | [Odessa & Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md) |
 | 1957 ⚠ | Cushenbery settles in Seaside, near Monterey, Calif. (1954 by another account ⚠) | [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md) |
-| 1957 ◐ | First drags at the Central Michigan Airport, Edmore, Mich. (July 7; 2,117 spectators by the club's clippings) | [Strokers of Saginaw](../drag-racing/strokers-of-saginaw-edmore-airport.md) |
+| 1957 ◐ | First drags at the Central Michigan Airport, Edmore, Mich. (July 7; 2,117 spectators, from a club caption that does not say it quotes a newspaper) | [Strokers of Saginaw](../drag-racing/strokers-of-saginaw-edmore-airport.md) |
 | 1958 | Winslow city council lets the Renegades Drag Club race the municipal airport taxiway (Mar 18); strip's last event 1985 | [Winslow](../drag-racing/winslow-renegades-airport.md) |
 | 1958 | AMT 3-in-1 kits (⚠ SMP claim). Wescott fenders in Hot Rod | [Kits](../media/trend-books-kits-roth.md), [Suppliers](../street-rodding/fiberglass-suppliers.md) |
 | 1958 | Harvey's Broiler opens in Downey and becomes a drive-in cruising hub | [Harvey's Broiler](../places/harveys-broiler-downey.md) |
@@ -479,7 +479,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1966 | Barris files his Batmobile design patent (Mar 11; D205,998 issued Oct 18) | [Batmobile copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), [Patents](patents.md) |
 | 1966 ◐ | Papers filed June 27 for a strip fifteen miles west of Odessa ◐; the track's own history dates Penwell Raceway to September | [Odessa & Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md) |
 | 1966 ⚠ | Peterson Memorial Dragway opens on Paul Peterson's airport runway at Tipton, Pa. (Sept 4–5 or Sept 18 ⚠) | [Peterson Memorial Dragway](../drag-racing/peterson-memorial-dragway-tipton.md) |
-| 1966 | Dean Jeffries builds the first Monkeemobile from a Pontiac GTO in about ten days (June) | [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md) |
+| 1966 | Dean Jeffries's first Monkeemobile, a Pontiac GTO, in about ten days; SEMA says it was photographed June 1966 | [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md) |
 | 1967 | Hill brothers' Red Baron Willys built in 11 days. "WE'RE SORRY" letter | [Red Baron](../cars/hill-bros-red-baron.md) |
 | 1967 | Minnesota Street Rod Association formed | [Upper Midwest](../places/upper-midwest.md) |
 | 1967 | First SEMA trade show, Dodger Stadium (98 booths), produced by Dick Wells with Ray Brock and Alex Xydias | [Dick Wells](../people/dick-wells.md) |
@@ -560,7 +560,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1972 ◐ | Mando Santillan meets Richard Salazar at George and Son's body shop, El Paso; by Santillan's account, a police escort soon names The Undertakers | [Texas lowrider clubs](../customs/undertakers-el-paso-texas-lowrider-clubs.md) |
 | 1972 ⚠ | Don Garlits and Jim Tice's PRA National Challenge at Tulsa International, on U.S. Nationals weekend (a second in 1973 by one account ⚠) | [Tulsa Raceway Park](../drag-racing/tulsa-raceway-park-southwest-raceway.md) |
 | 1972 | Monogram's Robert Reder gives Tom Daniel a gold-plated Red Baron; about two million kits sold | [Tom Daniel](../people/tom-daniel-munster-koach-red-baron.md) |
-| 1972 | George Jezek's Model A sedan is *Street Rodder*'s Street Rod of the Year | [George Jezek](../people/george-jezek-west-texas-eliminators-poor-mans-deuce.md) |
+| 1972 ◐ | George Jezek's Model A sedan is *Street Rodder*'s Street Rod of the Year, by Kustomrama's account | [George Jezek](../people/george-jezek-west-texas-eliminators-poor-mans-deuce.md) |
 | 1973 | Black American Racers Association founded | [Leonard Miller](../voices/leonard-miller.md) |
 | 1973 | *Street Rod* folds after the July issue (paper shortage) | [*Street Rod*](../media/street-rod-magazine-portland.md) |
 | 1973 ⚠ | Pocatello declines to renew the drag strip lease (or c. 1993, FMC ⚠); Beeline closes by one account | [Pocatello](../drag-racing/pocatello-mcdougall-field-drag-strip.md), [Beeline](../drag-racing/beeline-dragway-mesa.md) |
@@ -651,7 +651,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1985 | The last drags at Blaney (Nov 16); the land becomes lots | [Blaney & the Midlands](../drag-racing/blaney-drag-strip-elgin-south-carolina.md) |
 | 1985 | *Lowrider*, taken over by its printer, folds (Dec); it returns in June 1988 | [King and Story](../places/king-and-story-san-jose-lowrider-magazine.md) |
 | 1985 | Dallas Parker dies; managers run the Dunn-Benson Dragstrip until 2004 | [Dunn-Benson Dragstrip](../drag-racing/dunn-benson-broadslab-dragstrip-parker.md) |
-| 1985 | The Gateway Street Rods hold their first Nostalgia Drag Race and Rod Run at Mid-America Raceway, Wentzville, Mo. | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
+| 1985 | By Hot Rod's count, the Gateway Street Rods' first Nostalgia Drag Race and Rod Run at Mid-America Raceway, Wentzville, Mo. (a year before the December 1986 story; the 1987 meet is the third annual) | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
 | 1986 | Houston roadblocks end Westheimer cruising (about 1986) | [Westheimer](../places/westheimer-houston.md) |
 | 1986 | Bartel sells Cordova to Bob Gipson | [Bob Bartel](../people/bob-bartel.md) |
 | 1986 ⚠ | Green Valley's last NHRA Winston event (Feb) and "the Last Race," with jet dragsters (June 15) | [Green Valley](../drag-racing/green-valley-raceway-smithfield.md) |
@@ -718,7 +718,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1998 | Power Tour: more than 250 long haulers; Goodland's school opens its garages for the fourth year | [Power Tour & Goodland](../media/power-tour-goodland-kansas-1995.md) |
 | 1998 | Boyds Wheels goes into bankruptcy; Coddington starts over | [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md) |
 | 1998 | Bristol Dragway's original tower comes down; the strip is rebuilt | [Bristol Dragway](../drag-racing/bristol-dragway-thunder-valley-ihra.md) |
-| 1998 | First USA-1 Nostalgia Dragfest at Bruce Larson's barn in Dauphin, Pa. (Mar 21) | [Bruce Larson](../people/bruce-larson-usa-1-dauphin-barn.md) |
+| 1998 ◐ | First USA-1 Nostalgia Dragfest at Bruce Larson's barn in Dauphin, Pa. (Mar 21), by one Drag List attendee's report | [Bruce Larson](../people/bruce-larson-usa-1-dauphin-barn.md) |
 | 1999 | JEGS opens its headquarters and distribution center at 1 Jegs Place, Delaware, Ohio | [JEGS](../companies/jegs.md) |
 | 1999 ⚠ | Pocatello's strip closes, by Kathy Steinmetz's account (others say 1973 or about 1993 ⚠) | [Pocatello](../drag-racing/pocatello-mcdougall-field-drag-strip.md) |
 | 1999 ◐ | Jim Halsey buys Cecil County Dragway | [Cecil County](../drag-racing/cecil-county-drag-o-way-rising-sun.md) |
@@ -736,7 +736,8 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2004 | Westhampton's strip and 66 acres sold for about $7 million; senior housing and a Drag Street follow | [Westhampton](../drag-racing/westhampton-drag-strip-long-island.md) |
 | 2004 | Tony Nancy dies (Nov 11) | [Tony Nancy](../people/tony-nancy-sherman-oaks-trimmer.md) |
 | 2004 | The first Cajun SPORTSnationals at No Problem Raceway (April 23); rain pushes it to Monday | [No Problem Raceway](../drag-racing/no-problem-raceway-belle-rose-joffrion.md) |
-| 2004 | Last use of Mid-America Raceway's drag strip (Oct 31) | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
+| 2004 ◐ | Last drag use of Mid-America Raceway, Oct. 31, by Wikipedia; The Third Turn lists the track closed in 2004 | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
+| 2005 ◐ | Mid-America Raceway sold to a developer, by Wikipedia; The Third Turn lists the track razed | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
 | 2005 | Albuquerque cruising ordinance; repealed in 2018 | [Central Ave](../places/central-avenue-albuquerque.md) |
 | 2005 ⚠ | Inyokern strip shut after an FAA threat; date of the last race disputed | [Inyokern](../drag-racing/inyokern-dust-devils.md) |
 | 2005 | Cruisin' the Boulevard formed in Petaluma; its first Salute to American Graffiti car show follows in 2006 | [Petaluma & *American Graffiti*](../media/american-graffiti-petaluma-1972.md) |

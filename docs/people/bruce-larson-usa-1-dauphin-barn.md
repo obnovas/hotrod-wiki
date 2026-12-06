@@ -1,6 +1,6 @@
 ---
 title: 'Bench Racing in the Barn: Bruce Larson and the USA-1 Dragfest (Camp Hill and Dauphin, Pa., 1937– )'
-summary: 'Bruce Larson of Camp Hill, Pa., raced a fiberglass-bodied Chevelle and the USA-1 funny cars from the 1960s to a 1989 NHRA title, and kept his old cars. In 1998 he opened his barn at Dauphin for an invitation-only day of bench racing that was still going 25 years later.'
+summary: 'Bruce Larson of Camp Hill, Pa., raced a fiberglass ''66 Chevelle and, from the ''68 Camaro, the USA-1 funny cars, and won a 1989 NHRA title. In 1998, by one attendee''s report, he opened his barn at Dauphin for a day of bench racing; the 25th anniversary in 2023 was held there, and the years between are still open.'
 department: people
 era: 1990s
 eras:
@@ -62,14 +62,14 @@ related:
 - companies/logghe-stamping.md
 canonical_for: []
 location: 'Camp Hill, Pa., where he grew up, and his barn at Dauphin, just north of Harrisburg[^jd20][^tm23]'
-peak: 'The USA-1 funny cars from 1966, and the 1989 NHRA Funny Car championship[^jd20][^tm23]'
+peak: 'The ''66 altered-wheelbase Chevelle, then the USA-1 funny cars from the ''68 Camaro, and the 1989 NHRA Funny Car championship[^jd20][^tm23]'
 ---
 # Bench Racing in the Barn: Bruce Larson and the USA-1 Dragfest (Camp Hill and Dauphin, Pa., 1937– )
 
-*A chopped '32 driven to Linden at 16; a fiberglass Chevelle for a Harrisburg dealer; a funny car with a door that opened; a bus of Maryland and Virginia racers; and a banner everyone signed*
+*A chopped '32 driven to Linden at 16; a fiberglass Chevelle for a Harrisburg dealer; a funny car with a door that opened; a bus of Maryland and Virginia racers, by one attendee's report; and a banner everyone signed*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (a writer who knows him, in 2020; an attendee's report of the first Dragfest, 1998; a magazine report of the 25th, 2023; they spell the barn two ways and say different things about whether the Dragfest could stay there) · **Source types:** a first-hand event report on Drag List (1998); Jim Donnelly, *Jim Donnelly On Wheels* (2020); Chris Holley, *Timeless Muscle* (2023) · **Last verified:** 2026-12-06 · **Open issues:** ◐ the first full fiberglass body; ? whether the Dragfest ever left the barn · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (a writer who knows him, in 2020; one attendee's report of the first Dragfest, 1998; a magazine report of the 25th, 2023; they spell the barn two ways and say different things about whether the Dragfest could stay there) · **Source types:** a first-hand event report on Drag List (1998); Jim Donnelly, *Jim Donnelly On Wheels* (2020); Chris Holley, *Timeless Muscle* (2023) · **Last verified:** 2026-12-06 (Round 61 citation fixes) · **Open issues:** ◐ the first full fiberglass body; ? whether the Dragfest ever left the barn; ◐ the 1998 Dragfest details · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "I wanted a fliptop, but I was a little afraid of fire, and we hadn't thought about having a roof hatch at the time."
@@ -86,7 +86,7 @@ The new style was a fiberglass body hinged at the rear on a tube chassis. The ne
 
 ## The barn at Dauphin
 
-On March 21, 1998, about 140 racers and fans came to Larson's barn in Dauphin, Pa., for the first USA-1 Nostalgia Dragfest. It was the idea of two nostalgia fans, Dave Heisey and Dick Gerwer, the video producer Ray English and Larson himself, and it was invitation-only.[^dl98] About 40 Maryland and Virginia racers and fans rode up in a bus driven by the Chevy funny car racer John Paris, Malcolm Durham among them, and met about 100 from Pennsylvania and New Jersey.[^dl98]
+On March 21, 1998, by one Drag List attendee's report, about 140 racers and fans came to Larson's barn in Dauphin, Pa., for the first USA-1 Nostalgia Dragfest.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup> It was the idea of two nostalgia fans, Dave Heisey and Dick Gerwer, the video producer Ray English and Larson himself, and it was invitation-only.[^dl98] About 40 Maryland and Virginia racers and fans rode up in a bus driven by the Chevy funny car racer John Paris, Malcolm Durham among them, and met about 100 from Pennsylvania and New Jersey.[^dl98]
 
 The cars were downstairs: the '68 Camaro, a replica of the Sentry Cutlass (the original is in storage at the Smithsonian), a late-'70s Corvette and his Cobra. So were dozens of photographers' albums. Slides and movies ran all day in the loft upstairs. Everyone got a commemorative ticket and a dash plaque, and everyone signed a USA-1 banner to hang on the wall. It was standing room only, and the report doubted it could stay in the barn.<sup class="hr-q" id="qr-2"><a href="#q-2" title="Open question: see the bottom of the page">?</a></sup>[^dl98]
 
@@ -103,6 +103,8 @@ He kept the cars he raced, and once a year the barn they sat in filled up with t
 <a id="q-1" class="hr-q-anchor"></a>**Single source so far.** **Was the Sutliff Chevelle the first A/FX car with a full fiberglass body?** Jim Donnelly says so, and calls it the template for what the NHRA later named Funny Car.[^jd20] *Timeless Muscle* says only that the Chevelle had a fiberglass body.[^tm23] <a class="hr-q-back" href="#qr-1" title="Back to the story">↩</a>
 
 <a id="q-2" class="hr-q-anchor"></a>**Open question.** **Did the Dragfest ever leave the barn?** The 1998 report said it was unlikely to continue in Bruce's barn because it had been standing room only.[^dl98] The 2023 anniversary was held at the barn, which *Timeless Muscle* spells "Stoney Creek."[^tm23] We have not found where the years in between were held. <a class="hr-q-back" href="#qr-2" title="Back to the story">↩</a>
+
+<a id="q-3" class="hr-q-anchor"></a>**Single source so far.** **What happened at the first Dragfest?** The date, the crowd of about 140, the invitation, the bus from Maryland and Virginia, the cars on the floor and the signed banner come from one Drag List report, signed "BP."[^dl98] *Timeless Muscle* covers the 25th anniversary in 2023 and does not retell that first day.[^tm23] <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
 
 ### Next leads
 

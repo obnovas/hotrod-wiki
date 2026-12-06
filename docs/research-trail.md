@@ -88,6 +88,31 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 - **N2, applied.** The [X-Sonic](customs/x-sonic-ron-aguirre-rialto.md) q-1 now links to the [Fabulous X54](customs/fabulous-x54-jim-logue-long-beach.md#q-1).
 - **Quick answers:** still 260.
 
+## Log, Round 61 citation fixes (Henry's check) (2026-12-06)
+
+- **Method:** The 19 must-fixes were applied on this round's pages. The two *Hot Rod* Gateway stories, Wikipedia and The Third Turn on Mid-America Raceway, the *Los Angeles Times* obituary and the Monkees fan page were re-read before a sentence changed. NPR's Jeffries item still refuses fetches, so q-4 does not add its "last weekend" line. No paywall was bypassed, and no new source was invented.
+- **M1, applied.** [Gateway](drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md): the Oct. 31, 2004 last drag use and the 2005 sale are now ◐ q-5, attributed to Wikipedia, with The Third Turn's "closed 2004" and "razed." The story, the timeline and the people-and-companies index say the same.
+- **M2, applied.** New ⚠ q-4: *Hot Rod* 1986 "lying fallow" and 1987 "abandoned," against Wikipedia's drag use until October 31, 2004.
+- **M3, applied.** [Bruce Larson](people/bruce-larson-usa-1-dauphin-barn.md): `peak` no longer says the USA-1 funny cars began in 1966. That car was the altered-wheelbase Chevelle. The funny cars start with the '68 Camaro. The summary, the index and the path match.
+- **M4, applied.** [Dean Jeffries](people/dean-jeffries-osage-cahuenga-monkeemobile.md) q-4: "died Sunday" is the fan site's own sentence. The family obituary it quotes gives no day.
+- **M5, applied.** The summary, the quick answer and the people index no longer say the Mantaray, Black Beauty and the Monkeemobile were built on Cahuenga. No source says where.
+- **M6, applied.** [Larry Watson](people/larry-watson-bellflower-paint.md): Barris in Lynwood is now Lynwood or Compton, with a ⚠ to Jeffries q-1.
+- **M7, applied.** [George Jezek](people/george-jezek-west-texas-eliminators-poor-mans-deuce.md): "I have built 18 cars since then" now follows the Candy Cart sale, which is where Kustomrama puts it.
+- **M8, applied.** Jezek q-3 and the confidence line no longer treat the carnut.com gallery menu as an index of the Nationals. It skips 1972 and leaves out 1980 Memphis.
+- **M9, applied.** [The Strokers](drag-racing/strokers-of-saginaw-edmore-airport.md): George spoke before the July 28 race.
+- **M10, applied.** The July 7 date and the 2,117 crowd are club captions that do not say they quote a newspaper. Only the $36,000 caption cites a clipping. The confidence line, q-1, the footnote and the timeline say so.
+- **M11, applied.** The Detroit Dragway see-also item is gone. That strip opened in 1959, and "the one Benaway tried once" had no source.
+- **M12, applied.** The 1985 start is *Hot Rod*'s count, from "a year ago" and "3rd annual." The 1987 meet is "by *Hot Rod*'s count, the third annual."
+- **M13, applied.** The Larson people-index row and the Dragfest quick answer carry ? q-2, on whether the day stayed at the barn.
+- **M14, applied.** The 1998 Dragfest details are ◐ q-3, one Drag List attendee's report, in the story, the timeline and the quick answer.
+- **M15, applied.** The Jeffries sentence on driving and rolling his own stunt cars now cites the *New York Times* preview, under ◐ q-3. The *Los Angeles Times* and the family obituary do not describe the rolls.
+- **M16, applied.** The Jeffries timeline says the Monkeemobile was photographed June 1966, which is what SEMA says. It no longer says he built it in June.
+- **M17, applied.** Jezek's 1972 Street Rod of the Year is ◐ q-5, Kustomrama only, including the summary, the quick answer, the index, the path, the highlight and the timeline.
+- **M18, applied.** The Strokers' July 7 sentence now has its [^col] footnote beside the ◐.
+- **M19, applied.** Gateway q-1 now gives *Hot Rod*'s quarter-mile figure with the 1,000 feet and Wikipedia's 1,200 feet.
+- **Also:** Jezek's index row carries ? q-4. The Strokers index row carries its ? flags. The `ron-mangus-gives-it-away` anchor was not renamed.
+- **Quick answers:** still 275.
+
 ## Log, Round 61 (the Gateway Street Rods' nostalgia drags, Bruce Larson's USA-1 Dragfest, Dean Jeffries, George Jezek, the Strokers of Saginaw; 2026-12-06)
 - **Scope:** the nineteenth round under the era-balance rule. A street rod club that ran its own nostalgia drags in Missouri, a funny car pioneer's barn in Pennsylvania, a Hollywood TV-car builder from Iowa, a small-town Texas striper and show-car builder, and a Michigan club that raced on an airport of sand and grass.
 - **Reader mail:** no open issues labeled `triage`.

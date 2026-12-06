@@ -57,7 +57,6 @@ tags:
 - grassroots-sources
 related:
 - drag-racing/martin-dragway-us-131-grivins.md
-- drag-racing/detroit-cordova.md
 - media/batmobile-barris-fiberglass-freaks-logansport.md
 - people/george-jezek-west-texas-eliminators-poor-mans-deuce.md
 canonical_for: []
@@ -69,7 +68,7 @@ peak: 'The late 1950s and early 1960s: the Edmore drags from 1957, the Automagic
 *A club formed in a senior civics class; meetings in a chicken coop; drag racing in the dirt at an airport of sand and grass; a '34 grille that dug into the sand; and the Batmobile rented for a fair*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (one founder's memories, told to Kustomrama in 2021, with the club's own photograph collection and captions that quote newspaper clippings we have not seen) · **Source types:** <span class="hr-badge">Grassroots</span> Al Benaway to Sondre Kvipt of Kustomrama, early 2021; the Strokers of Saginaw collection, provided by Jonathan Russell · **Last verified:** 2026-12-06 · **Open issues:** ◐ the 1957 crowd and the paving estimate; ? when the club was first chartered; ? what became of the Edmore strip · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (one founder's memories, told to Kustomrama in 2021, with the club's own photograph collection; the July 7 date and the 2,117 crowd are club captions that do not say they quote a newspaper, and only the $36,000 paving caption cites a clipping we have not seen) · **Source types:** <span class="hr-badge">Grassroots</span> Al Benaway to Sondre Kvipt of Kustomrama, early 2021; the Strokers of Saginaw collection, provided by Jonathan Russell · **Last verified:** 2026-12-06 (Round 61 citation fixes) · **Open issues:** ◐ the 1957 crowd and the paving estimate; ? when the club was first chartered; ? what became of the Edmore strip · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "Hot Rod was a bad word to say. A mortal sin. That was like you were a mugger. You were a bad guy. Bound for jail."
@@ -84,7 +83,7 @@ Benaway was the kind who worked on his car until three or four in the morning. H
 
 ## Racing in the dirt at Edmore
 
-Bob George, a local auto racing promoter the club knew, got hold of the man who owned the Central Michigan Airport at Edmore. "He let us use his airport, and that's when we started drag racing," Benaway said. It was 1957, and the airport was sand and grass. "The first time I drag raced up there, I had the Model A Coupe with the flathead in it. I was drag racing in the dirt."[^col] On Sunday, July 7, 1957, by the club collection's account, 2,117 spectators came to the first supervised drag race in Central Michigan, and Benaway became the area's top winner in Class C.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Single source so far: see the bottom of the page">◐</a></sup> He also raced a channeled '34 two-door, and lost its pointed grille when it kept digging into the sand. After the second race, on July 28, George told the newspaper that the strip would be paved if there was enough interest; he put the cost at $36,000.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Open question: see the bottom of the page">?</a></sup>[^col]
+Bob George, a local auto racing promoter the club knew, got hold of the man who owned the Central Michigan Airport at Edmore. "He let us use his airport, and that's when we started drag racing," Benaway said. It was 1957, and the airport was sand and grass. "The first time I drag raced up there, I had the Model A Coupe with the flathead in it. I was drag racing in the dirt."[^col] On Sunday, July 7, 1957, by the club collection's account, 2,117 spectators came to the first supervised drag race in Central Michigan, and Benaway became the area's top winner in Class C.<sup class="hr-q" id="qr-1"><a href="#q-1" title="Single source so far: see the bottom of the page">◐</a></sup>[^col] He also raced a channeled '34 two-door, and lost its pointed grille when it kept digging into the sand. Before the July 28 race, George told the newspaper that the strip would be paved if there was enough interest; he put the cost at $36,000.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Open question: see the bottom of the page">?</a></sup>[^col]
 
 Benaway's coupe was a 1930 Model A he bought around 1956 or 1957. Jay Miller, a body shop man everybody in the area knew, helped him chop it. "I could put my arm on the roof. That's how low it was."[^col] As drag racing caught on he rebuilt it as a competition coupe, unchanneled, with a 283 Chevy stroked to 301 and six Strombergs set back in the deuce rails. Miller painted it, and "it looked like a mirror." It won best paint at the 1958 Detroit Autorama, and first in the large Competition Rod class at the 1959 Fort Wayne Rod and Custom Show; by December 1960 it had a blown Hemi.[^col] He later sold it to a man in a nearby town. "I tried to buy it back a couple of times, but he didn't want to sell it."[^col]
 
@@ -96,13 +95,13 @@ Club cars got around too. Ed Kartz's '51 Ford, the Kartz's Khrome Kart by 1963, 
 
 They started a club when hot rod was a bad word, raced on sand at an airport because there was no strip, and were still meeting 65 years later.
 
-*See also:* [Martin Dragway](martin-dragway-us-131-grivins.md), a Michigan strip built a few years later; [Detroit Dragway](detroit-cordova.md), the one Benaway tried once; [The Batmobile's copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), the kind of car the Strokers rented for the fair; [George Jezek and the Eliminators of West](../people/george-jezek-west-texas-eliminators-poor-mans-deuce.md), a Texas club of the same years.
+*See also:* [Martin Dragway](martin-dragway-us-131-grivins.md), a Michigan strip built a few years later; [The Batmobile's copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), the kind of car the Strokers rented for the fair; [George Jezek and the Eliminators of West](../people/george-jezek-west-texas-eliminators-poor-mans-deuce.md), a Texas club of the same years.
 
 ## Open questions & disputed details
 
 *From the detective's notebook: where the sources disagree, where we have only one, and what we are still looking for. Each item links back to its place in the story.*
 
-<a id="q-1" class="hr-q-anchor"></a>**Single source so far.** **Can the 1957 Edmore details be checked against the newspaper?** The date, the crowd of 2,117, the "first supervised" claim, the July 28 second race and George's $36,000 paving estimate come from captions in the club's collection, which quote newspaper clippings we have not seen.[^col] The *Greenville Daily News* or the *Saginaw News* for July 1957 should have them. <a class="hr-q-back" href="#qr-1" title="Back to the story">↩</a>
+<a id="q-1" class="hr-q-anchor"></a>**Single source so far.** **Can the 1957 Edmore details be checked against the newspaper?** The July 7 date, the crowd of 2,117 and the "first supervised" claim come from captions in the club's collection. Those captions do not say they quote a newspaper.[^col] Only the caption for George's $36,000 paving estimate cites a newspaper. He spoke before the July 28 race, and we have not seen that clipping.[^col] The *Greenville Daily News* or the *Saginaw News* for July 1957 should have it. <a class="hr-q-back" href="#qr-1" title="Back to the story">↩</a>
 
 <a id="q-2" class="hr-q-anchor"></a>**Open question.** **When was the club first chartered with the NHRA?** Kustomrama calls the Strokers one of the original NHRA charter clubs; the oldest certificate shown is from 1960.[^sos] <a class="hr-q-back" href="#qr-2" title="Back to the story">↩</a>
 
@@ -115,5 +114,5 @@ The *Saginaw News*, the *Bay City Times* and the *Greenville Daily News* for 195
 ## Sources
 
 [^sos]: "Strokers of Saginaw," Kustomrama, from Al Benaway to Sondre Kvipt, early 2021, with photographs courtesy of Jonathan Russell. https://kustomrama.com/wiki/Strokers_of_Saginaw (accessed 2026-12-06)
-[^col]: "The Strokers of Saginaw Photo Collection," Kustomrama, with captions from Al Benaway's account and the club's clippings, provided by Jonathan Russell. https://kustomrama.com/wiki/The_Strokers_of_Saginaw_Photo_Collection (accessed 2026-12-06)
+[^col]: "The Strokers of Saginaw Photo Collection," Kustomrama, with captions from the club's collection, provided by Jonathan Russell. The July 7 date and the crowd of 2,117 are in captions that do not say they quote a newspaper. Only the $36,000 paving caption cites a newspaper clipping, which we have not seen. https://kustomrama.com/wiki/The_Strokers_of_Saginaw_Photo_Collection (accessed 2026-12-06)
 [^rev]: "Strokers Auto Revue," Kustomrama, quoting Al Benaway. https://kustomrama.com/wiki/Strokers_Auto_Revue (accessed 2026-12-06)

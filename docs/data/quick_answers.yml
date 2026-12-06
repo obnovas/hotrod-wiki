@@ -1313,9 +1313,10 @@ themes:
       - id: gateway-nostalgia-drags
         q: Who ran the nostalgia drags at Mid-America Raceway in Wentzville, Mo.?
         a: >-
-          The Gateway Street Rods, a 15-member St. Louis club that rented the idle strip in 1985, fixed it up over seven
-          weekends and ran heads-up, flag-started drags for old cars. In 1986 there were 662 pre-'65 vehicles and close to
-          10,000 spectators. How long the strip was is told two ways ⚠ (see Open questions).
+          The Gateway Street Rods, a 15-member St. Louis club, rented a strip Hot Rod called fallow, a year before the
+          December 1986 story, by the magazine's count, and fixed it up over seven weekends for flag-started drags.
+          In 1986 there were 662 pre-'65 vehicles and close to 10,000 spectators. How long the strip was is told two ways ⚠
+          (see Open questions).
         link: drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md
         also: [drag-racing/belleville-gear-jammers.md, street-rodding/nsra-early-nationals.md]
         flag: drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md#q-1
@@ -1326,7 +1327,7 @@ themes:
           high school civics class in March 1955, and the promoter Bob George got the owner's permission. The first race's
           crowd comes from one source so far ◐ (see Open questions).
         link: drag-racing/strokers-of-saginaw-edmore-airport.md
-        also: [drag-racing/martin-dragway-us-131-grivins.md, drag-racing/detroit-cordova.md]
+        also: [drag-racing/martin-dragway-us-131-grivins.md, media/batmobile-barris-fiberglass-freaks-logansport.md]
         flag: drag-racing/strokers-of-saginaw-edmore-airport.md#q-1
       - id: odessa-penwell
         q: Where did Odessa, Texas, drag race?
@@ -1899,28 +1900,30 @@ themes:
         q: What is Bruce Larson's USA-1 Dragfest?
         a: >-
           A day of bench racing at Bruce Larson's barn in Dauphin, Pa. The first, on March 21, 1998, drew about 140 invited
-          racers and fans; the 25th anniversary, in 2023, drew more than 600. Larson, of Camp Hill, raced the USA-1 funny cars
-          and won the 1989 NHRA Funny Car championship.
+          racers and fans by one Drag List attendee's report ◐ (see Open questions); whether it stayed at the barn is still
+          open (? see Open questions). The 25th anniversary, in 2023, drew more than 600, and Larson raced the USA-1 funny
+          cars from the '68 Camaro and won the 1989 NHRA Funny Car championship.
         link: people/bruce-larson-usa-1-dauphin-barn.md
         also: [drag-racing/york-us-30-dragway-thomasville.md, drag-racing/linden-njta-new-jersey-short-strips.md]
+        flag: people/bruce-larson-usa-1-dauphin-barn.md#q-3
       - id: who-was-dean-jeffries
         q: Who was Dean Jeffries?
         a: >-
           A striper and builder from Osage, Iowa, known beside Von Dutch as "The Kid," who painted "Little Bastard" on James
-          Dean's Porsche in 1955 and built the Mantaray, Black Beauty and the Monkeemobile at his North Hollywood shop, and
-          drove his own stunt cars. Where he started is told two ways ⚠ (see Open questions).
+          Dean's Porsche in 1955 and built the Mantaray, Black Beauty and the Monkeemobile. A New York Times preview says he
+          drove his own stunt cars ◐ (see Open questions). Where he started is told two ways ⚠ (see Open questions).
         link: people/dean-jeffries-osage-cahuenga-monkeemobile.md
         also: [people/larry-watson-bellflower-paint.md, people/dick-dean-wyandotte-ghost-builder.md]
-        flag: people/dean-jeffries-osage-cahuenga-monkeemobile.md#q-1
+        flag: [people/dean-jeffries-osage-cahuenga-monkeemobile.md#q-3, people/dean-jeffries-osage-cahuenga-monkeemobile.md#q-1]
       - id: who-was-george-jezek
         q: Who was George Jezek?
         a: >-
           A pinstriper and sign painter from West, Texas, who co-founded the Eliminators of West rod club and in 1968 paid $15
-          for a Model A sedan body a farmer used as a chicken coop, then built it into Street Rodder's Street Rod of the Year
-          for 1972. The club's founding year is told two ways ⚠ (see Open questions).
+          for a Model A sedan body a farmer used as a chicken coop. Kustomrama calls the car he built Street Rodder's Street
+          Rod of the Year for 1972 ◐ (see Open questions). The club's founding year is told two ways ⚠ (see Open questions).
         link: people/george-jezek-west-texas-eliminators-poor-mans-deuce.md
         also: [voices/dallas-folksay-custom-automotive.md, street-rodding/nsra-early-nationals.md]
-        flag: people/george-jezek-west-texas-eliminators-poor-mans-deuce.md#q-1
+        flag: [people/george-jezek-west-texas-eliminators-poor-mans-deuce.md#q-5, people/george-jezek-west-texas-eliminators-poor-mans-deuce.md#q-1]
       - id: alexander-brothers-freeway
         q: Who were the Alexander Brothers, and why did their Detroit shop close?
         a: >-

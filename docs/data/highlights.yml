@@ -2811,14 +2811,14 @@ highlights:
     regions: [Northeast]
 
   - id: jezek-fifteen-dollar-coop
-    headline: A $15 chicken coop became the street rod of the year
+    headline: A $15 chicken coop, called the street rod of the year
     teaser: In 1968 George Jezek of West, Texas, paid $15 for a Model A sedan body a farmer had been using as a chicken
-      coop. He built it in his Waco garage, and it was Street Rodder's Street Rod of the Year for 1972.
+      coop. He built it in his Waco garage, and Kustomrama calls it Street Rodder's Street Rod of the Year for 1972.
     link: people/george-jezek-west-texas-eliminators-poor-mans-deuce.md
     evidence: from a farmer who had been using it as a chicken coop
     source_type: Oral history
     confidence: Medium
-    flag: none
+    flag: single-source
     grassroots: true
     added: '2026-12-06'
     eras: [1960s, 1970s]
@@ -2840,8 +2840,8 @@ highlights:
 
   - id: gateway-boat-timers
     headline: Timers borrowed from the boat racers
-    teaser: In 1986 the Gateway Street Rods ran flag-started nostalgia drags on an idle strip at Wentzville, Mo., with
-      timing equipment borrowed from a local boat drag association. A closed-circuit TV sent the times to the slip shack.
+    teaser: In 1986 the Gateway Street Rods ran flag-started nostalgia drags at Wentzville, Mo., on a strip Hot Rod
+      called fallow, with timing equipment borrowed from a local boat drag association. A closed-circuit TV sent the times to the slip shack.
     link: drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md
     evidence: borrowed its timing equipment from a local boat drag association
     source_type: Trade press
