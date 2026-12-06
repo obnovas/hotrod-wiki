@@ -71,6 +71,7 @@ places:
   'Bar Nunn, Wyoming': {lat: 42.922, lon: -106.3474, precision: town, source: 'Census Gazetteer 2024: Bar Nunn town'}
   'Bassett, Virginia': {lat: 36.7615, lon: -79.9866, precision: town, source: 'Census Gazetteer 2024: Bassett CDP'}
   'Baton Rouge, Louisiana': {lat: 30.4404, lon: -91.1332, precision: town, source: 'Census Gazetteer 2024: Baton Rouge city'}
+  'Bay City, Michigan': {lat: 43.5901, lon: -83.8884, precision: town, source: 'Census Gazetteer 2024: Bay City city'}
   'Bay St. Louis, Mississippi': {lat: 30.3234, lon: -89.3588, precision: town, source: 'Census Gazetteer 2024: Bay St. Louis city'}
   'Baytown, Texas': {lat: 29.7648, lon: -94.9675, precision: town, source: 'Census Gazetteer 2024: Baytown city'}
   'Beach, North Dakota': {lat: 46.9187, lon: -104.0054, precision: town, source: 'Census Gazetteer 2024: Beach city'}
@@ -85,6 +86,7 @@ places:
   'Belleville, Illinois': {lat: 38.516, lon: -89.9898, precision: town, source: 'Census Gazetteer 2024: Belleville city'}
   'Bellflower, California': {lat: 33.8878, lon: -118.1273, precision: town, source: 'Census Gazetteer 2024: Bellflower city'}
   'Bellingham, Washington': {lat: 48.7534, lon: -122.4702, precision: town, source: 'Census Gazetteer 2024: Bellingham city'}
+  'Bellmead, Texas': {lat: 31.6015, lon: -97.089, precision: town, source: 'Census Gazetteer 2024: Bellmead city'}
   'Belton, South Carolina': {lat: 34.5238, lon: -82.4927, precision: town, source: 'Census Gazetteer 2024: Belton city'}
   'Beltsville, Maryland': {lat: 39.0399, lon: -76.9204, precision: town, source: 'Census Gazetteer 2024: Beltsville CDP'}
   'Belvidere, New Jersey': {lat: 40.8298, lon: -75.0733, precision: town, source: 'Census Gazetteer 2024: Belvidere town'}
@@ -197,8 +199,10 @@ places:
   'Clarksburg, West Virginia': {lat: 39.2703, lon: -80.3618, precision: town, source: 'Census Gazetteer 2024: Clarksburg city'}
   'Clay, New York': {lat: 43.1786, lon: -76.1918, precision: town, source: 'Census Gazetteer 2024: Clay town'}
   'Clearwater, Florida': {lat: 27.9794, lon: -82.7713, precision: town, source: 'Census Gazetteer 2024: Clearwater city'}
+  'Cleburne, Texas': {lat: 32.355, lon: -97.4116, precision: town, source: 'Census Gazetteer 2024: Cleburne city'}
   'Cleveland, Ohio': {lat: 41.4785, lon: -81.6794, precision: town, source: 'Census Gazetteer 2024: Cleveland city'}
   'Cleves, Ohio': {lat: 39.1646, lon: -84.7414, precision: town, source: 'Census Gazetteer 2024: Cleves village'}
+  'Clifton, Texas': {lat: 31.782, lon: -97.5819, precision: town, source: 'Census Gazetteer 2024: Clifton city'}
   'Cloquet, Minnesota': {lat: 46.7251, lon: -92.5013, precision: town, source: 'Census Gazetteer 2024: Cloquet city'}
   'Clovis, New Mexico': {lat: 34.4386, lon: -103.1942, precision: town, source: 'Census Gazetteer 2024: Clovis city'}
   'Colchester, Connecticut': {lat: 41.5776, lon: -72.3327, precision: town, source: 'Census Gazetteer 2024: Colchester CDP'}
@@ -284,6 +288,7 @@ places:
   'Eau Claire, Wisconsin': {lat: 44.8183, lon: -91.4948, precision: town, source: 'Census Gazetteer 2024: Eau Claire city'}
   'Ecorse, Michigan': {lat: 42.2496, lon: -83.1404, precision: town, source: 'Census Gazetteer 2024: Ecorse city'}
   'Eddyville, Iowa': {lat: 41.1593, lon: -92.6303, precision: town, source: 'Census Gazetteer 2024: Eddyville city'}
+  'Edmore, Michigan': {lat: 43.4076, lon: -85.0367, precision: town, source: 'Census Gazetteer 2024: Edmore village'}
   'El Cajon, California': {lat: 32.8017, lon: -116.9605, precision: town, source: 'Census Gazetteer 2024: El Cajon city'}
   'El Paso, Texas': {lat: 31.8478, lon: -106.4311, precision: town, source: 'Census Gazetteer 2024: El Paso city'}
   'Elgin, Illinois': {lat: 42.039, lon: -88.3257, precision: town, source: 'Census Gazetteer 2024: Elgin city'}
@@ -322,6 +327,7 @@ places:
   'Fontana, California': {lat: 34.1097, lon: -117.4629, precision: town, source: 'Census Gazetteer 2024: Fontana city'}
   'Forest Park, Georgia': {lat: 33.6205, lon: -84.3582, precision: town, source: 'Census Gazetteer 2024: Forest Park city'}
   'Fort Collins, Colorado': {lat: 40.5482, lon: -105.0648, precision: town, source: 'Census Gazetteer 2024: Fort Collins city'}
+  'Fort Wayne, Indiana': {lat: 41.0882, lon: -85.1428, precision: town, source: 'Census Gazetteer 2024: Fort Wayne city'}
   'Fort Worth, Texas': {lat: 32.782, lon: -97.3486, precision: town, source: 'Census Gazetteer 2024: Fort Worth city'}
   'Framingham, Massachusetts': {lat: 42.3079, lon: -71.4362, precision: town, source: 'Census Gazetteer 2024: Framingham city'}
   'Franklin, Georgia': {lat: 33.2798, lon: -85.0986, precision: town, source: 'Census Gazetteer 2024: Franklin city'}
@@ -485,6 +491,7 @@ places:
   'Lakewood, Ohio': {lat: 41.4833, lon: -81.8011, precision: town, source: 'Census Gazetteer 2024: Lakewood city'}
   'Lamoine, Maine': {lat: 44.492, lon: -68.3201, precision: town, source: 'Census Gazetteer 2024: Lamoine town'}
   'Lancaster, Pennsylvania': {lat: 40.0421, lon: -76.301, precision: town, source: 'Census Gazetteer 2024: Lancaster city'}
+  'Lansing, Michigan': {lat: 42.7143, lon: -84.5609, precision: town, source: 'Census Gazetteer 2024: Lansing city'}
   'Lapeer, Michigan': {lat: 43.0451, lon: -83.3267, precision: town, source: 'Census Gazetteer 2024: Lapeer city'}
   'LaPlace, Louisiana': {lat: 30.0722, lon: -90.477, precision: town, source: 'Census Gazetteer 2024: Laplace CDP'}
   'Laredo, Texas': {lat: 27.5604, lon: -99.4892, precision: town, source: 'Census Gazetteer 2024: Laredo city'}
@@ -640,11 +647,13 @@ places:
   'Orcutt, California': {lat: 34.8692, lon: -120.4217, precision: town, source: 'Census Gazetteer 2024: Orcutt CDP'}
   'Orlando, Florida': {lat: 28.4087, lon: -81.2548, precision: town, source: 'Census Gazetteer 2024: Orlando city'}
   'Ormond Beach, Florida': {lat: 29.2933, lon: -81.1014, precision: town, source: 'Census Gazetteer 2024: Ormond Beach city'}
+  'Osage, Iowa': {lat: 43.2827, lon: -92.8113, precision: town, source: 'Census Gazetteer 2024: Osage city'}
   'Osceola, Indiana': {lat: 41.6657, lon: -86.0787, precision: town, source: 'Census Gazetteer 2024: Osceola town'}
   'Oswego, Illinois': {lat: 41.6832, lon: -88.3388, precision: town, source: 'Census Gazetteer 2024: Oswego village'}
   'Otsego, Michigan': {lat: 42.458, lon: -85.6986, precision: town, source: 'Census Gazetteer 2024: Otsego city'}
   'Owasso, Oklahoma': {lat: 36.2872, lon: -95.8354, precision: town, source: 'Census Gazetteer 2024: Owasso city'}
   'Owensboro, Kentucky': {lat: 37.7572, lon: -87.1174, precision: town, source: 'Census Gazetteer 2024: Owensboro city'}
+  'Owensville, Missouri': {lat: 38.3484, lon: -91.4974, precision: town, source: 'Census Gazetteer 2024: Owensville city'}
   'Oxford, Georgia': {lat: 33.6284, lon: -83.8723, precision: town, source: 'Census Gazetteer 2024: Oxford city'}
   'Oxford, Maine': {lat: 44.1449, lon: -70.5239, precision: town, source: 'Census Gazetteer 2024: Oxford CDP'}
   'Pageland, South Carolina': {lat: 34.7701, lon: -80.3857, precision: town, source: 'Census Gazetteer 2024: Pageland town'}
@@ -740,6 +749,7 @@ places:
   'Rutland, Vermont': {lat: 43.6097, lon: -72.9778, precision: town, source: 'Census Gazetteer 2024: Rutland city'}
   'Saco, Maine': {lat: 43.528, lon: -70.4196, precision: town, source: 'Census Gazetteer 2024: Saco city'}
   'Sacramento, California': {lat: 38.5677, lon: -121.4682, precision: town, source: 'Census Gazetteer 2024: Sacramento city'}
+  'Saginaw, Michigan': {lat: 43.4199, lon: -83.9502, precision: town, source: 'Census Gazetteer 2024: Saginaw city'}
   'Salem, Ohio': {lat: 40.9046, lon: -80.8489, precision: town, source: 'Census Gazetteer 2024: Salem city'}
   'Salem, Virginia': {lat: 37.2853, lon: -80.0552, precision: town, source: 'Census Gazetteer 2024: Salem city'}
   'Salina, Kansas': {lat: 38.8131, lon: -97.6145, precision: town, source: 'Census Gazetteer 2024: Salina city'}
@@ -883,6 +893,7 @@ places:
   'Vineland, New Jersey': {lat: 39.465, lon: -74.9971, precision: town, source: 'Census Gazetteer 2024: Vineland city'}
   'Visalia, California': {lat: 36.328, lon: -119.3285, precision: town, source: 'Census Gazetteer 2024: Visalia city'}
   'Volo, Illinois': {lat: 42.3303, lon: -88.1587, precision: town, source: 'Census Gazetteer 2024: Volo village'}
+  'Waco, Texas': {lat: 31.558, lon: -97.1898, precision: town, source: 'Census Gazetteer 2024: Waco city'}
   'Waipahu, Hawaii': {lat: 21.3849, lon: -158.011, precision: town, source: 'Census Gazetteer 2024: Waipahu CDP'}
   'Wall, Texas': {lat: 31.3741, lon: -100.3076, precision: town, source: 'USGS GNIS: Wall (Populated Place, Tom Green County, GNIS 1370774)'}
   'Walterboro, South Carolina': {lat: 32.9013, lon: -80.6762, precision: town, source: 'Census Gazetteer 2024: Walterboro city'}
@@ -900,11 +911,13 @@ places:
   'Welch, West Virginia': {lat: 37.428, lon: -81.5914, precision: town, source: 'Census Gazetteer 2024: Welch city'}
   'Wellton, Arizona': {lat: 32.6401, lon: -114.2152, precision: town, source: 'Census Gazetteer 2024: Wellton town'}
   'Wendover, Utah': {lat: 40.724, lon: -114.0251, precision: town, source: 'Census Gazetteer 2024: Wendover city'}
+  'Wentzville, Missouri': {lat: 38.8165, lon: -90.8708, precision: town, source: 'Census Gazetteer 2024: Wentzville city'}
   'West Jordan, Utah': {lat: 40.6027, lon: -112.0013, precision: town, source: 'Census Gazetteer 2024: West Jordan city'}
   'West Lebanon, New York': {lat: 42.4862, lon: -73.4662, precision: town, source: 'USGS GNIS: West Lebanon (Populated Place, Columbia County, GNIS 970782)'}
   'West Palm Beach, Florida': {lat: 26.7451, lon: -80.127, precision: town, source: 'Census Gazetteer 2024: West Palm Beach city'}
   'West Salem, Ohio': {lat: 40.9698, lon: -82.1079, precision: town, source: 'Census Gazetteer 2024: West Salem village'}
   'West Valley City, Utah': {lat: 40.6885, lon: -112.0118, precision: town, source: 'Census Gazetteer 2024: West Valley City city'}
+  'West, Texas': {lat: 31.8031, lon: -97.0946, precision: town, source: 'Census Gazetteer 2024: West city'}
   'Westfield, Indiana': {lat: 40.036, lon: -86.1522, precision: town, source: 'Census Gazetteer 2024: Westfield city'}
   'Westhampton, New York': {lat: 40.8468, lon: -72.6599, precision: town, source: 'Census Gazetteer 2024: Westhampton CDP'}
   'Wheat Ridge, Colorado': {lat: 39.7727, lon: -105.1048, precision: town, source: 'Census Gazetteer 2024: Wheat Ridge city'}
@@ -994,6 +1007,7 @@ strips:
   Castroville Municipal Airfield: {place: 'Castroville, Texas'}
   Cecil County Drag-O-Way: {place: 'Rising Sun, Maryland'}
   Cedar Creek Drag Strip (Bullitt Dragway): {place: 'Bullitt County, Kentucky'}
+  Central Michigan Airport (Edmore): {place: 'Edmore, Michigan'}
   Century 21 Raceway: {place: 'Aurora, Colorado'}
   Charioteers Dragway: {place: 'Hobbs, New Mexico'}
   Charlestown Dragway: {place: 'Charlestown, Rhode Island'}
@@ -1117,6 +1131,7 @@ strips:
   McConnell AFB runway: {place: 'Wichita, Kansas'}
   McMinnville Airport drag strip: {place: 'McMinnville, Oregon'}
   Menaul Truck Bypass drags: {place: 'Albuquerque, New Mexico'}
+  Mid-America Raceway: {place: 'Wentzville, Missouri'}
   Midway Drag Strip: {place: 'Grand Junction, Colorado'}
   Mile High Raceway: {place: 'Erie, Colorado'}
   Miller's Ferry Drag Strip: {place: 'Camden, Alabama'}

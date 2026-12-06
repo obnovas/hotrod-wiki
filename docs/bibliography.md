@@ -1410,3 +1410,14 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [mag] Jim Donnelly with Steve Reyes, "Byron Bracket Blitzkrieg," *Hemmings*, September 23, 2018. https://www.hemmings.com/stories/byron-bracket-blitzkrieg/
 - [local] "Local racing history featured at Tyrone Area History Museum," TyronePA.com, September 20, 2003; WTAJ News, June 27, 2023; Lightner Communications, June 29, 2023; Associated Press, 2016 (search excerpt). https://tyronepa.com/?p=45832
 - [oral] Jim Amos, *Ghost Drag Strip Stories*, Peterson Memorial Dragway segment, Bee On Video (YouTube), October 16, 2016. https://www.youtube.com/watch?v=yHoB98Wnk98
+
+## Round 61 additions (the Gateway Street Rods' nostalgia drags, Bruce Larson, Dean Jeffries, George Jezek, the Strokers of Saginaw)
+- [mag] "Smokin' In St. Louis: 10,000 turn out for Mid-America Nostalgia Drags," *Hot Rod*, December 1986; Todd Howard, "Nostalgia Drag Racing," *Hot Rod*, November 1987. https://www.hotrod.com/features/smokin-in-st-louis-december-1986-982-1334-86-1
+- [web] "Mid-America Raceway," Wikipedia; "Mid-America Raceways," The Third Turn. https://en.wikipedia.org/wiki/Mid-America_Raceway
+- [web] "First Annual USA-1 Nostalgia Dragfest a Smashing Success," Drag List, April 6, 1998 (an attendee's report). https://www.draglist.com/stories/larson98.htm
+- [mag] Jim Donnelly, *Jim Donnelly On Wheels*, September 2, 2020; Chris Holley, *Timeless Muscle*, November 29, 2023. https://jimdonnellyonwheels.com/2020/09/02/catching-up-with-drag-legend-and-funny-car-hero-bruce-larson/
+- [obit] W.J. Hennigan, *Los Angeles Times*, May 8, 2013; Paul Vitello, *The New York Times*, May 11, 2013 (preview); NPR, May 10, 2013; the family's obituary as quoted by The Monkees Home Page, May 8, 2013. https://www.latimes.com/local/obituaries/la-me-dean-jeffries-20130509-story.html
+- [mag] Drew Hardin, "SEMA Heritage: Dean Jeffries," *SEMA News*, August 2013. https://www.sema.org/news-media/enews/2013/34/sema-heritage-dean-jeffries
+- [oral] Kustomrama's pages on George Jezek, the Candy Cart, the 1931 Model A sedan and the Eliminators of West, from Jezek's own account to Sondre Kvipt (2023) and his photographs. https://kustomrama.com/wiki/Eliminators_of_West
+- [web] carnut.com, "NSRA Nats Memphis 71," with its index of Nationals years. https://www.carnut.com/show/71/nats/natp2.html
+- [oral] Kustomrama's pages on the Strokers of Saginaw, the club's photo collection and the Strokers Auto Revue, from Al Benaway's account (2021) and the club's collection. https://kustomrama.com/wiki/The_Strokers_of_Saginaw_Photo_Collection

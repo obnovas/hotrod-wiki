@@ -100,7 +100,7 @@ The biggest crowd was not for a race. In 1977 Grivins put on a concert with Bob 
 
 Grivins ran it for nearly 40 years and sold it in 2000 to Alec Pinsonneault, a Canadian businessman.[^ml22] Renamed U.S. 131 Motorsports Park, it got $14 million in renovations in 2002, the IHRA said, and it marked its 50th year in 2012.[^ds12] He was inducted into the Michigan Motor Sports Hall of Fame in 2004. He was living in Otsego when he died on January 28, 2022, at 83.[^ml22] His obituary says he was remembered "as being one of the nicest track owners that many drivers had ever raced for."[^obit22] A neighbor who had babysat for the family and worked at the dragway as a kid wrote that "He was a nice guy to the skinny kid next door."[^obit22] He had taken a parcel nobody could farm and made it a drag strip, with his mother at the concession stand.
 
-*See also:* [Muncie Dragway](muncie-dragway-albany-indiana.md), an Indiana strip that ran IHRA national events; [Great Lakes Dragaway](great-lakes-dragaway-union-grove.md), another Midwest strip; [Kil-Kare](kil-kare-dragway-xenia.md), an Ohio strip with its own family at the gate; [Don Garlits](../people/don-garlits.md).
+*See also:* [Muncie Dragway](muncie-dragway-albany-indiana.md), an Indiana strip that ran IHRA national events; [Great Lakes Dragaway](great-lakes-dragaway-union-grove.md), another Midwest strip; [Kil-Kare](kil-kare-dragway-xenia.md), an Ohio strip with its own family at the gate; [Don Garlits](../people/don-garlits.md); [The Strokers of Saginaw](strokers-of-saginaw-edmore-airport.md), who raced on the Edmore airport in 1957.
 
 ## Open questions & disputed details
 

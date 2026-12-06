@@ -17,6 +17,7 @@ Organized drag racing began with clubs, a borrowed airstrip and a few friendly p
 - [The Little Guy's Nationals: Byron Dragway (Byron, Ill.)](byron-dragway-leek-bracket-nationals.md): opened July 4, 1964; Ron Leek's big-money U.S. Bracket Nationals for the weekend doorslammer racer; a boy paid $5 to pick up paper who later bought the place (⚠ when the Bracket Nationals began; ◐ first four-lane).
 - [The Professor's Drag Strip (Ames, Iowa)](ames-drag-strip-nightcrawlers.md): a math professor, the Nightcrawlers and 260 feet of pavement, 1957–59.
 - [The Big S.I.R. (Sedalia, Mo.)](sedalia-big-sir.md): eleven years of plans, a world final promised, and half a drag strip, 1958–70.
+- [Seven Weekends of Fix-Up: The Gateway Street Rods' Nostalgia Drags (Wentzville, Mo.)](mid-america-raceway-gateway-street-rods-nostalgia-drags.md): a 15-member St. Louis street rod club rents an idle strip in 1985, borrows timers from the boat racers and flags off 662 pre-'65 cars in 1986 (⚠ the strip's length; ⚠ when the track opened).
 - [Where Could a Pocono Hot Rodder Race?](pocono-strips.md): a flood levee, Wind Gap, Bear Creek and a runway offer, 1958–68.
 - [Hey! Anybody Got a Drag Strip?](marin-cotati-strips.md): Marin County's eight-year strip hunt and the Cotati strip a police chief opened and closed, 1955–64.
 - [Memphis Comes to the Bootheel](semo-malden-drag-strip.md): Jaycees, an old Air Force base at Malden, Mo., and Memphis racers taking the trophies, from the first meet in 1961 to Joe Lunati's Corvair in 1966 and an AHRA season in 1971.
@@ -141,6 +142,7 @@ Organized drag racing began with clubs, a borrowed airstrip and a few friendly p
 - [Belleville's Gear Jammers & the St. Louis Strip Hunt](belleville-gear-jammers.md): a club that fined its own members, and a city that wanted a strip.
 - [Portsmouth, Ohio, 1956](portsmouth-kustom-kouriers.md): when a phone strike silenced the city, the hot rod club carried the messages.
 - [The Sedalia Drag-Ons](sedalia-drag-ons.md): courtesy cards, a half-fine bylaw and a truck rebuilt for a boys' ranch, 1957–64.
+- ["Hot Rod Was a Bad Word": The Strokers of Saginaw (Mich.)](strokers-of-saginaw-edmore-airport.md): a club formed in a 1955 civics class meets in a chicken coop, races in the dirt at the Edmore airport from 1957, rents the Batmobile for the fair, and is still meeting in 2020 (◐ the 1957 crowd).
 - [The Ridge Runners of Stroudsburg](stroudsburg-ridge-runners.md): a Pocono club court, a work detail, and a strip the club offered to buy.
 - [The Kingston Igniters](kingston-igniters.md): four years hunting for a Hudson Valley strip, then a motor club.
 - [Petitions, Jackets and a No-Ticket Rule](hanover-adams-county-clubs.md): Hanover, Gettysburg and Taneytown clubs ask permission, 1956–59.

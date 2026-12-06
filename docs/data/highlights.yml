@@ -2809,3 +2809,45 @@ highlights:
     added: '2026-12-05'
     eras: [1920s, 1960s]
     regions: [Northeast]
+
+  - id: jezek-fifteen-dollar-coop
+    headline: A $15 chicken coop became the street rod of the year
+    teaser: In 1968 George Jezek of West, Texas, paid $15 for a Model A sedan body a farmer had been using as a chicken
+      coop. He built it in his Waco garage, and it was Street Rodder's Street Rod of the Year for 1972.
+    link: people/george-jezek-west-texas-eliminators-poor-mans-deuce.md
+    evidence: from a farmer who had been using it as a chicken coop
+    source_type: Oral history
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-06'
+    eras: [1960s, 1970s]
+    regions: [Southwest]
+
+  - id: strokers-dirt-at-edmore
+    headline: Drag racing in the dirt at Edmore
+    teaser: With no strip near Saginaw, Mich., the Strokers and a local promoter got the use of a sand-and-grass airport
+      at Edmore in 1957. One founder's channeled '34 kept digging its pointed grille into the sand.
+    link: drag-racing/strokers-of-saginaw-edmore-airport.md
+    evidence: lost its pointed grille when it kept digging into the sand
+    source_type: Oral history
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-06'
+    eras: [1950s]
+    regions: [Midwest]
+
+  - id: gateway-boat-timers
+    headline: Timers borrowed from the boat racers
+    teaser: In 1986 the Gateway Street Rods ran flag-started nostalgia drags on an idle strip at Wentzville, Mo., with
+      timing equipment borrowed from a local boat drag association. A closed-circuit TV sent the times to the slip shack.
+    link: drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md
+    evidence: borrowed its timing equipment from a local boat drag association
+    source_type: Trade press
+    confidence: Medium
+    flag: none
+    grassroots: false
+    added: '2026-12-06'
+    eras: [1980s]
+    regions: [Midwest]

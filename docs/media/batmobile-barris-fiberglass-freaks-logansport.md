@@ -98,7 +98,7 @@ In 2003 a replica sculpture of the original Futura, made by auto body artist Mar
 
 The car Barris bought for a dollar sold at Barrett-Jackson in Scottsdale on January 19, 2013, for $4.2 million by the auction house's figure; other reports said $4.62 million.[^cbs13] Barris had kept it for almost fifty years. The copies were the ones that went out across the country and down the drag strips, and in Logansport they are still being built.[^ff4][^ffa]
 
-*See also:* [Dick Dean](../people/dick-dean-wyandotte-ghost-builder.md), who built TV cars at Barris's shop; [Tom Daniel and the Munster Koach](../people/tom-daniel-munster-koach-red-baron.md), the other famous TV car of the season; [the show circuit](show-circuit.md), where touring cars like these were seen; [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md), who did the Batmobile's metalwork.
+*See also:* [Dick Dean](../people/dick-dean-wyandotte-ghost-builder.md), who built TV cars at Barris's shop; [Tom Daniel and the Munster Koach](../people/tom-daniel-munster-koach-red-baron.md), the other famous TV car of the season; [the show circuit](show-circuit.md), where touring cars like these were seen; [Bill Cushenbery](../people/bill-cushenbery-wichita-monterey-bakersfield.md), who did the Batmobile's metalwork; [The Strokers of Saginaw](../drag-racing/strokers-of-saginaw-edmore-airport.md), who rented a Batmobile for the Saginaw fair.
 
 ## Open questions & disputed details
 

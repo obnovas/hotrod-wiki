@@ -843,5 +843,21 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 61 additions
+- A small-town striper's own account and photographs, given to Kustomrama in 2023 (drawn partly from *The Rodder's Journal* 15, 2001) → [George Jezek and the Eliminators of West](../people/george-jezek-west-texas-eliminators-poor-mans-deuce.md).
+- A founder's memories and a club's own photograph collection, with captions quoting 1957 newspaper clippings → [The Strokers of Saginaw](../drag-racing/strokers-of-saginaw-edmore-airport.md).
+- An attendee's report of the first USA-1 Nostalgia Dragfest on Drag List (1998); the Bruce Larson page otherwise rests on a journalist's blog and a magazine, and carries no Grassroots badge → [Bruce Larson](../people/bruce-larson-usa-1-dauphin-barn.md).
+- The Gateway Street Rods and Dean Jeffries pages rest on *Hot Rod* event reports and obituaries; neither carries the badge → [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md), [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md).
+
+### Round 61 status
+| Archive | Round 61 status |
+|---|---|
+| *The New York Times* obituary of Dean Jeffries (2013) | Readable only as a preview; the stunt injuries stay ◐. |
+| *Saginaw News*, *Greenville Daily News*, July 1957 | Not found online yet; the Edmore crowd and paving estimate stay ◐, known only from the club's captions. |
+| *St. Louis Post-Dispatch* and *St. Charles Journal*, 1985–88 | Not searched yet; whether the Gateway meet went on after 1987 stays open. |
+| *Street Rodder*, October 1972; *The Rodder's Journal* 15 (2001) | Not read; the Jezek page relies on Kustomrama's account of them. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).
