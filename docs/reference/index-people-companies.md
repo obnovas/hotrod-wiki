@@ -711,7 +711,7 @@
 | Meadors, Marc | Goodguys president; in the 2023 Goodguys feature, estimates the logo Deuce at least 200,000 miles | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Meadors, Marilyn | Hand-recorded the 1973 Lodi entries; co-founded Goodguys | [Lodi & Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md) |
 | Meguiar, Barry | Friend of Gene Winfield; said the people he trained must number "in the thousands" | [Gene Winfield](../people/gene-winfield-modesto-fade-mojave.md) |
-| Mid-America Raceway | Wentzville, Mo., road course and drag strip (⚠ 1963 or 1964 to 2004) | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
+| Mid-America Raceway | Wentzville, Mo., road course and drag strip (⚠ opened 1963 or 1964; ◐ last drag use Oct. 31, 2004, and sold in 2005, Wikipedia and The Third Turn) | [Gateway Street Rods](../drag-racing/mid-america-raceway-gateway-street-rods-nostalgia-drags.md) |
 | Miller, Chuck | Detroit customizer who built the full-size Red Baron for Show Promotions | [Tom Daniel](../people/tom-daniel-munster-koach-red-baron.md) |
 | M-N Raceway | The Simons' farm strip near Maize, Kan., from 1963 or 1964 (⚠) | [M-N Raceway](../drag-racing/m-n-raceway-wichita-simon-farm.md) |
 | Madison, Lita | Carroll Sheldon's niece; remembered the Kearney tower and concession stand | [Nebraska strips](../drag-racing/nebraska-flightland-grand-island-kearney.md) |
