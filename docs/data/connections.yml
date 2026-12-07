@@ -625,8 +625,8 @@ edges:
      evidence: ["The shop was his father's former carpentry shop, 30 by 60 feet, beside the house"]}
   - {from: artmorrison, to: nhra, type: scene, label: "Early customer cars held NHRA national records", page: companies/art-morrison-enterprises-fife.md,
      evidence: ["named three of his early cars that held NHRA national records"]}
-  - {from: vintageair, to: chisenhall, type: founded, label: "A Texas hot rodder who looked for his own niche", page: companies/vintage-air-chisenhall-san-antonio.md,
-     evidence: ["There were plenty of chassis builders, so he looked for his own niche"]}
+  - {from: vintageair, to: chisenhall, type: founded, label: "He thought he would be building chassis", page: companies/vintage-air-chisenhall-san-antonio.md,
+     evidence: ["I thought I would be building chassis"]}
   - {from: vintageair, to: sanantonio, type: hometown, label: "Still designing and building its systems in San Antonio at 50", page: companies/vintage-air-chisenhall-san-antonio.md,
      evidence: ["still designing and building its systems in San Antonio"]}
   - {from: chisenhall, to: sema, type: scene, label: "SEMA Hall of Fame, 2020", page: companies/vintage-air-chisenhall-san-antonio.md,

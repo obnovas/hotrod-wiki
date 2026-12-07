@@ -1341,9 +1341,9 @@ themes:
       - id: orange-airport-parachutes
         q: Why did drag racers at the Orange, Mass., airport watch the sky?
         a: >-
-          Because they shared the runway with skydivers. Five hot rod clubs asked the town for about three years, and from
-          1954 the Kiwanis-backed races drew homemade cars from all over New England. When the first race was, and when
-          the last, is told several ways ⚠ (see Open questions).
+          Because they shared the runway with skydivers. Car Craft says five hot rod clubs asked the town for about three
+          years, and from 1954 the Kiwanis-backed races drew homemade cars from all over New England. When the first race
+          was, who got permission, and when the last was, is told several ways ⚠ (see Open questions).
         link: drag-racing/orange-airport-drags-massachusetts-kiwanis.md
         also: [drag-racing/sanford-cain-bannister.md, drag-racing/charlestown-dragway-rhode-island.md]
         flag: drag-racing/orange-airport-drags-massachusetts-kiwanis.md#q-1
@@ -1673,9 +1673,9 @@ themes:
       - id: vintage-air-start
         q: How did Vintage Air start?
         a: >-
-          Jack Chisenhall, a Texas hot rodder who found the chassis business crowded, began putting air conditioning in old
-          cars because of the heat. A complete system he built for a 1932 Ford and took to a 1976 street rod show launched
-          the San Antonio company; that story rests on his own account ◐ (see Open questions).
+          Jack Chisenhall, who said he thought he would build chassis, began putting air conditioning in old cars because of
+          the heat. By his account and the company's, a 1976 street rod show launched the San Antonio company; the '32 Ford
+          and which show it was rest on that account ◐ (see Open questions).
         link: companies/vintage-air-chisenhall-san-antonio.md
         also: [street-rodding/nsra-early-nationals.md, eras/1990s-pro-touring-garage-engineers.md]
         flag: companies/vintage-air-chisenhall-san-antonio.md#q-1
@@ -1932,7 +1932,7 @@ themes:
           cars from the '68 Camaro and won the 1989 NHRA Funny Car championship.
         link: people/bruce-larson-usa-1-dauphin-barn.md
         also: [drag-racing/york-us-30-dragway-thomasville.md, drag-racing/linden-njta-new-jersey-short-strips.md]
-        flag: people/bruce-larson-usa-1-dauphin-barn.md#q-3
+        flag: [people/bruce-larson-usa-1-dauphin-barn.md#q-3, people/bruce-larson-usa-1-dauphin-barn.md#q-2]
       - id: who-was-dean-jeffries
         q: Who was Dean Jeffries?
         a: >-
@@ -1983,11 +1983,12 @@ themes:
         q: Who was Andy Brizio?
         a: >-
           A San Francisco hot rodder who sold the Instant T, a $595 T-bucket chassis with a catalog of bolt-on parts, won
-          America's Most Beautiful Roadster in 1970 in Art Himsl's paint, and threw Andy's Picnic from 1966 to 2017. When
-          the Instant T began is told several ways ⚠ (see Open questions).
+          America's Most Beautiful Roadster in 1970 in Art Himsl's paint, and threw Andy's Picnic, a first in 1966 and a
+          final one in 2017. When the Instant T began is told several ways ⚠ (see Open questions). Where that first picnic
+          was is also disputed ⚠ (see Open questions).
         link: people/andy-brizio-instant-t-picnic.md
         also: [eras/1970s-street-rod-nationals.md, people/rod-powell-salinas-flames.md]
-        flag: people/andy-brizio-instant-t-picnic.md#q-1
+        flag: [people/andy-brizio-instant-t-picnic.md#q-1, people/andy-brizio-instant-t-picnic.md#q-2]
   - id: cars-customs-and-techniques
     title: Cars, customs and techniques
     questions:

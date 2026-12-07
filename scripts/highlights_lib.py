@@ -24,7 +24,7 @@ IMAGES = DOCS / "assets" / "images"
 SOURCE_TYPES = [
     "Local news", "Oral history", "Obituary", "Club newsletter", "Municipal record",
     "Historical marker", "Family account", "Local history site", "Forum post",
-    "Archive", "Patent", "Trade press", "Museum / HOF",
+    "Archive", "Patent", "Trade press", "Event coverage", "Museum / HOF",
 ]
 # Source types that count as local / homegrown on their own.
 GRASSROOTS_TYPES = {
