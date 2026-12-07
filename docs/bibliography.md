@@ -1424,3 +1424,16 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [oral] Kustomrama's pages on George Jezek, the Candy Cart, the 1931 Model A sedan and the Eliminators of West, from Jezek's own account to Sondre Kvipt (2023) and his photographs. https://kustomrama.com/wiki/Eliminators_of_West
 - [web] carnut.com, "NSRA Nats Memphis 71," with its index of Nationals years. https://www.carnut.com/show/71/nats/natp2.html
 - [oral] Kustomrama's pages on the Strokers of Saginaw, the club's photo collection and the Strokers Auto Revue, from Al Benaway's account (2021) and the club's collection. https://kustomrama.com/wiki/The_Strokers_of_Saginaw_Photo_Collection
+
+## Round 62 additions (the Orange airport drags, Fargo's Broadway, Vintage Air, Andy Brizio, Metalflake)
+- [local] Carla Charter, "North Quabbin History: The Orange drag strip," *Athol Daily News*, December 11, 2020.
+- [local] *Greenfield Recorder*, June 7 and June 19, 2022, on the last Orange Drag Strip Reunion (the first citing *Hemmings*).
+- [mag] Steve Magnante, *Car Craft*, August 2, 2013, on the Orange drag strip and its reunion.
+- [web] Audrain Automobile Museum, on Michael "Jack" Hartney and Little Arrow; Pete's Tire Barns, company history; Drag Strip List, Massachusetts (read only as search-index excerpts).
+- [local] Andrea Hunter Halgrimson, *The Forum* (Fargo-Moorhead), August 18, 2012; *The Forum*, July 8, 2005, June 2, 2010 and March 12, 2017; *Grand Forks Herald*, August 7, 2021.
+- [local] NDSU Archives, Fargo Forum newspaper index (headlines, 1987–95), and its Fargo History page on the Bison Hotel.
+- [mag] Larry Edsall, ClassicCars.com *Journal*, November 13, 2018 (with Jack Chisenhall's reply); SEMA Hall of Fame, 2020; RacingJunk, July 2, 2025; Vintage Air's 2016 and 2026 anniversary posts.
+- [obit] Andy Brizio, *Ledger Dispatch* (ledger.news), August 22, 2023; *Fuel Curve*, September 12, 2023.
+- [mag] Geisert, *Street Rodder*, January 31, 2007; Larry Martinelli, HotRod Hotline, August 20, 2017; Kustomrama, Andy Brizio.
+- [mag] John Gilbert, "All That Glitters," *Modern Rodding*, November 2025.
+- [web] Kustomrama, "Metalflake Paint," "Jim and George Bernardo's 1957 Plymouth" and "Bernardo Auto Body Customs"; Flake King, "History of Metal Flake."

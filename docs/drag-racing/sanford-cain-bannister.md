@@ -107,7 +107,7 @@ For a runway fight that went the other way, see [Tear Gas on the Runways (Pennsa
 
 They had put the barricades up so the pilots would not land. They had changed engines behind the motel. The dealership still raced the Hurri-Cain.
 
-*See also:* Connecticut, whose racers had only out-of-state airfield strips such as Sanford until 1961: [Help Them Get a Drag Strip (Connecticut)](connecticut-clubs-nutmeg-state-timing-association.md). The New England Hot Rod Council that ran Sanford went on to build [New England Dragway at Epping, N.H.](new-england-dragway-epping.md), and four Sanford racers started [Winterport Dragway in Maine](winterport-fernald-field-maine.md).
+*See also:* Connecticut, whose racers had only out-of-state airfield strips such as Sanford until 1961: [Help Them Get a Drag Strip (Connecticut)](connecticut-clubs-nutmeg-state-timing-association.md). The New England Hot Rod Council that ran Sanford went on to build [New England Dragway at Epping, N.H.](new-england-dragway-epping.md), and four Sanford racers started [Winterport Dragway in Maine](winterport-fernald-field-maine.md); [the Orange airport drags](orange-airport-drags-massachusetts-kiwanis.md), the Massachusetts runway on the same circuit.
 
 ## Open questions & disputed details
 

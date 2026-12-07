@@ -859,5 +859,21 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 62 additions
+- A monthly local history column in the town paper, with three racers' own memories (*Athol Daily News*, 2020), and a reunion founder's interviews in the county paper (*Greenfield Recorder*, 2022) → [The Orange Airport Drags](../drag-racing/orange-airport-drags-massachusetts-kiwanis.md).
+- A newspaper librarian's own memories in her column (*The Forum*, 2012) and a university archive's index of the town paper's headlines → [Fargo's Broadway](../places/fargo-broadway-draggin-cruise.md).
+- The Vintage Air, Andy Brizio and Metalflake pages rest on trade press, an obituary and an online encyclopedia; none carries the badge → [Vintage Air](../companies/vintage-air-chisenhall-san-antonio.md), [Andy Brizio](../people/andy-brizio-instant-t-picnic.md), [Metalflake](../cars/metalflake-dobeckmun-scritchfield-bernardo.md).
+
+### Round 62 status
+| Archive | Round 62 status |
+|---|---|
+| Drag Strip List, Massachusetts pages | The pages render only in a browser; read as search-index excerpts, so its dates are cited as such. |
+| Fargo's municipal code (municode.com) | Refused the fetch (403); the ordinance's current wording is a next lead. |
+| *Fargo Forum*, 1987–95 stories | Known only by their index headlines at NDSU; not read. |
+| *Gardner News* | Refused the fetch (406); not used. |
+| *Hot Rod*, February and March 1961 | Not read whole; the Metalflake page relies on *Modern Rodding* and Kustomrama. |
+| Patents | None this round. |
+| Images | None this round. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

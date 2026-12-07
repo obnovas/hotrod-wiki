@@ -90,7 +90,7 @@ Ginsburg went on to manage radio stations and, in the 1980s, to help launch a Bo
 
 The lot had a pecking order and a Ginsburger on a 45. The race was to the overpass. Then the spot was paved over.
 
-*See also:* [The Restless Ribbon](brookside-restless-ribbon-tulsa.md), Tulsa's drive-in pecking order; and [New England Dragway](../drag-racing/new-england-dragway-epping.md), the strip the region's clubs built in 1966.
+*See also:* [The Restless Ribbon](brookside-restless-ribbon-tulsa.md), Tulsa's drive-in pecking order; and [New England Dragway](../drag-racing/new-england-dragway-epping.md), the strip the region's clubs built in 1966; [the Orange airport drags](../drag-racing/orange-airport-drags-massachusetts-kiwanis.md), where Massachusetts racers ran legally in the same years.
 
 ## Open questions & disputed details
 

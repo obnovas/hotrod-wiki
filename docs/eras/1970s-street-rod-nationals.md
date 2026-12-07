@@ -78,7 +78,7 @@ Two years after the event, *Hot Rod* gave the same count: the first Nationals "d
 
 The 7th floor never approved it. The staff went ahead anyway, and that hayfield in Peoria is where the 600 street rods came.
 
-*See also:* [Pro Street, from a Dayton Garage](1980s-pro-street.md); [Speedway Motors](../companies/speedway-motors-lincoln.md), at the first Nationals in 1970; [Come Get Stuck in Lodi](../street-rodding/lodi-mini-nats-goodguys-meadors.md), the West Coast's Mini-Nats; [Home of The California Kid](../media/california-kid-pete-and-jakes-peculiar.md), the TV movie coupe of 1974.
+*See also:* [Pro Street, from a Dayton Garage](1980s-pro-street.md); [Speedway Motors](../companies/speedway-motors-lincoln.md), at the first Nationals in 1970; [Come Get Stuck in Lodi](../street-rodding/lodi-mini-nats-goodguys-meadors.md), the West Coast's Mini-Nats; [Home of The California Kid](../media/california-kid-pete-and-jakes-peculiar.md), the TV movie coupe of 1974; [Andy Brizio](../people/andy-brizio-instant-t-picnic.md), who drove his AMBR Instant T to Peoria; [Vintage Air](../companies/vintage-air-chisenhall-san-antonio.md), the air conditioning that came out of the revival.
 
 ## Images
 

@@ -9,6 +9,7 @@ A few machines carry whole eras on their bodywork, and each period had its own w
 - [Beast III (Herbert/Schapel streamliner, 1952)](beast-iii.md)
 - [Hill Bros. Red Baron](hill-bros-red-baron.md): '33 Willys AA/GS, from Virginia to the Hrudkas to Cleveland in 1967.
 - [Techniques & Period Styles](techniques-and-styles.md): the "fake Cord," metal-finish vs. lead, the lead-sled era, flathead talk and a pointer to Pro Street.
+- [Foil Cut Into Tiny Squares: How Metalflake Reached the Custom Shops](metalflake-dobeckmun-scritchfield-bernardo.md): a packaging company's foil, the XPAK 400, Dick Scritchfield's roadster on the February 1961 *Hot Rod*, a quickie Buick that failed, Starbird in Wichita and the Bernardo brothers in Milford, Conn. (⚠ where the first car was shown).
 
 **Elsewhere in the archive**
 

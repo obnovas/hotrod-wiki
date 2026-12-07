@@ -2851,3 +2851,45 @@ highlights:
     added: '2026-12-06'
     eras: [1980s]
     regions: [Midwest]
+
+  - id: orange-watch-for-parachutes
+    headline: Watch out for parachutes
+    teaser: At the Orange, Mass., airport the drag racers shared the runway with skydivers. "You had to watch out for
+      parachutes landing at the same time," a New Hampshire racer who built his dragster in his garage remembered.
+    link: drag-racing/orange-airport-drags-massachusetts-kiwanis.md
+    evidence: You had to watch out for parachutes landing at the same time
+    source_type: [Local news, Oral history]
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-07'
+    eras: [1950s, 1960s]
+    regions: [Northeast]
+
+  - id: fargo-u-turn-at-penney
+    headline: A U-turn in front of the J.C. Penney store
+    teaser: In 1950s Fargo, N.D., "draggin' Broadway" meant a loop from the Bison Hotel down four lanes of Broadway to
+      a U-turn at the J.C. Penney store, the better for visiting between cars, as the paper's librarian remembered.
+    link: places/fargo-broadway-draggin-cruise.md
+    evidence: made a U-turn just north of the Northern Pacific tracks in front of the J.C. Penney store
+    source_type: [Local news]
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-07'
+    eras: [1950s]
+    regions: [Midwest]
+
+  - id: brizio-potato-salad
+    headline: 750 pounds of potato salad
+    teaser: Andy Brizio's picnic for hot rod friends began with about 30 cars. By 1969 at Crow Canyon it was serving 750
+      pounds of potato salad and thousands of hot dogs, and it kept going until 2017.
+    link: people/andy-brizio-instant-t-picnic.md
+    evidence: 750 pounds of potato salad
+    source_type: [Trade press]
+    confidence: Medium
+    flag: none
+    grassroots: false
+    added: '2026-12-07'
+    eras: [1960s, 2010s]
+    regions: [West]

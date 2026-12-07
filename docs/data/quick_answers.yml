@@ -1338,6 +1338,15 @@ themes:
         link: drag-racing/odessa-quarter-masters-penwell-raceway.md
         also: [drag-racing/big-spring-lions-club-drag-strip-deshazo.md, drag-racing/canyon-orchids-celtics-amarillo.md]
         flag: drag-racing/odessa-quarter-masters-penwell-raceway.md#q-1
+      - id: orange-airport-parachutes
+        q: Why did drag racers at the Orange, Mass., airport watch the sky?
+        a: >-
+          Because they shared the runway with skydivers. Five hot rod clubs asked the town for about three years, and from
+          1954 the Kiwanis-backed races drew homemade cars from all over New England. When the first race was, and when
+          the last, is told several ways ⚠ (see Open questions).
+        link: drag-racing/orange-airport-drags-massachusetts-kiwanis.md
+        also: [drag-racing/sanford-cain-bannister.md, drag-racing/charlestown-dragway-rhode-island.md]
+        flag: drag-racing/orange-airport-drags-massachusetts-kiwanis.md#q-1
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1498,6 +1507,15 @@ themes:
           had a car count of about 600.
         link: places/back-to-the-bricks-flint-saginaw-street.md
         also: [places/woodward.md]
+      - id: fargo-draggin-broadway
+        q: What was "draggin' Broadway" in Fargo, N.D.?
+        a: >-
+          The 1950s teenage loop from the Bison Hotel down Broadway to a U-turn in front of the J.C. Penney store and back.
+          The city banned cruising there in 1993, with a fine of up to $500, and lifted the ban for summer cruise nights
+          from 2005. How long those nights ran is told several ways ⚠ (see Open questions).
+        link: places/fargo-broadway-draggin-cruise.md
+        also: [places/dragging-main.md, drag-racing/north-dakota-minot-borrowed-strips.md]
+        flag: places/fargo-broadway-draggin-cruise.md#q-1
   - id: companies-and-parts
     title: Companies and the parts business
     questions:
@@ -1652,6 +1670,15 @@ themes:
           in 2022 Art sold the controlling interest to his own engineer, Matt Jones.
         link: companies/art-morrison-enterprises-fife.md
         also: [eras/1980s-pro-street.md, eras/1990s-pro-touring-garage-engineers.md]
+      - id: vintage-air-start
+        q: How did Vintage Air start?
+        a: >-
+          Jack Chisenhall, a Texas hot rodder who found the chassis business crowded, began putting air conditioning in old
+          cars because of the heat. A complete system he built for a 1932 Ford and took to a 1976 street rod show launched
+          the San Antonio company; that story rests on his own account ◐ (see Open questions).
+        link: companies/vintage-air-chisenhall-san-antonio.md
+        also: [street-rodding/nsra-early-nationals.md, eras/1990s-pro-touring-garage-engineers.md]
+        flag: companies/vintage-air-chisenhall-san-antonio.md#q-1
   - id: people
     title: People
     questions:
@@ -1952,6 +1979,15 @@ themes:
         link: people/boyd-coddington-rupert-billet-wheels.md
         also: [street-rodding/lodi-mini-nats-goodguys-meadors.md, eras/1980s-pro-street.md]
         flag: people/boyd-coddington-rupert-billet-wheels.md#q-2
+      - id: who-was-andy-brizio
+        q: Who was Andy Brizio?
+        a: >-
+          A San Francisco hot rodder who sold the Instant T, a $595 T-bucket chassis with a catalog of bolt-on parts, won
+          America's Most Beautiful Roadster in 1970 in Art Himsl's paint, and threw Andy's Picnic from 1966 to 2017. When
+          the Instant T began is told several ways ⚠ (see Open questions).
+        link: people/andy-brizio-instant-t-picnic.md
+        also: [eras/1970s-street-rod-nationals.md, people/rod-powell-salinas-flames.md]
+        flag: people/andy-brizio-instant-t-picnic.md#q-1
   - id: cars-customs-and-techniques
     title: Cars, customs and techniques
     questions:
@@ -2104,6 +2140,15 @@ themes:
         link: people/bill-cushenbery-wichita-monterey-bakersfield.md
         also: [people/darryl-starbird-wichita-show-man.md, media/batmobile-barris-fiberglass-freaks-logansport.md]
         flag: people/bill-cushenbery-wichita-monterey-bakersfield.md#q-3
+      - id: metalflake-origins
+        q: Where did Metalflake paint come from?
+        a: >-
+          From Dobeckmun, a Dow Chemical packaging division that cut aluminum foil into microscopic squares. George Barris
+          used it on the XPAK 400 in 1959, and Dick Scritchfield's roadster showed it on Hot Rod's February 1961 cover.
+          Where the XPAK was first shown is told two ways ⚠ (see Open questions).
+        link: cars/metalflake-dobeckmun-scritchfield-bernardo.md
+        also: [people/darryl-starbird-wichita-show-man.md, people/joe-bailon-candy-apple.md]
+        flag: cars/metalflake-dobeckmun-scritchfield-bernardo.md#q-1
   - id: media-and-shows
     title: Media and shows
     questions:

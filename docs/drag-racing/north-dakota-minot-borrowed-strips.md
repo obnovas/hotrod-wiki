@@ -108,7 +108,7 @@ The rest of the state kept borrowing runways. The Dakota Drag Racing Association
 
 A coupe left Beach for Oklahoma City. A car raced a Cessna at the Minot airport. Struksnes never raced at home. As late as 2007, the state still had not one quarter-mile. Drag racing was happening everywhere but here.
 
-*See also:* [Sioux Falls and South Dakota's clubs](sioux-falls-south-dakota-clubs.md), the next state south; [Montana's clubs](montana-hoodoos-road-runners-royal-coachmen.md), where Olson raced; and [Casper and Wyoming's strips](casper-bar-nunn-wyoming-strips.md), where another thinly settled state raced on old airports. Tucson had its own car-against-an-airplane race: see [the Davis-Monthan strip](tucson-davis-monthan-speed-sport.md).
+*See also:* [Sioux Falls and South Dakota's clubs](sioux-falls-south-dakota-clubs.md), the next state south; [Montana's clubs](montana-hoodoos-road-runners-royal-coachmen.md), where Olson raced; and [Casper and Wyoming's strips](casper-bar-nunn-wyoming-strips.md), where another thinly settled state raced on old airports. Tucson had its own car-against-an-airplane race: see [the Davis-Monthan strip](tucson-davis-monthan-speed-sport.md); [draggin' Broadway](../places/fargo-broadway-draggin-cruise.md), Fargo's cruise.
 
 ## Open questions & disputed details
 

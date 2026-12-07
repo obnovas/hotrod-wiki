@@ -188,6 +188,9 @@ nodes:
   - {id: minneapolis, label: "Minneapolis, Minn.", type: place, page: companies/house-of-kolor-kosmoski-minneapolis.md}
   - {id: artmorrison, label: Art Morrison Enterprises, type: company, group: garage-born, page: companies/art-morrison-enterprises-fife.md}
   - {id: fife,       label: "Fife, Wash.", type: place, page: companies/art-morrison-enterprises-fife.md}
+  - {id: vintageair, label: Vintage Air, type: company, group: garage-born, page: companies/vintage-air-chisenhall-san-antonio.md}
+  - {id: chisenhall, label: Jack Chisenhall, type: person, page: companies/vintage-air-chisenhall-san-antonio.md}
+  - {id: sanantonio, label: "San Antonio, Texas", type: place, page: companies/vintage-air-chisenhall-san-antonio.md}
 edges:
   # ----- Hurst
   - {from: hurst, to: ghurst, type: founded, label: "Hurst-Campbell's founder and namesake", page: companies/hurst-campbell.md,
@@ -622,3 +625,11 @@ edges:
      evidence: ["The shop was his father's former carpentry shop, 30 by 60 feet, beside the house"]}
   - {from: artmorrison, to: nhra, type: scene, label: "Early customer cars held NHRA national records", page: companies/art-morrison-enterprises-fife.md,
      evidence: ["named three of his early cars that held NHRA national records"]}
+  - {from: vintageair, to: chisenhall, type: founded, label: "A Texas hot rodder who looked for his own niche", page: companies/vintage-air-chisenhall-san-antonio.md,
+     evidence: ["There were plenty of chassis builders, so he looked for his own niche"]}
+  - {from: vintageair, to: sanantonio, type: hometown, label: "Still designing and building its systems in San Antonio at 50", page: companies/vintage-air-chisenhall-san-antonio.md,
+     evidence: ["still designing and building its systems in San Antonio"]}
+  - {from: chisenhall, to: sema, type: scene, label: "SEMA Hall of Fame, 2020", page: companies/vintage-air-chisenhall-san-antonio.md,
+     evidence: ["SEMA put him in its Hall of Fame in 2020"]}
+  - {from: chisenhall, to: memphis, type: scene, label: "His first Street Rod Nationals, in Memphis", page: companies/vintage-air-chisenhall-san-antonio.md, flag: none,
+     evidence: ["That was when he went to his first Street Rod Nationals, in Memphis."]}

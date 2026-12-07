@@ -127,6 +127,7 @@ nav:
       - 'Dean Jeffries and the Monkeemobile (Osage, Iowa, to North Hollywood)': people/dean-jeffries-osage-cahuenga-monkeemobile.md
       - 'George Jezek and the Eliminators of West (West and Waco, Texas)': people/george-jezek-west-texas-eliminators-poor-mans-deuce.md
       - 'Bruce Larson and the USA-1 Dragfest (Camp Hill and Dauphin, Pa.)': people/bruce-larson-usa-1-dauphin-barn.md
+      - "Andy Brizio and Andy's Picnic (San Francisco and Colma, Calif.)": people/andy-brizio-instant-t-picnic.md
   - Companies & Shops:
       - companies/index.md
       - Web of Influence (the connections map): companies/web-of-influence.md
@@ -153,11 +154,13 @@ nav:
           - Ringbrothers (Spring Green, Wis.): companies/ringbrothers-spring-green.md
           - House of Kolor (Minneapolis): companies/house-of-kolor-kosmoski-minneapolis.md
           - Art Morrison Enterprises (Fife, Wash.): companies/art-morrison-enterprises-fife.md
+          - Vintage Air (San Antonio): companies/vintage-air-chisenhall-san-antonio.md
   - Cars & Techniques:
       - cars/index.md
       - Beast III Streamliner: cars/beast-iii.md
       - Hill Bros. Red Baron Willys: cars/hill-bros-red-baron.md
       - Techniques & Period Styles: cars/techniques-and-styles.md
+      - "Metalflake Reaches the Custom Shops (1959–61)": cars/metalflake-dobeckmun-scritchfield-bernardo.md
   - Customs & Kustom Kulture:
       - customs/index.md
       - Hirohata Mercury: customs/hirohata-mercury.md
@@ -283,6 +286,7 @@ nav:
           - "Greybull & Cheyenne, Wyoming": drag-racing/greybull-cheyenne-wyoming-strips.md
           - "Las Vegas, Henderson & Southern Nevada's Strips": drag-racing/las-vegas-henderson-drag-strips.md
           - "Charlestown Dragway & the Navy Runway (R.I.)": drag-racing/charlestown-dragway-rhode-island.md
+          - "The Orange Airport Drags (Orange, Mass.)": drag-racing/orange-airport-drags-massachusetts-kiwanis.md
           - "Milton Speedway, Vermont's Only Strip": drag-racing/milton-speedway-vermont.md
           - "Kanawha Valley Drag Strip (Winfield, W.Va.)": drag-racing/kanawha-valley-drag-strip-winfield.md
           - "Kahuku Point & Hawaii Raceway Park (Oahu)": drag-racing/kahuku-point-hawaii-drag-strip.md
@@ -406,6 +410,7 @@ nav:
           - "16th Street & Colfax, Denver": places/denver-16th-street-colfax-scotchman.md
           - "King & Story, San Jose: Lowrider Magazine and the Ban": places/king-and-story-san-jose-lowrider-magazine.md
           - "The Intruders and Cruising in Phoenix": places/intruders-phoenix-lowriders-cruising.md
+          - "Draggin' Broadway, Fargo, N.D.": places/fargo-broadway-draggin-cruise.md
   - "Voices: In Their Own Words":
       - voices/index.md
       - Blackie Gold (Muroc, 1930s): voices/blackie-gold.md
