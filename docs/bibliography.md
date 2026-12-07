@@ -1418,6 +1418,9 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [mag] Jim Donnelly, *Jim Donnelly On Wheels*, September 2, 2020; Chris Holley, *Timeless Muscle*, November 29, 2023. https://jimdonnellyonwheels.com/2020/09/02/catching-up-with-drag-legend-and-funny-car-hero-bruce-larson/
 - [obit] W.J. Hennigan, *Los Angeles Times*, May 8, 2013; Paul Vitello, *The New York Times*, May 11, 2013 (preview); NPR, May 10, 2013; the family's obituary as quoted by The Monkees Home Page, May 8, 2013. https://www.latimes.com/local/obituaries/la-me-dean-jeffries-20130509-story.html
 - [mag] Drew Hardin, "SEMA Heritage: Dean Jeffries," *SEMA News*, August 2013. https://www.sema.org/news-media/enews/2013/34/sema-heritage-dean-jeffries
+- [oral] Arthur St. Antoine, interview with Dean Jeffries, *Motor Trend Classic*, Issue 2 (2006), republished May 7, 2013. https://www.motortrend.com/features/c12-0511-dean-jeffries-interview
+- [mag] Jason Torchinsky, "Why Is George Barris Getting Credit For The Monkeemobile?", Jalopnik, March 1, 2012. https://www.jalopnik.com/why-is-george-barris-getting-credit-for-the-monkeemobil-5889688/
+- [mag] Jeff Peek, "Unlike The Monkees, the Monkeemobile always made its own music," Hagerty, May 8, 2023. https://www.hagerty.com/media/automotive-history/unlike-the-monkees-the-monkeemobile-always-sang-its-own-tunes/
 - [oral] Kustomrama's pages on George Jezek, the Candy Cart, the 1931 Model A sedan and the Eliminators of West, from Jezek's own account to Sondre Kvipt (2023) and his photographs. https://kustomrama.com/wiki/Eliminators_of_West
 - [web] carnut.com, "NSRA Nats Memphis 71," with its index of Nationals years. https://www.carnut.com/show/71/nats/natp2.html
 - [oral] Kustomrama's pages on the Strokers of Saginaw, the club's photo collection and the Strokers Auto Revue, from Al Benaway's account (2021) and the club's collection. https://kustomrama.com/wiki/The_Strokers_of_Saginaw_Photo_Collection

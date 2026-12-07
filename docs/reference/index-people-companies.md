@@ -563,7 +563,7 @@
 | Jarvis, Gary | Winfield, W.Va., racer; a founder of the West Virginia Drag Racers Hall of Fame | [Winfield, W.Va.](../drag-racing/kanawha-valley-drag-strip-winfield.md) |
 | Jasiewicz, Tom | Photographed the *Vanishing Point* crash set at Cisco, Utah, June 1970 ◐ | [*Vanishing Point*](../media/vanishing-point-cisco-goldfield-1970.md) |
 | Jay's Hot Rod Upholstery | Jay Peterson's shop, Pine Island, Minn., since 1998 | [Trim shops](../people/don-angland-jay-peterson-trim-shops.md) |
-| Jeffries, Dean | Osage, Iowa, 1933; striping at Barris in 1955, wouldn't tell Larry Watson where he bought his brushes; the Mantaray, Black Beauty and the Monkeemobile | [Larry Watson](../people/larry-watson-bellflower-paint.md), [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md) |
+| Jeffries, Dean | Osage, Iowa, 1933; striping at Barris in 1955, wouldn't tell Larry Watson where he bought his brushes; the Mantaray and Black Beauty, and the Monkeemobile at his Cahuenga Boulevard shop | [Larry Watson](../people/larry-watson-bellflower-paint.md), [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md) |
 | JEGS / Coughlin, Jeg Sr. | Columbus, Ohio, speed shop (1960) turned mail-order house; HQ in Delaware, Ohio (1999) | [JEGS](../companies/jegs.md), [Midwest & East Threads](../places/midwest-east.md) |
 | Jenkins, Bill "Grumpy" | Stubby tech man with a cigar who classified and staged cars at York | [York U.S. 30](../drag-racing/york-us-30-dragway-thomasville.md) |
 | Jennings, Shawn | Salina Raceway Facebook page; found the starting line, 2026 | [Salina](../drag-racing/salina-raceway-old-runway-kansas.md) |
