@@ -705,7 +705,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1993 | Mark Stielow's white '69 Camaro runs the One Lap of America, burns at Michigan International Speedway, then wins *Car Craft*'s Real Street Eliminator in St. Louis | [Pro-Touring](../eras/1990s-pro-touring-garage-engineers.md) |
 | 1993 | Pat Joffrion, back after 21 years, borrows a helmet and races his Corvette at State Capitol Raceway | [No Problem Raceway](../drag-racing/no-problem-raceway-belle-rose-joffrion.md) |
 | 1993 | Shades of the Past moves to a leased pasture, home for 17 years | [Shades of the Past](../street-rodding/shades-of-the-past-pigeon-forge-alloway.md) |
-| 1993 | Fargo bans cruising on Broadway, with a fine of up to $500 (Aug) | [Fargo's Broadway](../places/fargo-broadway-draggin-cruise.md) |
+| 1993 | Fargo's *Forum* index: the commission "slates action" on an anti-cruising ordinance July 19 (that headline is July 7); then Aug. 3, 5 and 7, and a fine of up to $500 | [Fargo's Broadway](../places/fargo-broadway-draggin-cruise.md) |
 | 1994 | Lee Nelson sells Polar Dragway to a group incorporated as Top End, Inc. (Nov); renamed Alaska Raceway Park; the Lackeys join in 1994 or 1995 ⚠ and become sole owners in 1998 | [Palmer](../drag-racing/palmer-alaska-polar-dragway.md) |
 | 1994 | Hobart's council unanimously turns down reopening U.S. 30 (Dec) | [U.S. 30 Dragstrip](../drag-racing/us-30-dragstrip-hobart-indiana.md) |
 | 1995 | Joe Genova sells Ron's Drive-In to Denny Hegewald | [Ron's Drive-In](../places/rons-drive-in-sprague-avenue-spokane-valley.md) |
@@ -799,7 +799,8 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 2017 | Joe Bailon dies at 94 (Sept 25), his Miss Elegance 2 unfinished | [Joe Bailon](../people/joe-bailon-candy-apple.md) |
 | 2017 | Pete Chapouris dies at 76 (Jan 6) | [California Kid](../media/california-kid-pete-and-jakes-peculiar.md) |
 | 2017 | The 40th-anniversary Bandit Run comes to Jonesboro, Ga. (June) | [Smokey and the Bandit](../media/smokey-and-the-bandit-jonesboro-mcdonough.md) |
-| 2017 | Final Andy's Picnic at Sutter Creek, 625 hot rods (Aug 20); Fargo replaces Cruisin' Broadway with Cars and Coffee | [Andy Brizio](../people/andy-brizio-instant-t-picnic.md), [Fargo's Broadway](../places/fargo-broadway-draggin-cruise.md) |
+| 2017 ⚠ | Final Andy's Picnic at Sutter Creek (Aug 20): HotRod Hotline counted 625 through the gate and 550 registered; *Fuel Curve* says more than 700 ⚠ | [Andy Brizio](../people/andy-brizio-instant-t-picnic.md) |
+| 2017 ⚠ | Fargo's cruise nights end (2012, or later ⚠); the *Forum*'s 2017 story says Cars and Coffee replaced Cruisin' Broadway | [Fargo's Broadway](../places/fargo-broadway-draggin-cruise.md) |
 | 2018 | Firebird Raceway listed on the National Register of Historic Places (Dec 24; announced 2019) | [Firebird / Bootleggers](../drag-racing/firebird-raceway-idaho-bootleggers.md) |
 | 2018 ⚠ | Tom McEwen dies (June 10 or June 11) | [Tom McEwen](../people/tom-mcewen.md) |
 | 2018 | The Kiernans' *Bullitt* Mustang is shown at the Detroit auto show (Jan 14) | [*Bullitt* Mustang](../media/bullitt-mustang-kiernan-hendersonville.md) |
