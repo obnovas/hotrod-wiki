@@ -479,7 +479,7 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1966 | Barris files his Batmobile design patent (Mar 11; D205,998 issued Oct 18) | [Batmobile copies](../media/batmobile-barris-fiberglass-freaks-logansport.md), [Patents](patents.md) |
 | 1966 ◐ | Papers filed June 27 for a strip fifteen miles west of Odessa ◐; the track's own history dates Penwell Raceway to September | [Odessa & Penwell](../drag-racing/odessa-quarter-masters-penwell-raceway.md) |
 | 1966 ⚠ | Peterson Memorial Dragway opens on Paul Peterson's airport runway at Tipton, Pa. (Sept 4–5 or Sept 18 ⚠) | [Peterson Memorial Dragway](../drag-racing/peterson-memorial-dragway-tipton.md) |
-| 1966 | Dean Jeffries's first Monkeemobile, a Pontiac GTO, in about ten days; SEMA says it was photographed June 1966 | [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md) |
+| 1966 | Dean Jeffries builds the two Monkeemobile GTOs at his Cahuenga Boulevard shop; the first in about ten days, and SEMA says it was photographed that June | [Dean Jeffries](../people/dean-jeffries-osage-cahuenga-monkeemobile.md) |
 | 1967 | Hill brothers' Red Baron Willys built in 11 days. "WE'RE SORRY" letter | [Red Baron](../cars/hill-bros-red-baron.md) |
 | 1967 | Minnesota Street Rod Association formed | [Upper Midwest](../places/upper-midwest.md) |
 | 1967 | First SEMA trade show, Dodger Stadium (98 booths), produced by Dick Wells with Ray Brock and Alex Xydias | [Dick Wells](../people/dick-wells.md) |
