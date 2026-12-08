@@ -1347,6 +1347,24 @@ themes:
         link: drag-racing/orange-airport-drags-massachusetts-kiwanis.md
         also: [drag-racing/sanford-cain-bannister.md, drag-racing/charlestown-dragway-rhode-island.md]
         flag: drag-racing/orange-airport-drags-massachusetts-kiwanis.md#q-1
+      - id: what-was-the-75-80-dragway
+        q: What was the 75-80 Dragway?
+        a: >-
+          Maryland's oldest drag strip, laid on an alfalfa field where Routes 75 and 80 meet at Monrovia and
+          managed for 45 years by Bill Wilcom, who never raced. It closed in 2005, came back in 2009 and went
+          dark in 2013; when in 1960 it opened is told two ways (⚠ see Open questions).
+        link: drag-racing/75-80-dragway-monrovia-wilcom.md
+        also: [drag-racing/mason-dixon-dragway-boonsboro-wachter.md]
+        flag: drag-racing/75-80-dragway-monrovia-wilcom.md#q-1
+      - id: which-tennessee-strip-had-a-swimming-pool
+        q: Which Tennessee drag strip had a swimming pool beside it?
+        a: >-
+          Union Hill, north of Nashville, which opened in 1958 and became Music City Raceway. A drag racing
+          historian counts five names and four operators in its first 35 years, and an L-shaped pool; who
+          built it rests on one source (◐ see Open questions).
+        link: drag-racing/union-hill-music-city-raceway-goodlettsville.md
+        also: [drag-racing/beech-bend-raceway-bowling-green.md]
+        flag: drag-racing/union-hill-music-city-raceway-goodlettsville.md#q-1
   - id: places-and-cruising
     title: Places, scenes and cruising
     questions:
@@ -1679,6 +1697,15 @@ themes:
         link: companies/vintage-air-chisenhall-san-antonio.md
         also: [street-rodding/nsra-early-nationals.md, eras/1990s-pro-touring-garage-engineers.md]
         flag: companies/vintage-air-chisenhall-san-antonio.md#q-1
+      - id: where-did-rad-rides-by-troy-come-from
+        q: Where did Rad Rides by Troy come from?
+        a: >-
+          From Manteno, Ill., where Troy Trepanier's grandfather kept a 1966 Chevelle beside his father's auto
+          shop and gave it to Troy; father and son founded the business in 1995. Which early car was called
+          Pro Box is told two ways (⚠ see Open questions).
+        link: companies/rad-rides-by-troy-manteno.md
+        also: [media/street-machine-nationals-du-quoin.md]
+        flag: companies/rad-rides-by-troy-manteno.md#q-1
   - id: people
     title: People
     questions:
@@ -1989,6 +2016,16 @@ themes:
         link: people/andy-brizio-instant-t-picnic.md
         also: [eras/1970s-street-rod-nationals.md, people/rod-powell-salinas-flames.md]
         flag: [people/andy-brizio-instant-t-picnic.md#q-1, people/andy-brizio-instant-t-picnic.md#q-2]
+      - id: who-is-sid-chavers
+        q: Who is Sid Chavers?
+        a: >-
+          A Bay Area hot rod upholsterer who grew up around his family's motorcycle-seat business, opened his
+          own shop in Mountain View in 1976 and later trimmed hot rods only in Santa Clara; in 2000 he and
+          George Atkins launched the BopTop. When the Santa Clara shop opened is told two ways (⚠ see Open
+          questions).
+        link: people/sid-chavers-santa-clara-boptop.md
+        also: [people/andy-brizio-instant-t-picnic.md]
+        flag: people/sid-chavers-santa-clara-boptop.md#q-1
   - id: cars-customs-and-techniques
     title: Cars, customs and techniques
     questions:
@@ -2150,6 +2187,15 @@ themes:
         link: cars/metalflake-dobeckmun-scritchfield-bernardo.md
         also: [people/darryl-starbird-wichita-show-man.md, people/joe-bailon-candy-apple.md]
         flag: cars/metalflake-dobeckmun-scritchfield-bernardo.md#q-1
+      - id: what-was-central-florida-minitrucking
+        q: What was minitrucking in 1990s Central Florida?
+        a: >-
+          Young owners lowering, painting and customizing compact pickups, much of the work done themselves.
+          In 1995 the Orlando Sentinel counted at least four clubs (◐ see Open questions), and Ford had built
+          its Ranger Splash after studying how young people modified their trucks.
+        link: customs/central-florida-minitrucks-orlando-1995.md
+        also: [customs/slamfest-scrapin-the-coast-gulf-trucks.md]
+        flag: customs/central-florida-minitrucks-orlando-1995.md#q-1
   - id: media-and-shows
     title: Media and shows
     questions:

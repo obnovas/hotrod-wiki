@@ -875,5 +875,19 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Patents | None this round. |
 | Images | None this round. |
 
+### Round 63 additions
+- A long town-paper feature from the week the strip closed (*The Baltimore Sun*, 2005), two brothers' funeral-home obituaries (2021, 2024), a county weekly's reopening story (*The Gazette*, 2009) and a high school paper's feature with racers' own comments (*The Lance*, 2018–20) → [The 75-80 Dragway](../drag-racing/75-80-dragway-monrovia-wilcom.md).
+- A funeral-home guest book with family and friends' memories of the strip and its pool (2018) and a forum thread of racers' memories (the H.A.M.B., 2012–17) → [Union Hill and Music City Raceway](../drag-racing/union-hill-music-city-raceway-goodlettsville.md).
+- A town paper's long feature with the owners' own words (*Orlando Sentinel*, 1995) → [Central Florida's Minitruckers](../customs/central-florida-minitrucks-orlando-1995.md).
+- The Rad Rides and Sid Chavers pages rest on trade press, interviews and the shops' own histories; neither carries the badge → [Rad Rides by Troy](../companies/rad-rides-by-troy-manteno.md), [Sid Chavers](../people/sid-chavers-santa-clara-boptop.md).
+
+### Round 63 status
+| Archive | Round 63 status |
+|---|---|
+| *Orlando Sentinel* (orlandosentinel.com) | Refuses the command-line fetch (406) but was read through the page reader. |
+| Drag Strip List, Tennessee page | Renders only in a browser; read as a search-index excerpt and cited as such. |
+| *The Frederick News-Post*, 2009 and 2021 | The 2009 story came back empty; the 2021 story was read in part. |
+| Herman Wingo's obituary | Came back empty; not used. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

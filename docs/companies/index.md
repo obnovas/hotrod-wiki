@@ -39,6 +39,7 @@ The smaller outfits, where the person and the shop were nearly the same thing.
 - [House of Kolor](house-of-kolor-kosmoski-minneapolis.md): a Minneapolis painter who made paint for himself, won Best Paint at local shows, hired a chemist at $50 an hour, chose a scarab for the brand and sold it to Valspar in 1997 (⚠ how and when the paint business began).
 - [Art Morrison Enterprises](art-morrison-enterprises-fife.md): a wheelstander crash, race cars built in a father's old carpentry shop in Fife, Wash., some 135 dragsters, a first Goodguys show where nobody stopped, a son's bolt-on Tri-Five frame, and a 2022 sale to the shop's own engineer (⚠ 1968 or 1971).
 - [Vintage Air](vintage-air-chisenhall-san-antonio.md): a Texas hot rodder who said he thought he would build chassis, a $295 install, a 1976 street rod show by the company's account (◐ the show and the '32), and a Studebaker at 241 mph with the air on (◐).
+- [Rad Rides by Troy](rad-rides-by-troy-manteno.md): a father-and-son shop in Manteno, Ill., that grew out of the back of Jack's auto shop and a grandfather's Chevelle.
 - Also covered on people pages: Winfield, Riley, Navarro Racing Equipment, Chet Herbert Cams, So-Cal Speed Shop, Summers Fender Extensions.
 
 ## How the profiles are built

@@ -1437,3 +1437,15 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [mag] Geisert, *Street Rodder*, January 31, 2007; Larry Martinelli, HotRod Hotline, August 20, 2017; Kustomrama, Andy Brizio.
 - [mag] John Gilbert, "All That Glitters," *Modern Rodding*, November 2025.
 - [web] Kustomrama, "Metalflake Paint," "Jim and George Bernardo's 1957 Plymouth" and "Bernardo Auto Body Customs"; Flake King, "History of Metal Flake."
+
+## Round 63 additions (the 75-80 Dragway, Union Hill and Music City Raceway, Rad Rides by Troy, Sid Chavers, Central Florida's minitruckers)
+- [local] Abigail Tucker, "A 45-year tradition nears the finish line," *The Baltimore Sun*, October 30, 2005; Christian Brown, "75-80 Dragway reopens," *The Gazette*, April 9, 2009 (somdnews.com); Jack Hogan, *The Frederick News-Post*, August 27, 2021 (read in part).
+- [obit] William "Bill" Wilcom (2024) and J. Jerome "Romie" Wilcom (2021), Stauffer Funeral Homes, Frederick, Md.
+- [local] Julie Walker, "The soundtrack of my childhood: the legacy of the 75-80 Dragway," *The Lance* (Linganore High School), February 26, 2018, with readers' comments.
+- [mag] IHRA, "75-80 Dragway Joins IHRA Family of Tracks," Drag Race Central, March 27, 2009; Jeremy Patterson, *Dragzine*, July 26, 2016.
+- [mag] Van Abernethy, "On the Road: The Charm of Music City Raceway," *Drag Illustrated*, December 15, 2023, with Bret Kepner's history; NHRA on Dallas Jones, 2023.
+- [obit] Robert Marshall Wingo (1924–2018), guest book, Legacy.com for *The Tennessean*.
+- [web] the H.A.M.B., "Anyone here race at Union Hill Raceway in the 60's?" (2012–17); Drag Strip List, Tennessee (read only as a search-index excerpt); NashvilleLife.com, Music City Raceway.
+- [mag] Jeff Smith, *Hot Rod*, December 25, 2024; *Street Machine* (Australia), March 2009; Travis Braun, *Autoweek*, January 15, 2008; Brandan Gillogly, Hagerty Media, June 26, 2026; SEMA eNews, December 2014; Rad Rides by Troy, "Shop History."
+- [mag] *The Rodder's Journal*, "Top of the Line: Sid Chavers' Removable Roadster Tops"; John Drummond, *Fuel Curve*, February 28, 2018; Damon Lee, *Fuel Curve*, December 17, 2021; Kustomrama, "Sid Chavers."
+- [local] "Traffic-Stopping Trucks," *Orlando Sentinel*, February 23, 1995.

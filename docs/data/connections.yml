@@ -191,6 +191,9 @@ nodes:
   - {id: vintageair, label: Vintage Air, type: company, group: garage-born, page: companies/vintage-air-chisenhall-san-antonio.md}
   - {id: chisenhall, label: Jack Chisenhall, type: person, page: companies/vintage-air-chisenhall-san-antonio.md}
   - {id: sanantonio, label: "San Antonio, Texas", type: place, page: companies/vintage-air-chisenhall-san-antonio.md}
+  - {id: radrides, label: Rad Rides by Troy, type: company, group: garage-born, page: companies/rad-rides-by-troy-manteno.md}
+  - {id: troy, label: Troy Trepanier, type: person, page: companies/rad-rides-by-troy-manteno.md}
+  - {id: manteno, label: "Manteno, Illinois", type: place, page: companies/rad-rides-by-troy-manteno.md}
 edges:
   # ----- Hurst
   - {from: hurst, to: ghurst, type: founded, label: "Hurst-Campbell's founder and namesake", page: companies/hurst-campbell.md,
@@ -633,3 +636,10 @@ edges:
      evidence: ["SEMA put him in its Hall of Fame in 2020"]}
   - {from: chisenhall, to: memphis, type: scene, label: "His first Street Rod Nationals, in Memphis", page: companies/vintage-air-chisenhall-san-antonio.md, flag: none,
      evidence: ["That was when he went to his first Street Rod Nationals, in Memphis."]}
+  # ----- Rad Rides by Troy
+  - {from: radrides, to: troy, type: founded, label: "A father-and-son shop, founded in 1995", page: companies/rad-rides-by-troy-manteno.md,
+     evidence: ["Rad Rides by Troy was founded in 1995 as a father-and-son business"]}
+  - {from: radrides, to: manteno, type: hometown, label: "Still building in Manteno", page: companies/rad-rides-by-troy-manteno.md,
+     evidence: ["Troy Trepanier still builds in Manteno"]}
+  - {from: troy, to: chisenhall, type: scene, label: "Among the builders he came up with", page: companies/rad-rides-by-troy-manteno.md,
+     evidence: ["Jack Chisenhall and the Brizios"]}

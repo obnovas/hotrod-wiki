@@ -107,7 +107,7 @@ In July 1998 Gov. Jim Edgar announced that the Street Machine Nationals would no
 
 The show bounced around, landed in Lima, Ohio, and died there in 2004, with 791 cars and fewer than 15,000 spectators.[^cc13] In June 2013 it returned to Du Quoin for the first time since 1998. *Car Craft*'s people told WSIU it was a more family-oriented show now.[^wsiu][^cc13] The car count was nearly triple what was expected, and there were scarcely any run-ins with the law.[^cc13] Du Quoin had called it Halloween on wheels and sent it away; it let it back in when it came as a family show.
 
-*See also:* [Pro Street, from a Dayton Garage](../eras/1980s-pro-street.md), on the style the Nats showed off; [Two Nationals in One Summer](national-truck-in-vans-beech-bend.md), the van meets of the 1970s; [Holley's LS Fest](ls-fest-beech-bend-bowling-green.md), a later hometown meet; [The Show Circuit](show-circuit.md).
+*See also:* [Pro Street, from a Dayton Garage](../eras/1980s-pro-street.md), on the style the Nats showed off; [Two Nationals in One Summer](national-truck-in-vans-beech-bend.md), the van meets of the 1970s; [Holley's LS Fest](ls-fest-beech-bend-bowling-green.md), a later hometown meet; [The Show Circuit](show-circuit.md); [Rad Rides by Troy](../companies/rad-rides-by-troy-manteno.md), where the Manteno teenager went next.
 
 ## Open questions & disputed details
 

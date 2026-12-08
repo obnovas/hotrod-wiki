@@ -13,6 +13,58 @@ settings:
   max_featured: 16
 
 highlights:
+  - id: sid-chavers-dollar-a-leg
+    headline: "Before he trimmed hot rods, Sid Chavers pegged jeans for a dollar a leg"
+    teaser: 'Sid Chavers learned to sew in his family''s motorcycle-seat shop and "pegged" his classmates'' jeans for a dollar a leg. Later he trimmed hot rods only, and in 2000 he and George Atkins launched the BopTop.'
+    link: people/sid-chavers-santa-clara-boptop.md
+    evidence: '"pegged" his classmates'' jeans for a dollar a leg'
+    source_type: [Trade press]
+    confidence: Medium
+    flag: none
+    grassroots: false
+    added: '2026-12-08'
+    eras: [1960s, 2000s]
+    regions: ['Santa Clara, Calif.']
+
+  - id: orlando-minitruck-elevator-bed
+    headline: "An Orlando teenager's minitruck bed rose like an elevator, just for show"
+    teaser: 'In 1995 the Orlando Sentinel found Central Florida''s young owners lowering and painting compact pickups. One senior''s hydraulic bed rose and lowered like an elevator, a $1,500 addition just for show.'
+    link: customs/central-florida-minitrucks-orlando-1995.md
+    evidence: 'rose and lowered like an elevator, a $1,500 addition just for show'
+    source_type: [Local news]
+    confidence: Low
+    flag: none
+    grassroots: true
+    added: '2026-12-08'
+    eras: [1990s]
+    regions: ['Orlando, Fla.']
+
+  - id: union-hill-swimming-pool
+    headline: "North of Nashville, the Union Hill drag strip had its own swimming pool"
+    teaser: 'Union Hill opened in 1958 and became Music City Raceway. A drag racing historian says the strip once had an L-shaped pool, 100 by 40 by 77 feet, and a family friend remembered going there and later to the pool.'
+    link: drag-racing/union-hill-music-city-raceway-goodlettsville.md
+    evidence: 'The pool was L-shaped, 100 by 40 by 77 feet'
+    source_type: [Trade press, Obituary]
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-08'
+    eras: [1950s, 1960s]
+    regions: ['Goodlettsville, Tenn.']
+
+  - id: wilcom-bucket-truck-400-bulbs
+    headline: "At Maryland's 75-80 Dragway, the manager's favorite truck changed 400 light bulbs"
+    teaser: 'Bill Wilcom ran the 75-80 Dragway for 45 years and never raced. His favorite vehicle was a 1965 Ford bucket truck, his family said, so he could change the 400 tiny light bulbs in the time clock.'
+    link: drag-racing/75-80-dragway-monrovia-wilcom.md
+    evidence: 'change the 400 tiny light bulbs in the time clock'
+    source_type: [Obituary, Local news]
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-08'
+    eras: [1960s, 2000s]
+    regions: ['Monrovia, Md.']
+
   - id: kidder-engraved-his-own-trophies
     headline: At Grand Island the trophies came blank, so a Lincoln racer engraved his own, to about the 200th
     teaser: Gene Kidder remembered that Nebraska trophies of the late 1950s came without winners' names, sometimes without the track's. "I had an engraving tool and did most of my trophies by engraving my name," he wrote, along with his speed, until about his 200th.

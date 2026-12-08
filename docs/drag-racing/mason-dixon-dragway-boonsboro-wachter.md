@@ -91,7 +91,7 @@ MotorWeek came for the eighth annual nostalgia meet in 2021. Wachter said some o
 
 Cathy Wachter had been at the track since the 1980s. The track wrote that she was "the heart and soul of Mason Dixon Dragway," the one who made newcomers and longtime racers alike feel they belonged.[^mda] With Elmer and their daughter, Cheryl, she also owned Myersville Exxon. She died January 16, 2025, at 67, after 47 years of marriage.[^obit25] The track opened its next season with what it called heavy hearts, and a promise to carry on what she brought to the place.[^mda] What is known about its first years is still mostly what its racers and their families have posted, one photograph at a time.[^hamb]
 
-*See also:* [Cecil County Drag-O-Way](cecil-county-drag-o-way-rising-sun.md), another Maryland strip; [the Washington suburbs' strip debate](washington-suburbs-drag-strip-debate.md), for the region's other tracks; [Malcolm Durham](../people/malcolm-durham.md), who raced at 75-80; [York U.S. 30](york-us-30-dragway-thomasville.md), whose photos turn up in the same forum thread; [Peterson Memorial Dragway](peterson-memorial-dragway-tipton.md), near Altoona, whose racers had towed to Hagerstown.
+*See also:* [Cecil County Drag-O-Way](cecil-county-drag-o-way-rising-sun.md), another Maryland strip; [the Washington suburbs' strip debate](washington-suburbs-drag-strip-debate.md), for the region's other tracks; [Malcolm Durham](../people/malcolm-durham.md), who raced at 75-80; [York U.S. 30](york-us-30-dragway-thomasville.md), whose photos turn up in the same forum thread; [Peterson Memorial Dragway](peterson-memorial-dragway-tipton.md), near Altoona, whose racers had towed to Hagerstown; [the 75-80 Dragway](75-80-dragway-monrovia-wilcom.md), Bill Wilcom's strip at Monrovia.
 
 ## Open questions & disputed details
 
@@ -107,7 +107,7 @@ Cathy Wachter had been at the track since the 1980s. The track wrote that she wa
 
 ### Next leads
 
-*The Herald-Mail* and *The Daily Mail* of Hagerstown for 1959–61; who built the strip and who ran it before 1988; the old name "Hagerstown Dragway" that a strip-history site gives; the photos that hang in the tower; Bill Wilcom and 75-80.
+*The Herald-Mail* and *The Daily Mail* of Hagerstown for 1959–61; who built the strip and who ran it before 1988; the old name "Hagerstown Dragway" that a strip-history site gives; the photos that hang in the tower.
 
 ## Sources
 

@@ -20,6 +20,7 @@
 
 Each entry: **date** · page and question · the answer in one line · the source that settled it (and the reader who sent it, if one did).
 
+- **2026-12-08** · [Mason-Dixon Dragway](drag-racing/mason-dixon-dragway-boonsboro-wachter.md), next lead "Bill Wilcom and 75-80" · Told in full on its own page: the Wilcoms' 75-80 Dragway at Monrovia, 1960–2013, which Bill Wilcom managed for 45 years · *The Baltimore Sun*, October 30, 2005, and the Wilcom brothers' obituaries; see [the 75-80 Dragway](drag-racing/75-80-dragway-monrovia-wilcom.md).
 - **2026-11-22** · [Hanover and Adams County](drag-racing/hanover-adams-county-clubs.md), next lead "the Thomasville airport and whether drags were run there" (under ◐ q-4) · Yes: the South Penn Hot Rod Council ran drags there on a limited schedule from 1955, and the field became York U.S. 30 Drag-O-Way, now told in [Four Wide on the Runway](drag-racing/york-us-30-dragway-thomasville.md); the strip pin moved from York to Thomasville · Bill Pratt, Drag Racing List (2019); the York Airport's own history.
 - **2026-11-18** · [Upper Midwest](places/upper-midwest.md), q-1, whether the first Back to the 50's (1974) was a rehearsal for hosting the Street Rod Nationals · Yes: the club's own report called it "pre-promotion for the NSRA Street Rod Nationals"; it was held on Friday night, June 21, 1974 (not June 23–25, as the page had said), and is told in [Back to the 50's](street-rodding/back-to-the-50s-msra-st-paul-1974.md) · Jerry Johnson, *LineChaser* (MSRA), July 1974, reposted by HotRod Hotline, Apr. 12, 2013.
 - **2026-11-13** · [Memphis and the Mid-South](places/memphis.md), q-3 "Was Lakeland in *Two-Lane Blacktop*?" (single source so far) · Yes: the film's long drag strip scene was shot at Lakeland International Raceway, with technical advisor Jay Wheatley's cameo at its start; folded into the Memphis story and told in [Lakeland Dragway](drag-racing/lakeland-dragway-amusement-park.md) · Thomas A. DeMauro, *High Performance Pontiac*, June 1, 2008, and the *Looking for Two-Lane Blacktop* location study, entry 28.
@@ -35,6 +36,33 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 - **2026-10-22** · [NSRA and the Early Nationals](street-rodding/nsra-early-nationals.md), "Size" of the 1970 Peoria Nationals · Not a real conflict: the sources agree on 600 street rods, and the "about 200" in Rod & Custom counts the drivers in the rally, not the turnout. Folded into the story there and on [Peoria, 1970](eras/1970s-street-rod-nationals.md#the-numbers); the ⚠ also came off `canonical.yml` (peoria-1970-turnout) and its snippet · *Hot Rod*, "Street!" (Oct 1972): the first Nationals "drew 600 rods"; Hagerty (2024), citing MotorTrend; Dick Martin, Rod & Custom (2007).
 
 *Earlier rounds kept resolved notes in place on the page, for example the "Resolved" note on [The Ohio Gassers](places/ohio-gassers.md).*
+
+## Log, Round 63 (the 75-80 Dragway, Union Hill and Music City Raceway, Rad Rides by Troy, Sid Chavers, Central Florida's minitruckers; 2026-12-08)
+- **Scope:** the twenty-first round under the era-balance rule. A Maryland dairy family's strip and the manager who never raced, a Tennessee country strip with a swimming pool, a father-and-son custom shop in an Illinois town, a Bay Area hot rod upholsterer, and the young minitruckers of 1990s Orlando.
+- **Reader mail:** no open issues labeled `triage`.
+- **New articles (5):**
+    - Traditional (family strips, the Northeast): [The 75-80 Dragway](drag-racing/75-80-dragway-monrovia-wilcom.md). An alfalfa field where Routes 75 and 80 meet (⚠ September or early 1960); racing numbers in shoe polish; the 1965 Ford bucket truck for the 400 bulbs in the time clock; "Thanks for coming. Please drive careful."; more than 1,000 at the last Friday race in 2005; the 2009 reopening (⚠ which day) and the last lights in 2013; Bill Wilcom's death in 2024.
+    - Traditional (country strips, the South): [Union Hill and Music City Raceway](drag-racing/union-hill-music-city-raceway-goodlettsville.md). Opened in 1958 (◐ July 4 and the Wingo brothers); five names and four operators in 35 years by Bret Kepner's count; the L-shaped pool; Super Stock meets of 1962–65 in racers' memories; a fuel and blower ban (◐); the Jones family from Beech Bend in 1989.
+    - Modern (the Pro-Touring and street machine era, the Midwest): [Rad Rides by Troy](companies/rad-rides-by-troy-manteno.md). A grandfather's 1966 Chevelle beside Jack's auto shop in Manteno; Du Quoin in 1987–88; Pro Box (⚠ which car); founded in 1995 as a father-and-son business; the Ridler with First Love in 2007; Blowfish and Bonneville.
+    - Niche (custom interiors, the West): [Sid Chavers](people/sid-chavers-santa-clara-boptop.md). A family motorcycle-seat business; pegged jeans for a dollar a leg; the 1974 Navy rescue; Mountain View in 1976 and Santa Clara (⚠ 1989 or 1990); the 1986 highboy (⚠ Oakland or Pleasanton); the BopTop in May 2000; the Little Deuce Coupe's upholstery in 2025.
+    - Niche (the truck scene, the South): [Central Florida's Minitruckers](customs/central-florida-minitrucks-orlando-1995.md). The *Orlando Sentinel*'s 1995 feature: two to six inches lower; a hydraulic bed that rose like an elevator; Creative Customs in Sanford; at least four clubs (◐); Ford's Ranger Splash.
+- **Era mix:** 3 of 5 are modern or niche (Rad Rides, 1986–2026; Sid Chavers's interiors, 1969–2025; the minitruckers, 1988–95). The 75-80 runs 1960–2024 and Union Hill 1958–2023. Decades touched: 1950s–2020s. Regions: Northeast (Maryland), South (Tennessee, Kentucky, Florida), Midwest (Illinois), West (California, Utah).
+- **Resolved:** the Mason-Dixon page's next lead on Bill Wilcom and 75-80 (now its own page; see Resolved above). No open questions settled.
+- **Corrections made while writing:** the 75-80 draft put the last Friday race in October (it was late September) and had racing begin on the wrong day; the Union Hill draft named a relative's tie to Bob Wingo too closely (now "a relative who called him Uncle Bob"); the Rad Rides draft said a car blew up in the garage (not in the sources; out); the Chavers draft misnamed his Navy medal and added a time of night (fixed); the minitruck draft gave a quote to the wrong owner (fixed).
+- **Left out on purpose:** Lincoln's O Street cruise (too little history read, and its sources centered on a fatal crash and an unkind quote); an AI-written news summary about Union Hill; the minitruckers' high school names beyond what the paper printed.
+- **New conflicts or single-source flags:**
+    - 75-80: September or early 1960, and whose field ⚠; how many Wilcom brothers ⚠; which Hall of Fame in 2002 ◐; the 2009 reopening day ⚠.
+    - Union Hill: the Wingos and July 4, 1958 ◐; the fuel and blower ban ◐; the operators before 1989 and the pool's years (open question).
+    - Rad Rides: which car was Pro Box ⚠; the first Power Tour, 1990 or 1995 ⚠; when and with what car it began, and Jack's Garage or Jack's Automotive ⚠.
+    - Sid Chavers: Santa Clara in 1989 or 1990 ⚠; Oakland or Pleasanton in 1986 ⚠.
+    - Minitruckers: the four clubs ◐.
+- **Highlights:** four added (the bucket truck for 400 bulbs; the pool at Union Hill; the elevator bed; a dollar a leg); three grassroots. 201 in all.
+- **Quick answers:** five added (what the 75-80 Dragway was; which Tennessee strip had a pool; where Rad Rides came from; who Sid Chavers is; what Central Florida minitrucking was); 285 in all.
+- **Story Map:** 10 new places (Monrovia, Germantown, Poolesville, Sykesville and Westminster, Md.; Goodlettsville, Tenn.; Mountain View and Placentia, Calif.; Oviedo and Sanford, Fla.), all from the Census Gazetteer, and three new strips (the 75-80 Dragway; Union Hill Drag Strip; Music City Raceway). 963 places and 317 strips in all.
+- **Reading paths:** the 75-80 ends the regional tour; Union Hill ends the Mid-South path; Sid Chavers, Rad Rides and the minitruckers join the street rod revival after Brizio, Vintage Air and Slamfest.
+- **Back-links:** the See also lines of [Mason-Dixon](drag-racing/mason-dixon-dragway-boonsboro-wachter.md), [Beech Bend](drag-racing/beech-bend-raceway-bowling-green.md), [the Street Machine Nationals](media/street-machine-nationals-du-quoin.md), [Andy Brizio](people/andy-brizio-instant-t-picnic.md) and [Slamfest](customs/slamfest-scrapin-the-coast-gulf-trucks.md).
+- **Blocked or unavailable (not bypassed):** the *Orlando Sentinel* refuses the command-line fetch (406) but was read through the page reader; Drag Strip List renders only in a browser (read as search-index excerpts and cited as such); *The Frederick News-Post*'s 2009 story and Herman Wingo's obituary came back empty. See the Round 63 status table in [Grassroots Sources](reference/grassroots-sources.md).
+- **Images:** none. **Patents:** none.
 
 ## Log, Dean Jeffries and the Cahuenga shop (2026-12-07)
 
@@ -926,7 +954,16 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 - **N7, applied, with a note.** Burlington's footnote now includes the November 7, 2025 archive, which was readable and contains the street names, the "soft pine trees," Pete Robinson, Lou Azar and "Johnny Dowey of the Columbia area bought the strip and managed it." On this pass the live HTTP URL returned 200 and the same article, not the HTTP 500 Henry recorded; the HTTPS URL returned 404. The archive is cited anyway, the same way Cromer's footnote already cites one, so a reader is not left with only the live host. The bibliography and the grassroots catalog carry the archive URL too.
 - **Skipped:** none of Henry's eight items. No new claim was taken from *Drag Strip List*'s history pages beyond what the citation fixes required.
 
-## Next breadcrumbs (Round 62)
+## Next breadcrumbs (Round 63)
+- **75-80:** *The Frederick News-Post* and *The Baltimore Sun* for September 1960 and the strip's 30th year (the *Sun*, September 19, 1990); the *News-Post*'s 2009 reopening story; who ran the strip in 2010–13; the Monrovia Town Center plans.
+- **Union Hill:** *The Tennessean* and the *Nashville Banner* for July 1958 and 1961; Kepner's TerraTracks records; the Greenfield family; the pool's years; the Tennessean's 2016 race-day video.
+- **Rad Rides:** the Kankakee *Daily Journal* on the Trepaniers and the 1995 founding; *Hot Rod*, October 1988; *Street Machine*, October–November 1989 and 1990; the 1990 Hot Rod of the Year issue.
+- **Sid Chavers:** the 1974 rescue in the local papers; the 1986 Oakland Roadster Show entry list; the Mountain View shop's later owners.
+- **Minitruckers:** the *Orlando Sentinel*'s 1990–99 show listings; the clubs' own names; Creative Customs of Sanford; *Mini-Truckin'*'s Florida show reports.
+- **Next modern and niche topics:** a 1990s or 2000s import or sport-compact scene outside California; a women's car club of the 1950s or '60s; a regional lowrider show of the 1990s; a custom painter's shop in the Midwest or South; Don Varner's own story.
+- **Carried from Round 62:** the Orange, Fargo, Vintage Air, Brizio and Metalflake leads; the Round 61 and earlier leads; the rewrite-proof STATUS items; the remaining-disputes citation round.
+
+## Next breadcrumbs (Round 62) — superseded by Round 63
 - **Orange:** the *Athol Daily News* and the *Greenfield Recorder*, 1954–70; the Orange Kiwanis Club's records; town meeting minutes on the airport; *Cool Cars, Square Roll Bars*; Drag Strip List's Massachusetts page read in a browser; the parachute center's history.
 - **Fargo:** the 1987–95 *Forum* stories behind the NDSU index headlines; the 1993 City Commission minutes; the current ordinance; the Valley Vintage Car Club's history; Moorhead's White Spot.
 - **Vintage Air:** the 1995 Bonneville results; which Nationals Chisenhall first saw; the 1976 show's name.

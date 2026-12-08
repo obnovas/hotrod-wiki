@@ -356,6 +356,7 @@ places:
   'Gatlinburg, Tennessee': {lat: 35.725, lon: -83.4937, precision: town, source: 'Census Gazetteer 2024: Gatlinburg city'}
   'Geddes, New York': {lat: 43.0767, lon: -76.2245, precision: town, source: 'Census Gazetteer 2024: Geddes town'}
   'Georgetown, Delaware': {lat: 38.6895, lon: -75.3872, precision: town, source: 'Census Gazetteer 2024: Georgetown town'}
+  'Germantown, Maryland': {lat: 39.1743, lon: -77.2638, precision: town, source: 'Census Gazetteer 2024: Germantown CDP'}
   'Germantown, Tennessee': {lat: 35.082, lon: -89.7826, precision: town, source: 'Census Gazetteer 2024: Germantown city'}
   'Gettysburg, Pennsylvania': {lat: 39.8306, lon: -77.2341, precision: town, source: 'Census Gazetteer 2024: Gettysburg borough'}
   'Glen Cove, New York': {lat: 40.8848, lon: -73.6448, precision: town, source: 'Census Gazetteer 2024: Glen Cove city'}
@@ -370,6 +371,7 @@ places:
   'Goldsboro, North Carolina': {lat: 35.3782, lon: -77.9719, precision: town, source: 'Census Gazetteer 2024: Goldsboro city'}
   'Goleta, California': {lat: 34.4354, lon: -119.8589, precision: town, source: 'Census Gazetteer 2024: Goleta city'}
   'Goodland, Kansas': {lat: 39.3485, lon: -101.7138, precision: town, source: 'Census Gazetteer 2024: Goodland city'}
+  'Goodlettsville, Tennessee': {lat: 36.333, lon: -86.7042, precision: town, source: 'Census Gazetteer 2024: Goodlettsville city'}
   'Goodyear, Arizona': {lat: 33.254, lon: -112.3665, precision: town, source: 'Census Gazetteer 2024: Goodyear city'}
   'Gouldsboro, Maine': {lat: 44.4315, lon: -68.0768, precision: town, source: 'Census Gazetteer 2024: Gouldsboro town'}
   'Grand Blanc, Michigan': {lat: 42.9325, lon: -83.6205, precision: town, source: 'Census Gazetteer 2024: Grand Blanc city'}
@@ -590,6 +592,7 @@ places:
   'Mojave, California': {lat: 35.015, lon: -118.1902, precision: town, source: 'Census Gazetteer 2024: Mojave CDP'}
   'Moline, Illinois': {lat: 41.4823, lon: -90.4934, precision: town, source: 'Census Gazetteer 2024: Moline city'}
   'Monroe, Louisiana': {lat: 32.519, lon: -92.0772, precision: town, source: 'Census Gazetteer 2024: Monroe city'}
+  'Monrovia, Maryland': {lat: 39.3595, lon: -77.2749, precision: town, source: 'Census Gazetteer 2024: Monrovia CDP'}
   'Monterey, California': {lat: 36.6012, lon: -121.8831, precision: town, source: 'Census Gazetteer 2024: Monterey city'}
   'Montgomery, Alabama': {lat: 32.3485, lon: -86.2673, precision: town, source: 'Census Gazetteer 2024: Montgomery city'}
   'Montgomery, Illinois': {lat: 41.721, lon: -88.3581, precision: town, source: 'Census Gazetteer 2024: Montgomery village'}
@@ -604,6 +607,7 @@ places:
   'Mount Clemens, Michigan': {lat: 42.5981, lon: -82.8815, precision: town, source: 'Census Gazetteer 2024: Mount Clemens city'}
   'Mount Pocono, Pennsylvania': {lat: 41.1225, lon: -75.3578, precision: town, source: 'Census Gazetteer 2024: Mount Pocono borough'}
   'Mountain Home, Idaho': {lat: 43.1318, lon: -115.6967, precision: town, source: 'Census Gazetteer 2024: Mountain Home city'}
+  'Mountain View, California': {lat: 37.3997, lon: -122.0793, precision: town, source: 'Census Gazetteer 2024: Mountain View city'}
   'Mountainhome, Pennsylvania': {lat: 41.1779, lon: -75.2633, precision: town, source: 'Census Gazetteer 2024: Mountainhome CDP'}
   'Muleshoe, Texas': {lat: 34.2292, lon: -102.7284, precision: town, source: 'Census Gazetteer 2024: Muleshoe city'}
   'Mulvane, Kansas': {lat: 37.4765, lon: -97.2354, precision: town, source: 'Census Gazetteer 2024: Mulvane city'}
@@ -663,6 +667,7 @@ places:
   'Osceola, Indiana': {lat: 41.6657, lon: -86.0787, precision: town, source: 'Census Gazetteer 2024: Osceola town'}
   'Oswego, Illinois': {lat: 41.6832, lon: -88.3388, precision: town, source: 'Census Gazetteer 2024: Oswego village'}
   'Otsego, Michigan': {lat: 42.458, lon: -85.6986, precision: town, source: 'Census Gazetteer 2024: Otsego city'}
+  'Oviedo, Florida': {lat: 28.6619, lon: -81.1871, precision: town, source: 'Census Gazetteer 2024: Oviedo city'}
   'Owasso, Oklahoma': {lat: 36.2872, lon: -95.8354, precision: town, source: 'Census Gazetteer 2024: Owasso city'}
   'Owensboro, Kentucky': {lat: 37.7572, lon: -87.1174, precision: town, source: 'Census Gazetteer 2024: Owensboro city'}
   'Owensville, Missouri': {lat: 38.3484, lon: -91.4974, precision: town, source: 'Census Gazetteer 2024: Owensville city'}
@@ -703,6 +708,7 @@ places:
   'Pineville, Louisiana': {lat: 31.3429, lon: -92.4089, precision: town, source: 'Census Gazetteer 2024: Pineville city'}
   'Pittsburg, California': {lat: 38.0168, lon: -121.8969, precision: town, source: 'Census Gazetteer 2024: Pittsburg city'}
   'Pittsburgh, Pennsylvania': {lat: 40.4399, lon: -79.9757, precision: town, source: 'Census Gazetteer 2024: Pittsburgh city'}
+  'Placentia, California': {lat: 33.8812, lon: -117.8548, precision: town, source: 'Census Gazetteer 2024: Placentia city'}
   'Plain, Wisconsin': {lat: 43.2772, lon: -90.0427, precision: town, source: 'Census Gazetteer 2024: Plain village'}
   'Plano, Illinois': {lat: 41.6804, lon: -88.5363, precision: town, source: 'Census Gazetteer 2024: Plano city'}
   'Plattsburgh, New York': {lat: 44.692, lon: -73.4583, precision: town, source: 'Census Gazetteer 2024: Plattsburgh city'}
@@ -714,6 +720,7 @@ places:
   'Pollock, Louisiana': {lat: 31.4941, lon: -92.4413, precision: town, source: 'Census Gazetteer 2024: Pollock town'}
   'Pomona, California': {lat: 34.0585, lon: -117.7611, precision: town, source: 'Census Gazetteer 2024: Pomona city'}
   'Pontiac, Michigan': {lat: 42.6492, lon: -83.2874, precision: town, source: 'Census Gazetteer 2024: Pontiac city'}
+  'Poolesville, Maryland': {lat: 39.1418, lon: -77.4105, precision: town, source: 'Census Gazetteer 2024: Poolesville town'}
   'Poplar, Montana': {lat: 48.1105, lon: -105.1969, precision: town, source: 'Census Gazetteer 2024: Poplar city'}
   'Port Allen, Louisiana': {lat: 30.4438, lon: -91.2074, precision: town, source: 'Census Gazetteer 2024: Port Allen city'}
   'Port Orange, Florida': {lat: 29.1134, lon: -81.0132, precision: town, source: 'Census Gazetteer 2024: Port Orange city'}
@@ -782,6 +789,7 @@ places:
   'San Rafael, California': {lat: 37.981, lon: -122.5069, precision: town, source: 'Census Gazetteer 2024: San Rafael city'}
   'Sanbornville, New Hampshire': {lat: 43.5525, lon: -71.0298, precision: town, source: 'Census Gazetteer 2024: Sanbornville CDP'}
   'Sand Springs, Oklahoma': {lat: 36.1365, lon: -96.132, precision: town, source: 'Census Gazetteer 2024: Sand Springs city'}
+  'Sanford, Florida': {lat: 28.7894, lon: -81.2756, precision: town, source: 'Census Gazetteer 2024: Sanford city'}
   'Sanford, Maine': {lat: 43.4241, lon: -70.7579, precision: town, source: 'Census Gazetteer 2024: Sanford city'}
   'Santa Ana, California': {lat: 33.7363, lon: -117.8829, precision: town, source: 'Census Gazetteer 2024: Santa Ana city'}
   'Santa Barbara, California': {lat: 34.4036, lon: -119.7137, precision: town, source: 'Census Gazetteer 2024: Santa Barbara city'}
@@ -862,6 +870,7 @@ places:
   'Sunnyvale, California': {lat: 37.3858, lon: -122.0263, precision: town, source: 'Census Gazetteer 2024: Sunnyvale city'}
   'Superior, Wisconsin': {lat: 46.6921, lon: -92.0804, precision: town, source: 'Census Gazetteer 2024: Superior city'}
   'Sutter Creek, California': {lat: 38.3924, lon: -120.799, precision: town, source: 'Census Gazetteer 2024: Sutter Creek city'}
+  'Sykesville, Maryland': {lat: 39.3721, lon: -76.9717, precision: town, source: 'Census Gazetteer 2024: Sykesville town'}
   'Syracuse, Indiana': {lat: 41.4219, lon: -85.7498, precision: town, source: 'Census Gazetteer 2024: Syracuse town'}
   'Syracuse, New York': {lat: 43.041, lon: -76.1436, precision: town, source: 'Census Gazetteer 2024: Syracuse city'}
   'Tabor City, North Carolina': {lat: 34.1545, lon: -78.8732, precision: town, source: 'Census Gazetteer 2024: Tabor City town'}
@@ -938,6 +947,7 @@ places:
   'West, Texas': {lat: 31.8031, lon: -97.0946, precision: town, source: 'Census Gazetteer 2024: West city'}
   'Westfield, Indiana': {lat: 40.036, lon: -86.1522, precision: town, source: 'Census Gazetteer 2024: Westfield city'}
   'Westhampton, New York': {lat: 40.8468, lon: -72.6599, precision: town, source: 'Census Gazetteer 2024: Westhampton CDP'}
+  'Westminster, Maryland': {lat: 39.5792, lon: -77.0067, precision: town, source: 'Census Gazetteer 2024: Westminster city'}
   'Wheat Ridge, Colorado': {lat: 39.7727, lon: -105.1048, precision: town, source: 'Census Gazetteer 2024: Wheat Ridge city'}
   'White City, Oregon': {lat: 42.4317, lon: -122.8322, precision: town, source: 'Census Gazetteer 2024: White City CDP'}
   'Whitehall, Ohio': {lat: 39.969, lon: -82.8839, precision: town, source: 'Census Gazetteer 2024: Whitehall city'}
@@ -970,8 +980,9 @@ places:
   'Zion, Illinois': {lat: 42.4599, lon: -87.8511, precision: town, source: 'Census Gazetteer 2024: Zion city'}
 
 strips:
-  Orange Municipal Airport: {place: 'Orange, Massachusetts'}
-  Half Moon Bay Drag Strip: {place: 'Half Moon Bay, California'}
+  75-80 Dragway: {place: 'Monrovia, Maryland'}
+  Music City Raceway: {place: 'Goodlettsville, Tennessee'}
+  Union Hill Drag Strip: {place: 'Goodlettsville, Tennessee'}
   Akron Fulton Airport (Champions Raceway): {place: 'Akron, Ohio'}
   Alamo Dragway: {place: 'San Antonio, Texas'}
   Albuquerque Dragway: {place: 'Albuquerque, New Mexico'}
@@ -1093,6 +1104,7 @@ strips:
   Greer Dragway: {place: 'Greer, South Carolina'}
   Hagerstown Speedway: {place: 'Hagerstown, Maryland'}
   Half Day Speedway (Maremont Speedway): {place: 'Half Day, Illinois'}
+  Half Moon Bay Drag Strip: {place: 'Half Moon Bay, California'}
   Halls (WWII air base): {place: 'Halls, Tennessee'}
   Halls airport drag strip: {place: 'Halls, Tennessee'}
   Hammond Airport: {place: 'Hammond, Louisiana'}
@@ -1178,6 +1190,7 @@ strips:
   Omaha Dragway (Flightland): {place: 'Blair, Nebraska'}
   Ontario Motor Speedway: {place: 'Ontario, California'}
   Orange County International Raceway: {place: 'Irvine, California'}
+  Orange Municipal Airport: {place: 'Orange, Massachusetts'}
   Oswego Drag Raceway: {place: 'Oswego, Illinois'}
   Owensboro Drag Strip: {place: 'Owensboro, Kentucky'}
   Oxford Plains Dragway: {place: 'Oxford, Maine'}
