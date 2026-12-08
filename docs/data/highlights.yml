@@ -41,23 +41,23 @@ highlights:
 
   - id: union-hill-swimming-pool
     headline: "North of Nashville, the Union Hill drag strip had its own swimming pool"
-    teaser: 'Union Hill opened in 1958 and became Music City Raceway. A drag racing historian says the strip once had an L-shaped pool, 100 by 40 by 77 feet, and a family friend remembered going there and later to the pool.'
+    teaser: 'Union Hill opened in 1958 and became Music City Raceway. A drag racing historian says the strip once had an L-shaped pool, 100 by 40 by 77 feet, and he ranked it among the most unusual track facts he knew.'
     link: drag-racing/union-hill-music-city-raceway-goodlettsville.md
     evidence: 'The pool was L-shaped, 100 by 40 by 77 feet'
-    source_type: [Trade press, Obituary]
+    source_type: [Trade press]
     confidence: Medium
     flag: none
-    grassroots: true
+    grassroots: false
     added: '2026-12-08'
     eras: [1950s, 1960s]
     regions: ['Goodlettsville, Tenn.']
 
   - id: wilcom-bucket-truck-400-bulbs
     headline: "At Maryland's 75-80 Dragway, the manager's favorite truck changed 400 light bulbs"
-    teaser: 'Bill Wilcom ran the 75-80 Dragway for 45 years and never raced. His favorite vehicle was a 1965 Ford bucket truck, his family said, so he could change the 400 tiny light bulbs in the time clock.'
+    teaser: 'The Sun wrote that, in Bill Wilcom''s mind, the most beautiful vehicle at the 75-80 was a 1965 Ford bucket truck, so he could change the 400 tiny light bulbs in the time clock.'
     link: drag-racing/75-80-dragway-monrovia-wilcom.md
     evidence: 'change the 400 tiny light bulbs in the time clock'
-    source_type: [Obituary, Local news]
+    source_type: [Local news]
     confidence: Medium
     flag: none
     grassroots: true

@@ -876,8 +876,8 @@ These hold the period coverage we most want, and none was readable by our fetche
 | Images | None this round. |
 
 ### Round 63 additions
-- A long town-paper feature from the week the strip closed (*The Baltimore Sun*, 2005), two brothers' funeral-home obituaries (2021, 2024), a county weekly's reopening story (*The Gazette*, 2009) and a high school paper's feature with racers' own comments (*The Lance*, 2018–20) → [The 75-80 Dragway](../drag-racing/75-80-dragway-monrovia-wilcom.md).
-- A funeral-home guest book with family and friends' memories of the strip and its pool (2018) and a forum thread of racers' memories (the H.A.M.B., 2012–17) → [Union Hill and Music City Raceway](../drag-racing/union-hill-music-city-raceway-goodlettsville.md).
+- A long town-paper feature from the week the strip closed (*The Baltimore Sun*, 2005), two brothers' funeral-home obituaries (2021, 2024), a 2009 reopening story archived by Southern Maryland News (the copy does not print a newspaper title) and a high school paper's feature with a reader comment (*The Lance*, 2018–20) → [The 75-80 Dragway](../drag-racing/75-80-dragway-monrovia-wilcom.md).
+- Robert Marshall Wingo's obituary in *The Tennessean* (2018) and a forum thread of racers' memories (the H.A.M.B., 2012–17) → [Union Hill and Music City Raceway](../drag-racing/union-hill-music-city-raceway-goodlettsville.md). The guest-book comments on the obituary page are not used.
 - A town paper's long feature with the owners' own words (*Orlando Sentinel*, 1995) → [Central Florida's Minitruckers](../customs/central-florida-minitrucks-orlando-1995.md).
 - The Rad Rides and Sid Chavers pages rest on trade press, interviews and the shops' own histories; neither carries the badge → [Rad Rides by Troy](../companies/rad-rides-by-troy-manteno.md), [Sid Chavers](../people/sid-chavers-santa-clara-boptop.md).
 
