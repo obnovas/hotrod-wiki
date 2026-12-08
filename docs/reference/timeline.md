@@ -718,7 +718,8 @@ Every entry links to the article that cites it. Dates marked ⚠ are disputed; s
 | 1995 | The first Hot Rod Power Tour leaves the Petersen (May 13); Goodland, Kan.'s vo-tech school opens its shop to the tour (May 15) | [Power Tour & Goodland](../media/power-tour-goodland-kansas-1995.md) |
 | 1995 | The first Lipstick Run: three Manitoba women drive their own hot rods 5,155 miles to the NSRA Western Nationals in Bakersfield and back | [The Lipstick Run](../street-rodding/lipstick-run-manitoba-women-1995.md) |
 | 1995 ◐ | Chisenhall's Studebaker runs 241 mph at Bonneville with the air conditioning on | [Vintage Air](../companies/vintage-air-chisenhall-san-antonio.md) |
-| 1995 | Rad Rides by Troy founded in Manteno, Ill., as a father-and-son business; the *Orlando Sentinel* counts at least four Central Florida minitruck clubs (◐) | [Rad Rides](../companies/rad-rides-by-troy-manteno.md), [Central Florida minitrucks](../customs/central-florida-minitrucks-orlando-1995.md) |
+| 1995 | By the shop's account, Rad Rides by Troy was founded in Manteno, Ill., as a father-and-son business (⚠ when it began) | [Rad Rides](../companies/rad-rides-by-troy-manteno.md) |
+| 1995 ◐ | The *Orlando Sentinel* counts at least four Central Florida minitruck clubs | [Central Florida minitrucks](../customs/central-florida-minitrucks-orlando-1995.md) |
 | 1996 | The first Cruisin' the Coast on the Mississippi Gulf Coast: 374 cars at three venues | [Cruisin' the Coast](../media/cruisin-the-coast-mississippi-gulf.md) |
 | 1996 | The Boydster wins America's Most Beautiful Roadster at Oakland (January) | [Boyd Coddington](../people/boyd-coddington-rupert-billet-wheels.md) |
 | 1996 | Bruton Smith buys Bristol's speedway and dragway | [Bristol Dragway](../drag-racing/bristol-dragway-thunder-valley-ihra.md) |

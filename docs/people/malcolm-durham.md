@@ -82,7 +82,7 @@ Burgess's 2009 "Fred Files" column quotes Durham on Southern hostility and on us
 
 The tractors were in Goldsboro. The Strip Blazer cars ran from that 1957 start, and he tried to capitalize on being black.
 
-*See also:* [Logghe Stamping](../companies/logghe-stamping.md), [Leonard Miller](../voices/leonard-miller.md), [Midwest & East](../places/midwest-east.md), [Injection & Tin voices](../voices/injection-and-tin.md); [Mason-Dixon Dragway](../drag-racing/mason-dixon-dragway-boonsboro-wachter.md), 75-80's neighbor near Hagerstown; [Bruce Larson's USA-1 Dragfest](bruce-larson-usa-1-dauphin-barn.md), where he rode the bus up from Maryland in 1998.
+*See also:* [Logghe Stamping](../companies/logghe-stamping.md), [Leonard Miller](../voices/leonard-miller.md), [Midwest & East](../places/midwest-east.md), [Injection & Tin voices](../voices/injection-and-tin.md); [Mason-Dixon Dragway](../drag-racing/mason-dixon-dragway-boonsboro-wachter.md), near Hagerstown; [Bruce Larson's USA-1 Dragfest](bruce-larson-usa-1-dauphin-barn.md), where he rode the bus up from Maryland in 1998.
 
 ## Open questions & disputed details
 

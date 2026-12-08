@@ -1350,18 +1350,20 @@ themes:
       - id: what-was-the-75-80-dragway
         q: What was the 75-80 Dragway?
         a: >-
-          Maryland's oldest drag strip, laid on an alfalfa field where Routes 75 and 80 meet at Monrovia and
-          managed for 45 years by Bill Wilcom, who never raced. It closed in 2005, came back in 2009 and went
-          dark in 2013; when in 1960 it opened is told two ways (⚠ see Open questions).
+          By the Sun's account it was Maryland's oldest drag-racing track, on an alfalfa field where Routes 75 and 80
+          meet at Monrovia (⚠ see Open questions). Bill Wilcom, who never
+          raced, managed it for over 45 years, his obituary says, and the Sun says 45. It closed in 2005, came back
+          in 2009 and went dark in 2013; when in 1960 it opened is told two ways (⚠ see Open questions).
         link: drag-racing/75-80-dragway-monrovia-wilcom.md
         also: [drag-racing/mason-dixon-dragway-boonsboro-wachter.md]
-        flag: drag-racing/75-80-dragway-monrovia-wilcom.md#q-1
+        flag: [drag-racing/75-80-dragway-monrovia-wilcom.md#q-5, drag-racing/75-80-dragway-monrovia-wilcom.md#q-1]
       - id: which-tennessee-strip-had-a-swimming-pool
         q: Which Tennessee drag strip had a swimming pool beside it?
         a: >-
           Union Hill, north of Nashville, which opened in 1958 and became Music City Raceway. A drag racing
-          historian counts five names and four operators in its first 35 years, and an L-shaped pool; who
-          built it rests on one source (◐ see Open questions).
+          historian counts five names and four operators in its first 35 years, and an L-shaped pool he ranked
+          among the most unusual track facts he knew. Who built it, and whether the opening was July 4, is disputed
+          (⚠ see Open questions).
         link: drag-racing/union-hill-music-city-raceway-goodlettsville.md
         also: [drag-racing/beech-bend-raceway-bowling-green.md]
         flag: drag-racing/union-hill-music-city-raceway-goodlettsville.md#q-1
@@ -1700,12 +1702,13 @@ themes:
       - id: where-did-rad-rides-by-troy-come-from
         q: Where did Rad Rides by Troy come from?
         a: >-
-          From Manteno, Ill., where Troy Trepanier's grandfather kept a 1966 Chevelle beside his father's auto
-          shop and gave it to Troy; father and son founded the business in 1995. Which early car was called
-          Pro Box is told two ways (⚠ see Open questions).
+          By the shop's account, from Manteno, Ill., where Troy Trepanier's grandfather kept a 1966 Chevelle
+          beside his father's auto shop and gave it to Troy, and father and son founded the business in 1995.
+          When it began, and which car, is disputed (⚠ see Open questions). Which early car was called Pro Box
+          is also told two ways (⚠ see Open questions).
         link: companies/rad-rides-by-troy-manteno.md
         also: [media/street-machine-nationals-du-quoin.md]
-        flag: companies/rad-rides-by-troy-manteno.md#q-1
+        flag: [companies/rad-rides-by-troy-manteno.md#q-3, companies/rad-rides-by-troy-manteno.md#q-1]
   - id: people
     title: People
     questions:
@@ -2190,9 +2193,10 @@ themes:
       - id: what-was-central-florida-minitrucking
         q: What was minitrucking in 1990s Central Florida?
         a: >-
-          Young owners lowering, painting and customizing compact pickups, much of the work done themselves.
-          In 1995 the Orlando Sentinel counted at least four clubs (◐ see Open questions), and Ford had built
-          its Ranger Splash after studying how young people modified their trucks.
+          Young owners lowering, painting and customizing compact pickups, and many of them did much of the work
+          themselves. In 1995 the Orlando Sentinel counted at least four clubs (◐ see Open questions). Aaron Shin,
+          a Ford marketing manager, said Ford took a look at how young people modified their trucks and used some
+          of those cues on the Ranger Splash.
         link: customs/central-florida-minitrucks-orlando-1995.md
         also: [customs/slamfest-scrapin-the-coast-gulf-trucks.md]
         flag: customs/central-florida-minitrucks-orlando-1995.md#q-1

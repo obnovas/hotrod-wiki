@@ -64,14 +64,14 @@ related:
 - street-rodding/lodi-mini-nats-goodguys-meadors.md
 canonical_for: []
 location: 'Mountain View, Calif., from 1976; Santa Clara, off Aldo Road, from 1989 or 1990[^rj][^fc18]'
-status: 'In Santa Clara in 2018 and 2021; recreated the Little Deuce Coupe''s upholstery for its 2025 restoration[^fc18][^kr]'
+status: 'In Santa Clara in 2018, by Fuel Curve[^fc18]'
 ---
 # Pegged Jeans, a Deuce and the BopTop: Sid Chavers, Hot Rod Upholsterer (Mountain View and Santa Clara, Calif., 1976– )
 
 *A dollar a leg for pegged jeans; a Navy rescue on a river rock; old Porsches in Mountain View; Andy's Pick at Pleasanton; and a roadster top that packs into two bags*
 
 !!! abstract "Article record"
-    **Confidence:** Medium (the life is told by Chavers himself in three trade-press interviews and profiles, with his company's own page; they differ by a year on the Santa Clara shop) · **Source types:** *The Rodder's Journal* on the BopTop, reposted by the company; John Drummond, *Fuel Curve* (2018); Damon Lee's Goodguys interview, *Fuel Curve* (2021); the Sid Chavers Company's own page; Kustomrama · **Last verified:** 2026-12-08 (Round 63) · **Open issues:** ⚠ 1989 or 1990 for Santa Clara; ⚠ the 1986 roadster's two shows · [How we rate this](../reference/source-standards.md)
+    **Confidence:** Medium (the life is told by Chavers himself in three trade-press interviews and profiles, with his company's own page; they differ by a year on the Santa Clara shop) · **Source types:** *The Rodder's Journal* on the BopTop, reposted by the company; John Drummond, *Fuel Curve* (2018); Damon Lee's Goodguys interview, *Fuel Curve* (2021); the Sid Chavers Company's own page; Kustomrama · **Last verified:** 2026-12-08 (Round 63 citation fixes) · **Open issues:** ⚠ 1989 or 1990 for Santa Clara; ⚠ the 1986 roadster's two shows; ◐ the 2025 Little Deuce Coupe upholstery · [How we rate this](../reference/source-standards.md)
 
 !!! quote "In their own words"
     "I've always been a car guy, but I didn't have aspirations of being a hot rod upholsterer. I was just trying to make a living."
@@ -98,7 +98,7 @@ He sold the Mountain View shop and opened the Sid Chavers Company in Santa Clara
 
 The tops came from a talk one night. Chavers and George Atkins, a longtime upholsterer at the shop, were working out the trouble with folding tops on a roadster Chavers was building for himself, and Atkins had the idea of a top that came apart and went into the trunk.[^rj] The fabricator Mike Dutra built the prototype with them, and the McGee/Scritchfield roadster's top had some influence on the line. "Whoever made the lines of that top got it right," Chavers said. After a year of work, Leonard Lopez of Dominator Street Rods made a fixture for building the frames, and the BopTop came out in May 2000.[^rj] It mounted at the four stock points, stowed in two Cordura bags, and went up, he said, like setting up a tent. *The Rodder's Journal* counted more than 3,000 sold in its first 14 years.[^rj] "But a lot of guys don't ever take them off," Chavers said.[^rj]
 
-He still keeps a Nauga, the little promotional creature Naugahyde made, and explains that it is what had to be skinned to get Naugahyde. He tells young trimmers to take a small-business class. "Because you can be the best trimmer on the planet, but if you can't run a business, you're out of business."[^gg21] He calls his style "newstalgia," the old look done with today's technology.[^gg21] In 2025 he recreated the white button-tufted upholstery of the Little Deuce Coupe for its restoration.[^kr]
+He still keeps a Nauga, the little promotional creature Naugahyde made, and explains that it is what had to be skinned to get Naugahyde. He tells young trimmers to take a small-business class. "Because you can be the best trimmer on the planet, but if you can't run a business, you're out of business."[^gg21] He calls his style "newstalgia," the old look done with today's technology.[^gg21] Kustomrama's caption says that in 2025 he recreated the white button-tufted upholstery of the Little Deuce Coupe for its restoration.<sup class="hr-q" id="qr-3"><a href="#q-3" title="Single source so far: see the bottom of the page">◐</a></sup>[^kr]
 
 "To me, this traditional stuff was in style 50 years ago, it's in style today, and it will be in style 50 years from now," Chavers said.[^gg21] He has been sewing it that way since a dollar a leg.
 
@@ -111,6 +111,8 @@ He still keeps a Nauga, the little promotional creature Naugahyde made, and expl
 <a id="q-1" class="hr-q-anchor"></a>**Disputed.** **Did the Santa Clara shop open in 1989 or 1990?** *The Rodder's Journal*: "In 1989, he sold Sid's Custom Upholstery ... and opened a new shop, Sid Chavers Company in nearby Santa Clara."[^rj] *Fuel Curve*: "Sid Chavers Upholstery, opened in Santa Clara off Aldo Road in 1990," adding that he had earlier shops in Mountain View and in his back yard.[^fc18] <a class="hr-q-back" href="#qr-1" title="Back to the story">↩</a>
 
 <a id="q-2" class="hr-q-anchor"></a>**Disputed.** **Where was the 1986 roadster noticed?** *The Rodder's Journal* has him building "a Deuce highboy to compete for America's Most Beautiful Roadster at the Oakland Roadster Show" in '86.[^rj] *Fuel Curve* has "his first Ford roadster – a black on black hi-boy" catching Andy Brizio's eye "at the 1986 Goodguys Nationals in Pleasanton."[^fc18] They may be the same car at two shows; neither source says. In 2021 Chavers dated his first hot rod, a '32 roadster, to "probably in 1983, '84."[^gg21] <a class="hr-q-back" href="#qr-2" title="Back to the story">↩</a>
+
+<a id="q-3" class="hr-q-anchor"></a>**Single source so far.** **Did he redo the Little Deuce Coupe's upholstery in 2025?** Kustomrama's caption on his page says he recreated the white button-tufted upholstery for the car's restoration, completed in 2025.[^kr] The live page returned 403 when checked, and this rests on that one caption. <a class="hr-q-back" href="#qr-3" title="Back to the story">↩</a>
 
 ### Next leads
 

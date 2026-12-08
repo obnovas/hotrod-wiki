@@ -110,7 +110,7 @@ He drove his purple '32 highboy more than 100,000 miles on Ya Gotta Drive 'Em an
 
 The motto his family wrote down was "You gotta drive 'em!" The picnic that went with it had a first in 1966 and a final one at Sutter Creek in 2017.
 
-*See also:* [Peoria, 1970](../eras/1970s-street-rod-nationals.md), the trip in the AMBR car; [The Show Circuit](../media/show-circuit.md), Oakland and the AMBR; [Lodi and the Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md), Gary Meadors's beginnings; [Vintage Air](../companies/vintage-air-chisenhall-san-antonio.md), the San Antonio air conditioning company; [Sid Chavers](sid-chavers-santa-clara-boptop.md), the Bay Area upholsterer who co-invented the BopTop.
+*See also:* [Peoria, 1970](../eras/1970s-street-rod-nationals.md), the trip in the AMBR car; [The Show Circuit](../media/show-circuit.md), Oakland and the AMBR; [Lodi and the Goodguys](../street-rodding/lodi-mini-nats-goodguys-meadors.md), Gary Meadors's beginnings; [Vintage Air](../companies/vintage-air-chisenhall-san-antonio.md), the San Antonio air conditioning company; [Sid Chavers](sid-chavers-santa-clara-boptop.md), the Bay Area upholsterer.
 
 ## Open questions & disputed details
 
