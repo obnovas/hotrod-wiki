@@ -1449,3 +1449,19 @@ Tags as above. The *Shelby County Reporter* and *Gadsden Times* stories refused 
 - [mag] Jeff Smith, *Hot Rod*, December 25, 2024; *Street Machine* (Australia), March 2009; Travis Braun, *Autoweek*, January 15, 2008; Brandan Gillogly, Hagerty Media, June 26, 2026; SEMA eNews, December 2014; Rad Rides by Troy, "Shop History."
 - [mag] *The Rodder's Journal*, "Top of the Line: Sid Chavers' Removable Roadster Tops"; John Drummond, *Fuel Curve*, February 28, 2018; Damon Lee, *Fuel Curve*, December 17, 2021; Kustomrama, "Sid Chavers."
 - [local] "Traffic-Stopping Trucks," *Orlando Sentinel*, February 23, 1995.
+
+## Round 64 additions (Donn Varner, Los Punk Rods and the Greaserama, Centro Cultural Aztlan's Lowrider Festival, Burke-Caldwell and Hudson, McFall's Auto Trim, and the 1971 Memphis Nationals)
+- [mag] Albert Drake, "Flashing Back: Donn Varner: Pinstriper," *Goodguys*, January 2020.
+- [mag] Ron Covell, "Birth of a Hot Rod: The California Star," Hagerty Media, August 11, 2025; *Street Rodder*, "Milestone: California Star."
+- [web] The H.A.M.B., "Donn Varner: Striping King of the Northwest," May 2020.
+- [patent] U.S. Patent 5,920,947, Donald Dean Varner, Hollister, Calif., filed May 16, 1997, issued July 13, 1999.
+- [web] Todd Karnahan's club history, reprinted by the Larryville Artists blog, June 14, 2012; Punk Rod Mike, "GREASERAMA 2013 IS MOVING !!!!," Los Punk Rods blog, April 24, 2013; Greaserama website.
+- [obit] Todd Michael Karnahan, Heartland Cremation & Burial Society, June 2012.
+- [local] "The fast and the curious," *Lawrence Journal-World*, March 21, 2004; Richard Gintowt, "Rockabilly Wheels," *The Pitch*, August 30, 2007.
+- [local] Jim Mendiola, "31st Annual Low Rider Festival at Centro Cultural Aztlan," *San Antonio Current*, April 2013; *San Antonio Current* listings for the 27th (April 1, 2009) and 29th (March 30, 2011) festivals; Kids Out and About San Antonio, "Lowrider Festival."
+- [local] Jason Freeman, "COLUMN: Revisiting the roots of HorsePower Park," *The Paper* (Morganton, N.C.), December 5, 2026.
+- [obit] George Isaac Shell, *News-Topic* (Lenoir, N.C.), December 2016.
+- [book] Tommy Lee Byrd, *Lost Drag Strips: Ghosts of Quarter Miles Past*, excerpted by Muscle Car DIY, May 19, 2015; Byrd's photo blog, March 19, 2012.
+- [obit] James F. "Jim" McFall, Gay & Ciha Funeral and Cremation Service, Iowa City, June 2016, with condolences.
+- [web] The H.A.M.B., two threads on Jim McFall's 1935 Ford sedan delivery, 2019.
+- [mag] Tom Senter, "Street!," *Hot Rod*, October 1972; Gray Baskerville, "The Street Rod Nats, Past and Present," Hot Rod History, gregwapling.com; "About," Memphis Street Rods.

@@ -277,6 +277,7 @@ places:
   'Dover Plains, New York': {lat: 41.7393, lon: -73.573, precision: town, source: 'Census Gazetteer 2024: Dover Plains CDP'}
   'Downey, California': {lat: 33.9382, lon: -118.1309, precision: town, source: 'Census Gazetteer 2024: Downey city'}
   'Doylestown, Pennsylvania': {lat: 40.3142, lon: -75.1277, precision: town, source: 'Census Gazetteer 2024: Doylestown borough'}
+  'Drexel, North Carolina': {lat: 35.7568, lon: -81.6088, precision: town, source: 'Census Gazetteer 2024: Drexel town'}
   'Du Quoin, Illinois': {lat: 38.0017, lon: -89.2328, precision: town, source: 'Census Gazetteer 2024: Du Quoin city'}
   'Duluth, Minnesota': {lat: 46.7745, lon: -92.1341, precision: town, source: 'Census Gazetteer 2024: Duluth city'}
   'Duncan, Oklahoma': {lat: 34.4816, lon: -97.9605, precision: town, source: 'Census Gazetteer 2024: Duncan city'}
@@ -441,6 +442,7 @@ places:
   'Houston, Texas': {lat: 29.7857, lon: -95.3888, precision: town, source: 'Census Gazetteer 2024: Houston city'}
   'Howard, South Dakota': {lat: 44.0117, lon: -97.5246, precision: town, source: 'Census Gazetteer 2024: Howard city'}
   'Hudson, Florida': {lat: 28.3592, lon: -82.6897, precision: town, source: 'Census Gazetteer 2024: Hudson CDP'}
+  'Hudson, North Carolina': {lat: 35.8477, lon: -81.4867, precision: town, source: 'Census Gazetteer 2024: Hudson town'}
   'Huntington Park, California': {lat: 33.9792, lon: -118.2174, precision: town, source: 'Census Gazetteer 2024: Huntington Park city'}
   'Huntington, Indiana': {lat: 40.8808, lon: -85.5055, precision: town, source: 'Census Gazetteer 2024: Huntington city'}
   'Huntsville, Alabama': {lat: 34.6977, lon: -86.6767, precision: town, source: 'Census Gazetteer 2024: Huntsville city'}
@@ -448,11 +450,13 @@ places:
   'Hyattsville, Maryland': {lat: 38.9612, lon: -76.9549, precision: town, source: 'Census Gazetteer 2024: Hyattsville city'}
   'Idaho Falls, Idaho': {lat: 43.4896, lon: -112.0353, precision: town, source: 'Census Gazetteer 2024: Idaho Falls city'}
   'Imbler, Oregon': {lat: 45.4621, lon: -117.9632, precision: town, source: 'Census Gazetteer 2024: Imbler city'}
+  'Independence, Missouri': {lat: 39.0855, lon: -94.3521, precision: town, source: 'Census Gazetteer 2024: Independence city'}
   'Indianapolis, Indiana': {lat: 39.7767, lon: -86.1459, precision: town, source: 'Census Gazetteer 2024: Indianapolis city (balance)'}
   'Indio, California': {lat: 33.7316, lon: -116.236, precision: town, source: 'Census Gazetteer 2024: Indio city'}
   'Inver Grove Heights, Minnesota': {lat: 44.829, lon: -93.0601, precision: town, source: 'Census Gazetteer 2024: Inver Grove Heights city'}
   'Inyokern, California': {lat: 35.6544, lon: -117.8195, precision: town, source: 'Census Gazetteer 2024: Inyokern CDP'}
   'Ionia, Michigan': {lat: 42.9768, lon: -85.0746, precision: town, source: 'Census Gazetteer 2024: Ionia city'}
+  'Iowa City, Iowa': {lat: 41.6557, lon: -91.5309, precision: town, source: 'Census Gazetteer 2024: Iowa City city'}
   'Iowa Falls, Iowa': {lat: 42.5192, lon: -93.2661, precision: town, source: 'Census Gazetteer 2024: Iowa Falls city'}
   'Irvine, California': {lat: 33.6784, lon: -117.7713, precision: town, source: 'Census Gazetteer 2024: Irvine city'}
   'Islamorada, Florida': {lat: 24.9844, lon: -80.5433, precision: town, source: 'Census Gazetteer 2024: Islamorada, Village of Islands village'}
@@ -470,6 +474,7 @@ places:
   'Julesburg, Colorado': {lat: 40.9849, lon: -102.2627, precision: town, source: 'Census Gazetteer 2024: Julesburg town'}
   'Kahuku, Hawaii': {lat: 21.6789, lon: -157.9432, precision: town, source: 'Census Gazetteer 2024: Kahuku CDP'}
   'Kalamazoo, Michigan': {lat: 42.2752, lon: -85.5885, precision: town, source: 'Census Gazetteer 2024: Kalamazoo city'}
+  'Kansas City, Kansas': {lat: 39.1225, lon: -94.7418, precision: town, source: 'Census Gazetteer 2024: Kansas City city'}
   'Kansas City, Missouri': {lat: 39.1252, lon: -94.5503, precision: town, source: 'Census Gazetteer 2024: Kansas City city'}
   'Kapolei, Hawaii': {lat: 21.3399, lon: -158.0678, precision: town, source: 'Census Gazetteer 2024: Kapolei CDP'}
   'Kaukauna, Wisconsin': {lat: 44.2777, lon: -88.2651, precision: town, source: 'Census Gazetteer 2024: Kaukauna city'}
@@ -508,7 +513,9 @@ places:
   'Laredo, Texas': {lat: 27.5604, lon: -99.4892, precision: town, source: 'Census Gazetteer 2024: Laredo city'}
   'Las Cruces, New Mexico': {lat: 32.3264, lon: -106.7897, precision: town, source: 'Census Gazetteer 2024: Las Cruces city'}
   'Las Vegas, Nevada': {lat: 36.2335, lon: -115.264, precision: town, source: 'Census Gazetteer 2024: Las Vegas city'}
+  'Lawrence, Kansas': {lat: 38.9596, lon: -95.2655, precision: town, source: 'Census Gazetteer 2024: Lawrence city'}
   'Lawrenceville, Illinois': {lat: 38.7263, lon: -87.6873, precision: town, source: 'Census Gazetteer 2024: Lawrenceville city'}
+  'Lenoir, North Carolina': {lat: 35.9077, lon: -81.5248, precision: town, source: 'Census Gazetteer 2024: Lenoir city'}
   'Level Cross, North Carolina': {lat: 35.8718, lon: -79.8075, precision: town, source: 'Census Gazetteer 2024: Level Cross township'}
   'Lewistown, Montana': {lat: 47.0514, lon: -109.4524, precision: town, source: 'Census Gazetteer 2024: Lewistown city'}
   'Lexington, Minnesota': {lat: 45.1382, lon: -93.1714, precision: town, source: 'Census Gazetteer 2024: Lexington city'}
@@ -600,6 +607,7 @@ places:
   'Mooresville, North Carolina': {lat: 35.5837, lon: -80.8278, precision: town, source: 'Census Gazetteer 2024: Mooresville town'}
   'Moorhead, Minnesota': {lat: 46.8647, lon: -96.7446, precision: town, source: 'Census Gazetteer 2024: Moorhead city'}
   'Moose Lake, Minnesota': {lat: 46.4503, lon: -92.761, precision: town, source: 'Census Gazetteer 2024: Moose Lake city'}
+  'Morganton, North Carolina': {lat: 35.7408, lon: -81.7003, precision: town, source: 'Census Gazetteer 2024: Morganton city'}
   'Morning View, Kentucky': {lat: 38.832, lon: -84.4563, precision: town, source: 'USGS GNIS: Morning View (Populated Place, Kenton County, GNIS 498605)'}
   'Morrison, Colorado': {lat: 39.6364, lon: -105.206, precision: town, source: 'Census Gazetteer 2024: Morrison town'}
   'Morton Grove, Illinois': {lat: 42.0423, lon: -87.789, precision: town, source: 'Census Gazetteer 2024: Morton Grove village'}
@@ -897,6 +905,7 @@ places:
   'Tonawanda, New York': {lat: 42.9834, lon: -78.8757, precision: town, source: 'Census Gazetteer 2024 (county subdivisions): Tonawanda town, Erie County'}
   'Topeka, Kansas': {lat: 39.0347, lon: -95.6962, precision: town, source: 'Census Gazetteer 2024: Topeka city'}
   'Torrance, California': {lat: 33.8305, lon: -118.3566, precision: town, source: 'Census Gazetteer 2024: Torrance city'}
+  'Tracy, Missouri': {lat: 39.3775, lon: -94.7912, precision: town, source: 'Census Gazetteer 2024: Tracy city'}
   'Trinidad, Colorado': {lat: 37.1732, lon: -104.4903, precision: town, source: 'Census Gazetteer 2024: Trinidad city'}
   'Tucson, Arizona': {lat: 32.153, lon: -110.8708, precision: town, source: 'Census Gazetteer 2024: Tucson city'}
   'Tulare County, California': {lat: 36.2288, lon: -118.7811, precision: county, source: 'Census Gazetteer 2024: Tulare County'}
@@ -981,8 +990,6 @@ places:
 
 strips:
   75-80 Dragway: {place: 'Monrovia, Maryland'}
-  Music City Raceway: {place: 'Goodlettsville, Tennessee'}
-  Union Hill Drag Strip: {place: 'Goodlettsville, Tennessee'}
   Akron Fulton Airport (Champions Raceway): {place: 'Akron, Ohio'}
   Alamo Dragway: {place: 'San Antonio, Texas'}
   Albuquerque Dragway: {place: 'Albuquerque, New Mexico'}
@@ -1024,6 +1031,7 @@ strips:
   Brooksville Drag Strip: {place: 'Brooksville, Florida'}
   Bud's Race Track (Nettleton): {place: 'Nettleton, Mississippi'}
   Bunker Hill Dragstrip: {place: 'Bunker Hill, Indiana'}
+  Burke-Caldwell Drag Strip: {place: 'Morganton, North Carolina'}
   Burns Flat Drags: {place: 'Burns Flat, Oklahoma'}
   Byram Dragway: {place: 'Byram, Mississippi'}
   Byron Dragway: {place: 'Byron, Illinois'}
@@ -1119,6 +1127,7 @@ strips:
   Houston Bros. Drag Strip: {place: 'Fairburn, Georgia'}
   Houston Freeway Dragstrip: {place: 'Dickinson, Texas'}
   Houston Raceway Park: {place: 'Baytown, Texas'}
+  Hudson Drag Strip: {place: 'Hudson, North Carolina'}
   Inyokern Dragstrip: {place: 'Inyokern, California'}
   Island Dragway: {place: 'Great Meadows, New Jersey'}
   Jackson Sports Arena: {place: 'Jackson, Mississippi'}
@@ -1176,6 +1185,7 @@ strips:
   Mountain View drag strip (Wind Gap): {place: 'Wind Gap, Pennsylvania'}
   Mountain View Dragway: {place: 'Erie, Colorado'}
   Muncie Dragway: {place: 'Albany, Indiana'}
+  Music City Raceway: {place: 'Goodlettsville, Tennessee'}
   Napier Field drag strip: {place: 'Dothan, Alabama'}
   NEITA Raceway: {place: 'Cedar Falls, Iowa'}
   New England Dragway: {place: 'Epping, New Hampshire'}
@@ -1278,6 +1288,7 @@ strips:
   U.S. 13 Dragway: {place: 'Delmar, Delaware'}
   U.S. 131 Dragway (Martin Dragway): {place: 'Martin, Michigan'}
   U.S. 30 Dragstrip (Hobart): {place: 'Hobart, Indiana'}
+  Union Hill Drag Strip: {place: 'Goodlettsville, Tennessee'}
   Valley Drag Strip (Shawmut): {place: 'Valley, Alabama'}
   Vineland Speedway drag strip: {place: 'Vineland, New Jersey'}
   Walterboro Drag Strip: {place: 'Walterboro, South Carolina'}

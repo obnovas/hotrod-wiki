@@ -143,7 +143,7 @@ Balboa went on as a bracket track. Its later names included Norpack and West Pac
 
 The Road Kings were a police chief's club, and the first full-fledged meet was at the airport in 1950. In 1973 the crowd chanted "cash back, cash back," and Rocky turned his raceway T-shirt inside out.
 
-*See also:* [Scappoose, Aurora and the CTA](scappoose-aurora-columbia-timing-association.md), the Portland clubs to the north; [The Pacific Northwest](../places/pacific-northwest.md), for Woodburn; [Red Bluff](red-bluff-schafer-oil-special.md), Northern California's strips over the Siskiyous; [Western Washington's airport strips](western-washington-airport-strips.md).
+*See also:* [Scappoose, Aurora and the CTA](scappoose-aurora-columbia-timing-association.md), the Portland clubs to the north; [The Pacific Northwest](../places/pacific-northwest.md), for Woodburn; [Red Bluff](red-bluff-schafer-oil-special.md), Northern California's strips over the Siskiyous; [Western Washington's airport strips](western-washington-airport-strips.md). [Donn Varner](../people/donn-varner-eugene-salinas-california-star.md), a Road Kings member and the "Northwest Striping King" of 1956.
 
 ## Open questions & disputed details
 

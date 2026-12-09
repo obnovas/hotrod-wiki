@@ -37,6 +37,25 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 
 *Earlier rounds kept resolved notes in place on the page, for example the "Resolved" note on [The Ohio Gassers](places/ohio-gassers.md).*
 
+## Log, Round 64 (Donn Varner, Los Punk Rods and the Greaserama, Centro Cultural Aztlan's Lowrider Festival, Burke-Caldwell and Hudson, McFall's Auto Trim; 2026-12-09)
+- **Scope:** the twenty-second round under the era-balance rule. A Northwest striper who designed the 1984 AMBR winner, a Lawrence club's punk rock car show, a San Antonio arts center's lowrider festival, two foothills drag strips in western North Carolina, and an Iowa City trim shop, plus a closer look at the 1971 Memphis Street Rod Nationals.
+- **Reader mail:** no open issues.
+- **New articles (5):**
+    - Niche (custom paint and design, the West): [Donn Varner](people/donn-varner-eugene-salinas-california-star.md). Eugene in the mid-1950s; the "Northwest Striping King" in December 1956; Salinas and Lacey's shop; El Matador and Silhouette for Cushenbery; the California Star, 1984 AMBR (⚠ steel or glass starting body; ⚠ the trophy's height); a 1999 water-blade patent (◐).
+    - Niche (the punk rock and rat rod show, the Midwest, 1998–2026): [Los Punk Rods and the Greaserama](customs/greaserama-los-punk-rods-kansas-city.md). Todd Karnahan's own history: the club conceived in 1998 at Lawrence's Hi Jinx Lounge; the first Greaserama in 2001 at El Torreon; the Boulevard Drive-In from 2006; Tracy in 2013; LaBenite Park in 2026; trophies from old auto parts.
+    - Niche (a regional lowrider show, the South, early 1980s on): [Centro Cultural Aztlan's Lowrider Festival](customs/centro-cultural-aztlan-lowrider-festival-san-antonio.md). An arts center's show (⚠ 1982 or 1983); "this is mobile public art coming from the barrio"; the city gave the grant; Victor Stewart's 1967 pickup (◐ first in San Antonio with hydraulics).
+    - Traditional (foothills strips, the South, 1956–94): [Burke-Caldwell and Hudson Drag Strips](drag-racing/burke-caldwell-hudson-drag-strips-north-carolina.md). The abandoned Morganton-Lenoir Airport runway; the sheriff's padlock in the fall of 1956; Blankenship's strip from June 2, 1957; Hudson in June 1959, paved; Burke-Caldwell closed after 1959; Hudson closed in 1994.
+    - Niche (custom interiors, the Midwest, 1955–2016): [McFall's Auto Trim](people/jim-mcfall-iowa-city-auto-trim.md). A shop from 1955 that was a gathering spot; condolences from customers and a fellow trimmer; the 1935 sedan delivery with a light panel that flashed with the stereo.
+- **Expansion:** [NSRA and the Early Nationals](street-rodding/nsra-early-nationals.md). Tom Senter's *Hot Rod* story of October 1972, "Street!", was read this round. It says Memphis in 1971 had "1200 rods in one place at one time" and calls it "the Woodstock of street rodding." The old note that we knew the story only from search summaries is replaced. TBucketPlans' "close to 1300 cars" stays, so ◐ q-4 is now ⚠ q-4 (1,200 or close to 1,300). Gray Baskerville's memory of the second meet and the Memphis Street Rods' own claim to have worked every Nationals are added.
+- **Era mix:** 4 of 5 new articles are modern or niche (Varner, paint and design, 1955–1999; the Greaserama, 1998–2026; the San Antonio lowrider festival, 1980s–2013; McFall, interiors, 1955–2016). The expansion is the street rod revival (1971). Burke-Caldwell and Hudson are traditional (1956–94). Regions: West (Oregon, California), Midwest (Kansas, Missouri, Iowa), South (Texas, North Carolina, Tennessee).
+- **Resolved:** none fully. The NSRA Memphis count is narrowed from "unverified" to a two-source disagreement, with the period magazine now read.
+- **Left out on purpose:** the *Lawrence Journal-World*'s crude remarks about import owners; the ethnicity framing in the San Antonio and Albuquerque lowrider stories; Street Muscle's parenthetical that the NSRA was "founded in Memphis," which conflicts with the Peoria founding on the NSRA page; Louie "Squirrel" Montoya's Albuquerque shows (overlaps the lowrider slot and the Weekly Alibi piece centers on his look); the Bowling Green and Nashville import meets (thin, and not in local papers we could read).
+- **Highlights:** three added (the sheriff's padlock; no classes, no trophies; mobile public art); three grassroots. 204 in all.
+- **Quick answers:** five added; 290 in all.
+- **Story Map:** 9 new places (Lawrence, Kan.; Kansas City, Kan.; Independence and Tracy, Mo.; Morganton, Hudson, Lenoir and Drexel, N.C.; Iowa City, Iowa), all from the Census Gazetteer 2024, and two new strips (Burke-Caldwell Drag Strip at Morganton; Hudson Drag Strip at Hudson).
+- **Patents:** one added, US 5,920,947, Donald Dean Varner of Hollister, Calif.
+- **Images:** none.
+
 ## Log, Round 63 citation fixes (Henry's check) (2026-12-08)
 
 - **Method:** The must-fixes, and the nice-to-haves Henry promoted, were applied on this round's pages and on the indexes, timeline, quick answers, paths and highlights that repeat them. The *Sun* (October 30, 2005), Bill Wilcom's obituary, the 2009 Southern Maryland News archive copy, the *Orlando Sentinel* (February 23, 1995), *Drag Illustrated* (December 15, 2023), Robert Marshall Wingo's Legacy obituary, the Rad Rides shop history, Hagerty (June 26, 2026), SEMA's notice of Jack Trepanier, *Car Craft* (November 26, 2013), the 2021 Goodguys interview, and the June 4, 2016 Internet Archive copy of Drag Strip List's Tennessee page were re-read before a sentence that needed their wording was changed. The live Drag Strip List page is a script and was not forced. Kustomrama returned 403 and was not bypassed. No new source was invented.
@@ -966,7 +985,16 @@ Each entry: **date** · page and question · the answer in one line · the sourc
 - **N7, applied, with a note.** Burlington's footnote now includes the November 7, 2025 archive, which was readable and contains the street names, the "soft pine trees," Pete Robinson, Lou Azar and "Johnny Dowey of the Columbia area bought the strip and managed it." On this pass the live HTTP URL returned 200 and the same article, not the HTTP 500 Henry recorded; the HTTPS URL returned 404. The archive is cited anyway, the same way Cromer's footnote already cites one, so a reader is not left with only the live host. The bibliography and the grassroots catalog carry the archive URL too.
 - **Skipped:** none of Henry's eight items. No new claim was taken from *Drag Strip List*'s history pages beyond what the citation fixes required.
 
-## Next breadcrumbs (Round 63)
+## Next breadcrumbs (Round 64)
+- **Donn Varner:** the December 1956 *Rod and Custom* "Northwest Striping King" article; the Portland Roadster Show program of 1956; the 1984 Grand National Roadster Show program for the trophy and the starting body; Eugene and Salinas papers.
+- **Greaserama:** the KCUR/NPR interview with Todd Karnahan (Access Denied this round); *The Pitch*, 2008; club souvenir books; the early Lawrence park gatherings.
+- **San Antonio Lowrider Festival:** the center's own history; *San Antonio Express-News* from the early 1980s to settle 1982 or 1983; whether the festival is still held.
+- **Burke-Caldwell and Hudson:** the next "Pit Box Banter" column on the oval; Morganton and Lenoir race ads, 1957–59; DigitalNC.
+- **McFall:** magazine features crediting McFall's Auto Trim; the *Iowa City Press-Citizen*.
+- **NSRA Memphis:** a registration count or NSRA program for 1971.
+- **Carried from Round 63:** the 75-80, Union Hill, Rad Rides, Sid Chavers and minitrucker leads; a 1990s or 2000s import or sport-compact scene outside California; a women's car club of the 1950s or '60s; a custom painter's shop in the Midwest or South; the Orange, Fargo, Vintage Air, Brizio and Metalflake leads; the rewrite-proof STATUS items; the remaining-disputes citation round.
+
+## Next breadcrumbs (Round 63) — superseded by Round 64
 - **75-80:** *The Frederick News-Post* and *The Baltimore Sun* for September 1960 and the strip's 30th year (the *Sun*, September 19, 1990); the *News-Post*'s 2009 reopening story; who ran the strip in 2010–13; the Monrovia Town Center plans.
 - **Union Hill:** *The Tennessean* and the *Nashville Banner* for July 1958 and 1961; Kepner's TerraTracks records; the Greenfield family; the pool's years; the Tennessean's 2016 race-day video.
 - **Rad Rides:** the Kankakee *Daily Journal* on the Trepaniers and the 1995 founding; *Hot Rod*, October 1988; *Street Machine*, October–November 1989 and 1990; the 1990 Hot Rod of the Year issue.

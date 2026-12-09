@@ -889,5 +889,21 @@ These hold the period coverage we most want, and none was readable by our fetche
 | *The Frederick News-Post*, 2009 and 2021 | The 2009 story came back empty; the 2021 story was read in part. |
 | Herman Wingo's obituary | Came back empty; not used. |
 
+### Round 64 additions
+- A local column on the old Morganton-Lenoir Airport and the Burke-Caldwell Drag Strip (*The Paper*, Morganton, December 5, 2026), with the hot rodder Bill Teague's words, and George Shell's obituary (*News-Topic*, Lenoir, 2016) → [Burke-Caldwell and Hudson Drag Strips](../drag-racing/burke-caldwell-hudson-drag-strips-north-carolina.md).
+- Todd Karnahan's own club history, reprinted by a Lawrence arts blog (2012), the Los Punk Rods' blog (2013), the Greaserama website, his obituary (2012) and the *Lawrence Journal-World* (2004) → [Los Punk Rods and the Greaserama](../customs/greaserama-los-punk-rods-kansas-city.md).
+- The *San Antonio Current* (2013, with 2009 and 2011 listings) → [Centro Cultural Aztlan's Lowrider Festival](../customs/centro-cultural-aztlan-lowrider-festival-san-antonio.md).
+- Jim McFall's funeral-home obituary and condolences (2016), and family posts on the H.A.M.B. (2019) → [McFall's Auto Trim](../people/jim-mcfall-iowa-city-auto-trim.md).
+- The Donn Varner page rests on a *Goodguys* column by a Portland hot rodder, Ron Covell's Hagerty account, *Street Rodder* and forum posts; it carries the badge for Drake's first-person Eugene memories → [Donn Varner](../people/donn-varner-eugene-salinas-california-star.md).
+
+### Round 64 status
+| Archive | Round 64 status |
+|---|---|
+| Greaserama website | A verification page blocked the command-line fetch; read through the page reader. |
+| Waterblade.com, Don Varner page | Redirected to a parked page; not used. The patent itself was read. |
+| NPR/KCUR interview with Todd Karnahan (2007) | Access Denied; not bypassed or cited. |
+| DigitalNC | The fetch failed; not used. |
+| *The Paper*, "Time for Burke County Sports HOF to look at the 'outlaws'" | Returned 429; not used. |
+
 ## Adding to this catalog
 Each research round: add any new outlet under its type with a link, the year read, what it contributed and the page that uses it. If an archive becomes reachable, update its status above. See [Source Standards](source-standards.md) and the [Research Trail](../research-trail.md).

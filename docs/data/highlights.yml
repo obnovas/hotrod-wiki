@@ -2945,3 +2945,48 @@ highlights:
     added: '2026-12-07'
     eras: [1960s, 2010s]
     regions: [West]
+
+  - id: burke-county-sheriff-padlocked-airport
+    headline: The sheriff padlocked the outlaw airstrip, and a former police chief built a strip next door
+    teaser: In the fall of 1956 the Burke County Sheriff's Department leased the abandoned Morganton-Lenoir
+      Airport for $1 and padlocked the gates. Earl Blankenship, a former Drexel police chief, bought the
+      land next door and opened the Burke-Caldwell Drag Strip in June 1957.
+    link: drag-racing/burke-caldwell-hudson-drag-strips-north-carolina.md
+    evidence: leased the property for $1 and padlocked the gates to the airfield
+    source_type: Local news
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-09'
+    eras: [1950s]
+    regions: ['Morganton, N.C.']
+
+  - id: greaserama-no-classes-no-trophies
+    headline: The first Greaserama flier said no classes, no trophies
+    teaser: The Los Punk Rods put on the first Greaserama in 2001 at Kansas City's El Torreon. The show's
+      website says the first flier read "No classes-No trophies," but the club made trophies from old auto
+      parts anyway.
+    link: customs/greaserama-los-punk-rods-kansas-city.md
+    evidence: the first flier read "No classes-No trophies,"
+    source_type: Club newsletter
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-09'
+    eras: [2000s]
+    regions: [Kansas City]
+
+  - id: san-antonio-mobile-public-art
+    headline: San Antonio's arts center called its lowriders mobile public art
+    teaser: When Centro Cultural Aztlan asked the city for money to expand its lowrider festival, officials
+      balked at funding a car show. Ramón Vásquez y Sánchez told them, "this is mobile public art coming
+      from the barrio," and the city gave the grant.
+    link: customs/centro-cultural-aztlan-lowrider-festival-san-antonio.md
+    evidence: this is mobile public art coming from the barrio
+    source_type: Local news
+    confidence: Medium
+    flag: none
+    grassroots: true
+    added: '2026-12-09'
+    eras: [1980s]
+    regions: ['San Antonio, Texas']
